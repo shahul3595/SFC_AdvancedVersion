@@ -152,7 +152,7 @@ def main():
                 ulb_reports_generated += 1
                 ulb_excels_generated += 1
             except Exception as e:
-                logger.error(f"Failed to generate report for {ulb['municipality_name']}: {str(e)}")
+                logger.error(f"Failed to generate report for {ulb.get('municipality_name', 'ULB')}: {str(e)}")
         
         logger.info(f"[OK] Generated {ulb_reports_generated} ULB reports")
         logger.info(f"[OK] Generated {ulb_excels_generated} ULB Excel reports")

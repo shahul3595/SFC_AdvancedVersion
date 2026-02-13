@@ -7,6 +7,21 @@ import pandas as pd
 import os
 from pathlib import Path
 import logging
+from typing import List, Optional
+
+from portability_config import (
+    ENTITY_ID_COLUMN,
+    ENTITY_ID_FALLBACKS,
+    ENTITY_NAME_COLUMN,
+    ENTITY_NAME_FALLBACKS,
+    DISTRICT_COLUMN,
+    DISTRICT_FALLBACKS,
+    REGION_COLUMN,
+    REGION_FALLBACKS,
+    DATA_FILE_PREFIX,
+    TABLE_FILE_PATTERNS,
+    ULB_MASTER_TABLE_KEY,
+)
 
 class DataLoader:
     """Loads ULB data from CSV files"""
@@ -20,47 +35,7 @@ class DataLoader:
     def load_all_data(self):
         """Load all CSV files and organize by table name"""
         self.logger.info("Loading data from CSV files...")
-        
-        # ALL 24 Expected table files based on your complete dataset
-        table_files = {
-            # Part 1
-            'p1_1_1_2': 'p1_1_p1_2',
-            'p1_7': 'p1_7',
-            'p1_8': 'p1_8',
-            'p1_9': 'p1_9',
-
-            # Part 2
-            'p2_2_1_1_2_1_5': 'p2_2_1_1_2_1_5',
-            'p2_1_6_p2_2_2_4': 'p2_2_1_6_p2_2_2_2_4',
-            'p2_2_5': 'p2_2_5',
-            'p2_2_6': 'p2_2_6',
-
-            # Part 3
-            'p3': 'p3',
-
-            # Part 4
-            'p4': 'p4',
-            'p4_4_2_15_others': 'p4_4_2_15_others',
-
-            # Part 5
-            'p5_5_1_2_3': 'p5_5_1_2_3',
-            'p5b_5_6': 'p5b_5_6',
-
-            # Part 6
-            'p6_1_6': 'p6_6_1',
-
-            # Part 7
-            'p7_14': 'p7_14',
-            'p7': 'p7',
-
-            # Part 8
-            'p8': 'p8',
-
-            # Part 9
-            'p9': 'p9',
-            'p9_9_14_2_a': 'p9_9_14_2_a',
-            'p9_9_14_2_b': 'p9_9_14_2_b',
-        }
+        table_files = TABLE_FILE_PATTERNS
 
         
         # Try multiple potential file naming patterns
@@ -69,8 +44,8 @@ class DataLoader:
         for table_name, pattern_key in table_files.items():
             loaded = False
 
-            # Pattern will match: mp_<ANYDATE>_<tablename>.csv
-            search_pattern = f"mp_*_{pattern_key}.csv"
+            # Pattern will match: <DATA_FILE_PREFIX>_<ANYDATE>_<tablename>.csv
+            search_pattern = f"{DATA_FILE_PREFIX}_*_{pattern_key}.csv"
             matching_files = list(self.data_folder.glob(search_pattern))
 
             if matching_files:
@@ -82,6 +57,8 @@ class DataLoader:
 
                     if table_name == 'p7_assets':
                         df = self._normalize_commission_year(df)
+
+                    df = self._add_portability_aliases(df)
 
                     self.data[table_name] = df
                     self.logger.info(
@@ -103,9 +80,13 @@ class DataLoader:
         self.logger.info(f"\n[OK] Successfully loaded {loaded_count} out of {len(table_files)} expected files")
         
         # Extract ULB list from Part 1
-        if 'p1_1_1_2' in self.data: # Use the key defined in table_files
-            df_p1 = self.data['p1_1_1_2']
-            self.ulb_list = df_p1[['mp_id', 'municipality_name', 'district_name']].to_dict('records')
+        if ULB_MASTER_TABLE_KEY in self.data:
+            df_p1 = self.data[ULB_MASTER_TABLE_KEY]
+            available_columns = [
+                col for col in ['mp_id', 'municipality_name', 'district_name', 'region_name']
+                if col in df_p1.columns
+            ]
+            self.ulb_list = df_p1[available_columns].to_dict('records')
             self.logger.info(f"[OK] Found {len(self.ulb_list)} ULBs")
         else:
             self.logger.error("[Critical] Part 1 data not found - cannot extract ULB list")
@@ -122,6 +103,36 @@ class DataLoader:
         year_series = year_series.replace(r'(?i)^before1990$', '1989', regex=True)
         year_series = year_series.replace('', pd.NA)
         df['p7_comm_year'] = pd.to_numeric(year_series, errors='coerce')
+        return df
+
+    def _get_first_available_column(self, df: pd.DataFrame, preferred: str, fallbacks: List[str]) -> Optional[str]:
+        """Return first available column from preferred + fallback candidates."""
+        candidates = [preferred] + [col for col in fallbacks if col != preferred]
+        for column in candidates:
+            if column and column in df.columns:
+                return column
+        return None
+
+    def _add_portability_aliases(self, df: pd.DataFrame) -> pd.DataFrame:
+        """Add canonical aliases so legacy code can run across mp/cp/tp schemas."""
+        id_column = self._get_first_available_column(df, ENTITY_ID_COLUMN, ENTITY_ID_FALLBACKS)
+        if id_column and 'mp_id' not in df.columns:
+            df['mp_id'] = df[id_column]
+
+        name_column = self._get_first_available_column(df, ENTITY_NAME_COLUMN, ENTITY_NAME_FALLBACKS)
+        if name_column and 'municipality_name' not in df.columns:
+            df['municipality_name'] = df[name_column]
+
+        district_column = self._get_first_available_column(df, DISTRICT_COLUMN, DISTRICT_FALLBACKS)
+        if district_column and 'district_name' not in df.columns:
+            df['district_name'] = df[district_column]
+        elif 'district_name' not in df.columns:
+            df['district_name'] = ''
+
+        region_column = self._get_first_available_column(df, REGION_COLUMN, REGION_FALLBACKS)
+        if region_column and 'region_name' not in df.columns:
+            df['region_name'] = df[region_column]
+
         return df
     
     def get_ulb_data(self, mp_id, table_name):

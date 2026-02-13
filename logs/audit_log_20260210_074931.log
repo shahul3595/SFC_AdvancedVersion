@@ -1,0 +1,465 @@
+2026-02-10 07:49:31,127 - __main__ - INFO - ================================================================================
+2026-02-10 07:49:31,128 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 07:49:31,129 - __main__ - INFO - ================================================================================
+2026-02-10 07:49:31,129 - __main__ - INFO - Start Time: 2026-02-10 07:49:31
+2026-02-10 07:49:31,129 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-10 07:49:31,130 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-10 07:49:31,130 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 07:49:31,130 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:49:31,130 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 07:49:31,130 - __main__ - INFO - ================================================================================
+2026-02-10 07:49:31,160 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 07:49:31,161 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-10 07:49:31,162 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:49:31,162 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 07:49:31,163 - __main__ - INFO - ================================================================================
+2026-02-10 07:49:31,164 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 07:49:31,170 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-10 07:49:31,174 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-10 07:49:31,176 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-10 07:49:31,181 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-10 07:49:31,194 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-10 07:49:31,200 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-10 07:49:31,203 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-10 07:49:31,222 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-10 07:49:31,236 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-10 07:49:31,267 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-10 07:49:31,270 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-10 07:49:31,279 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-10 07:49:31,290 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-10 07:49:31,314 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-10 07:49:31,322 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-10 07:49:31,337 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-10 07:49:31,353 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-10 07:49:31,365 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-10 07:49:31,367 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-10 07:49:31,369 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-10 07:49:31,369 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-10 07:49:31,374 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-10 07:49:31,374 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-10 07:49:31,374 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-10 07:49:31,375 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:49:31,375 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-10 07:49:31,375 - __main__ - INFO - ================================================================================
+2026-02-10 07:49:31,376 - rule_executor - INFO - 
+Executing 125 enabled rules...
+2026-02-10 07:49:31,379 - rule_executor - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-10 07:51:25,763 - rule_executor - WARNING - Rule P9-21 skipped (non-numeric data in p9_9_12_gtot_fin_req)
+2026-02-10 07:51:26,438 - rule_executor - INFO - 
+[2/2] Executing 12 statistical rules...
+2026-02-10 07:51:26,439 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-01 - Commercial Property Ratio Outlier
+2026-02-10 07:51:29,394 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 07:51:29,395 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 07:51:29,395 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 07:51:29,396 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 07:51:29,398 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 07:51:29,399 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 07:51:29,400 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 07:51:29,401 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 07:51:29,402 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 07:51:29,402 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 07:51:29,403 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 07:51:29,404 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 07:51:29,405 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 07:51:29,406 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 07:51:29,406 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 07:51:29,407 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 07:51:29,411 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 07:51:29,412 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 07:51:29,413 - rule_executor - INFO -   [OK] Found 4 statistical outliers
+2026-02-10 07:51:29,413 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-02 - Industrial Property Ratio Outlier
+2026-02-10 07:51:36,236 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 07:51:36,237 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 07:51:36,237 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 07:51:36,238 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 07:51:36,239 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 07:51:36,240 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 07:51:36,240 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 07:51:36,242 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 07:51:36,242 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 07:51:36,242 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 07:51:36,243 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 07:51:36,243 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 07:51:36,243 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 07:51:36,245 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 07:51:36,246 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 07:51:36,248 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 07:51:36,249 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 07:51:36,250 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 07:51:36,250 - rule_executor - INFO -   [OK] Found 17 statistical outliers
+2026-02-10 07:51:36,251 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-03 - Property Tax Collection Efficiency (Current)
+2026-02-10 07:51:44,429 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 07:51:44,430 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-04 - Bus Stand Fee Performance
+2026-02-10 07:51:52,569 - rule_executor - INFO -   [OK] Found 22 statistical outliers
+2026-02-10 07:51:52,569 - rule_executor - INFO -   Evaluating statistical rule: P8-07 - Per Capita Water Supply (LPCD) Outlier
+2026-02-10 07:51:57,120 - rule_executor - WARNING -   Insufficient data for group 'pop_50k-200k' (0 ULBs), skipping
+2026-02-10 07:51:57,121 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-10 07:51:57,122 - rule_executor - INFO -   Evaluating statistical rule: P8-12 - Sewage Generation vs Water Supply Ratio Outlier
+2026-02-10 07:52:01,703 - rule_executor - INFO -   [OK] Found 36 statistical outliers
+2026-02-10 07:52:01,704 - rule_executor - INFO -   Evaluating statistical rule: P8-14 - Open Defecation Percentage Outlier
+2026-02-10 07:52:06,356 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 07:52:06,358 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 07:52:06,359 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 07:52:06,360 - rule_executor - WARNING -   Insufficient data for group 'Sivagangai' (2 ULBs), skipping
+2026-02-10 07:52:06,361 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 07:52:06,362 - rule_executor - WARNING -   Insufficient data for group 'Karur' (2 ULBs), skipping
+2026-02-10 07:52:06,362 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 07:52:06,363 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (1 ULBs), skipping
+2026-02-10 07:52:06,363 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 07:52:06,364 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 07:52:06,364 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 07:52:06,364 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 07:52:06,364 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 07:52:06,366 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 07:52:06,366 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 07:52:06,368 - rule_executor - WARNING -   Insufficient data for group 'Kallakurichi' (2 ULBs), skipping
+2026-02-10 07:52:06,370 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 07:52:06,370 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 07:52:06,370 - rule_executor - INFO -   [OK] Found 9 statistical outliers
+2026-02-10 07:52:06,371 - rule_executor - INFO -   Evaluating statistical rule: P8-16 - SWM Generation Per Capita Outlier
+2026-02-10 07:52:12,844 - rule_executor - INFO -   [OK] Found 44 statistical outliers
+2026-02-10 07:52:12,845 - rule_executor - INFO -   Evaluating statistical rule: P9-02 - Sanity: Cost per Unit (BT Roads) outlier check
+2026-02-10 07:52:15,846 - rule_executor - INFO -   [OK] Found 2 statistical outliers
+2026-02-10 07:52:15,847 - rule_executor - INFO -   Evaluating statistical rule: P9-09 - Cost Norms: CC Roads (Cost/Unit Outlier)
+2026-02-10 07:52:18,851 - rule_executor - INFO -   [OK] Found 6 statistical outliers
+2026-02-10 07:52:18,852 - rule_executor - INFO -   Evaluating statistical rule: P9-10 - Cost Norms: Storm Water Drains (Cost/Unit Outlier)
+2026-02-10 07:52:21,901 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 07:52:21,902 - rule_executor - INFO -   Evaluating statistical rule: P9-11 - Cost Norms: STP (Cost/Unit Outlier)
+2026-02-10 07:52:24,960 - rule_executor - INFO -   [OK] Found 1 statistical outliers
+2026-02-10 07:52:24,961 - rule_executor - INFO - 
+[OK] Total findings across all rules: 2062
+2026-02-10 07:52:24,961 - __main__ - INFO - [OK] Audit execution complete
+2026-02-10 07:52:24,962 - __main__ - INFO - [OK] Total findings: 2062
+2026-02-10 07:52:24,963 - __main__ - INFO - 
+Findings by Severity:
+2026-02-10 07:52:24,963 - __main__ - INFO -   • Critical: 241
+2026-02-10 07:52:24,971 - __main__ - INFO -   • High: 864
+2026-02-10 07:52:24,971 - __main__ - INFO -   • Medium: 883
+2026-02-10 07:52:24,972 - __main__ - INFO -   • Low: 74
+2026-02-10 07:52:24,973 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:52:24,973 - __main__ - INFO - STEP 4: Generating Individual ULB Reports (PDF)
+2026-02-10 07:52:24,974 - __main__ - INFO - ================================================================================
+2026-02-10 07:52:24,975 - report_generator - INFO - Reports will be saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports\Audit_20260210_075224
+2026-02-10 07:52:25,868 - report_generator - INFO - [OK] Generated report: Audit_Report_Chengalpattu_ID1.pdf
+2026-02-10 07:52:25,871 - __main__ - ERROR - Failed to generate report for Chengalpattu: 'fields_lines'
+2026-02-10 07:52:25,949 - report_generator - INFO - [OK] Generated report: Audit_Report_Madhuranthagam_ID3.pdf
+2026-02-10 07:52:25,952 - __main__ - ERROR - Failed to generate report for Madhuranthagam: 'fields_lines'
+2026-02-10 07:52:26,036 - report_generator - INFO - [OK] Generated report: Audit_Report_Mamallapuram_ID20.pdf
+2026-02-10 07:52:26,040 - __main__ - ERROR - Failed to generate report for Mamallapuram: 'fields_lines'
+2026-02-10 07:52:26,138 - report_generator - INFO - [OK] Generated report: Audit_Report_Maraimalainagar_ID2.pdf
+2026-02-10 07:52:26,142 - __main__ - ERROR - Failed to generate report for Maraimalainagar: 'fields_lines'
+2026-02-10 07:52:26,200 - report_generator - INFO - [OK] Generated report: Audit_Report_Nandhivaram_Guduvancheri_ID4.pdf
+2026-02-10 07:52:26,204 - __main__ - ERROR - Failed to generate report for Nandhivaram Guduvancheri: 'fields_lines'
+2026-02-10 07:52:26,289 - report_generator - INFO - [OK] Generated report: Audit_Report_Chidambaram_ID13.pdf
+2026-02-10 07:52:26,293 - __main__ - ERROR - Failed to generate report for Chidambaram: 'fields_lines'
+2026-02-10 07:52:26,369 - report_generator - INFO - [OK] Generated report: Audit_Report_Nellikuppam_ID16.pdf
+2026-02-10 07:52:26,373 - __main__ - ERROR - Failed to generate report for Nellikuppam: 'fields_lines'
+2026-02-10 07:52:26,451 - report_generator - INFO - [OK] Generated report: Audit_Report_Panruti_ID15.pdf
+2026-02-10 07:52:26,455 - __main__ - ERROR - Failed to generate report for Panruti: 'fields_lines'
+2026-02-10 07:52:26,558 - report_generator - INFO - [OK] Generated report: Audit_Report_Thittakudi_ID18.pdf
+2026-02-10 07:52:26,562 - __main__ - ERROR - Failed to generate report for Thittakudi: 'fields_lines'
+2026-02-10 07:52:26,648 - report_generator - INFO - [OK] Generated report: Audit_Report_Vadalur_ID17.pdf
+2026-02-10 07:52:26,651 - __main__ - ERROR - Failed to generate report for Vadalur: 'fields_lines'
+2026-02-10 07:52:26,770 - report_generator - INFO - [OK] Generated report: Audit_Report_Virudhachalam_ID14.pdf
+2026-02-10 07:52:26,775 - __main__ - ERROR - Failed to generate report for Virudhachalam: 'fields_lines'
+2026-02-10 07:52:26,854 - report_generator - INFO - [OK] Generated report: Audit_Report_Kundrathur_ID6.pdf
+2026-02-10 07:52:26,859 - __main__ - ERROR - Failed to generate report for Kundrathur: 'fields_lines'
+2026-02-10 07:52:26,940 - report_generator - INFO - [OK] Generated report: Audit_Report_Mangadu_ID5.pdf
+2026-02-10 07:52:26,945 - __main__ - ERROR - Failed to generate report for Mangadu: 'fields_lines'
+2026-02-10 07:52:27,022 - report_generator - INFO - [OK] Generated report: Audit_Report_Sriperumbuthur_ID19.pdf
+2026-02-10 07:52:27,025 - __main__ - ERROR - Failed to generate report for Sriperumbuthur: 'fields_lines'
+2026-02-10 07:52:27,098 - report_generator - INFO - [OK] Generated report: Audit_Report_Ponnamallee_ID8.pdf
+2026-02-10 07:52:27,103 - __main__ - ERROR - Failed to generate report for Ponnamallee: 'fields_lines'
+2026-02-10 07:52:27,218 - report_generator - INFO - [OK] Generated report: Audit_Report_Ponneri_ID11.pdf
+2026-02-10 07:52:27,222 - __main__ - ERROR - Failed to generate report for Ponneri: 'fields_lines'
+2026-02-10 07:52:27,304 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruninravur_ID12.pdf
+2026-02-10 07:52:27,308 - __main__ - ERROR - Failed to generate report for Thiruninravur: 'fields_lines'
+2026-02-10 07:52:27,402 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruthani_ID9.pdf
+2026-02-10 07:52:27,406 - __main__ - ERROR - Failed to generate report for Thiruthani: 'fields_lines'
+2026-02-10 07:52:27,487 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruvallur_ID7.pdf
+2026-02-10 07:52:27,491 - __main__ - ERROR - Failed to generate report for Thiruvallur: 'fields_lines'
+2026-02-10 07:52:27,585 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruverkadu_ID10.pdf
+2026-02-10 07:52:27,590 - __main__ - ERROR - Failed to generate report for Thiruverkadu: 'fields_lines'
+2026-02-10 07:52:27,729 - report_generator - INFO - [OK] Generated report: Audit_Report_Kodaikanal_ID30.pdf
+2026-02-10 07:52:27,732 - __main__ - ERROR - Failed to generate report for Kodaikanal: 'fields_lines'
+2026-02-10 07:52:27,814 - report_generator - INFO - [OK] Generated report: Audit_Report_Oddanchatram_ID32.pdf
+2026-02-10 07:52:27,818 - __main__ - ERROR - Failed to generate report for Oddanchatram: 'fields_lines'
+2026-02-10 07:52:27,905 - report_generator - INFO - [OK] Generated report: Audit_Report_Palani_ID31.pdf
+2026-02-10 07:52:27,909 - __main__ - ERROR - Failed to generate report for Palani: 'fields_lines'
+2026-02-10 07:52:27,982 - report_generator - INFO - [OK] Generated report: Audit_Report_Melur_ID22.pdf
+2026-02-10 07:52:27,987 - __main__ - ERROR - Failed to generate report for Melur: 'fields_lines'
+2026-02-10 07:52:28,044 - report_generator - INFO - [OK] Generated report: Audit_Report_Tirumangalam_ID21.pdf
+2026-02-10 07:52:28,047 - __main__ - ERROR - Failed to generate report for Tirumangalam: 'fields_lines'
+2026-02-10 07:52:28,156 - report_generator - INFO - [OK] Generated report: Audit_Report_Usilampatti_ID23.pdf
+2026-02-10 07:52:28,159 - __main__ - ERROR - Failed to generate report for Usilampatti: 'fields_lines'
+2026-02-10 07:52:28,241 - report_generator - INFO - [OK] Generated report: Audit_Report_Keelakarai_ID39.pdf
+2026-02-10 07:52:28,244 - __main__ - ERROR - Failed to generate report for Keelakarai: 'fields_lines'
+2026-02-10 07:52:28,366 - report_generator - INFO - [OK] Generated report: Audit_Report_Paramakudi_ID37.pdf
+2026-02-10 07:52:28,370 - __main__ - ERROR - Failed to generate report for Paramakudi: 'fields_lines'
+2026-02-10 07:52:28,457 - report_generator - INFO - [OK] Generated report: Audit_Report_Ramanathapuram_ID36.pdf
+2026-02-10 07:52:28,461 - __main__ - ERROR - Failed to generate report for Ramanathapuram: 'fields_lines'
+2026-02-10 07:52:28,560 - report_generator - INFO - [OK] Generated report: Audit_Report_Rameswaram_ID38.pdf
+2026-02-10 07:52:28,565 - __main__ - ERROR - Failed to generate report for Rameswaram: 'fields_lines'
+2026-02-10 07:52:28,630 - report_generator - INFO - [OK] Generated report: Audit_Report_Devakottai_ID34.pdf
+2026-02-10 07:52:28,634 - __main__ - ERROR - Failed to generate report for Devakottai: 'fields_lines'
+2026-02-10 07:52:28,754 - report_generator - INFO - [OK] Generated report: Audit_Report_Manamadurai_ID35.pdf
+2026-02-10 07:52:28,758 - __main__ - ERROR - Failed to generate report for Manamadurai: 'fields_lines'
+2026-02-10 07:52:28,847 - report_generator - INFO - [OK] Generated report: Audit_Report_Sivagangai_ID33.pdf
+2026-02-10 07:52:28,852 - __main__ - ERROR - Failed to generate report for Sivagangai: 'fields_lines'
+2026-02-10 07:52:28,942 - report_generator - INFO - [OK] Generated report: Audit_Report_Bodinayakanur_ID25.pdf
+2026-02-10 07:52:28,946 - __main__ - ERROR - Failed to generate report for Bodinayakanur: 'fields_lines'
+2026-02-10 07:52:29,034 - report_generator - INFO - [OK] Generated report: Audit_Report_Chinnamanur_ID28.pdf
+2026-02-10 07:52:29,037 - __main__ - ERROR - Failed to generate report for Chinnamanur: 'fields_lines'
+2026-02-10 07:52:29,123 - report_generator - INFO - [OK] Generated report: Audit_Report_Cumbum_ID26.pdf
+2026-02-10 07:52:29,127 - __main__ - ERROR - Failed to generate report for Cumbum: 'fields_lines'
+2026-02-10 07:52:29,191 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudalur_ID29.pdf
+2026-02-10 07:52:29,194 - __main__ - ERROR - Failed to generate report for Gudalur: 'fields_lines'
+2026-02-10 07:52:29,306 - report_generator - INFO - [OK] Generated report: Audit_Report_Periyakulam_ID27.pdf
+2026-02-10 07:52:29,310 - __main__ - ERROR - Failed to generate report for Periyakulam: 'fields_lines'
+2026-02-10 07:52:29,401 - report_generator - INFO - [OK] Generated report: Audit_Report_Theni-Allinagaram_ID24.pdf
+2026-02-10 07:52:29,404 - __main__ - ERROR - Failed to generate report for Theni-Allinagaram: 'fields_lines'
+2026-02-10 07:52:29,489 - report_generator - INFO - [OK] Generated report: Audit_Report_Dharmapuri_ID50.pdf
+2026-02-10 07:52:29,493 - __main__ - ERROR - Failed to generate report for Dharmapuri: 'fields_lines'
+2026-02-10 07:52:29,570 - report_generator - INFO - [OK] Generated report: Audit_Report_Harur_ID145.pdf
+2026-02-10 07:52:29,575 - __main__ - ERROR - Failed to generate report for Harur: 'fields_lines'
+2026-02-10 07:52:29,642 - report_generator - INFO - [OK] Generated report: Audit_Report_Kulithalai_ID52.pdf
+2026-02-10 07:52:29,646 - __main__ - ERROR - Failed to generate report for Kulithalai: 'fields_lines'
+2026-02-10 07:52:29,727 - report_generator - INFO - [OK] Generated report: Audit_Report_Pallapatti_ID54.pdf
+2026-02-10 07:52:29,732 - __main__ - ERROR - Failed to generate report for Pallapatti: 'fields_lines'
+2026-02-10 07:52:29,816 - report_generator - INFO - [OK] Generated report: Audit_Report_Pugalur_ID53.pdf
+2026-02-10 07:52:29,820 - __main__ - ERROR - Failed to generate report for Pugalur: 'fields_lines'
+2026-02-10 07:52:29,893 - report_generator - INFO - [OK] Generated report: Audit_Report_Krishnagiri_ID51.pdf
+2026-02-10 07:52:29,897 - __main__ - ERROR - Failed to generate report for Krishnagiri: 'fields_lines'
+2026-02-10 07:52:29,976 - report_generator - INFO - [OK] Generated report: Audit_Report_Komarapalayam_ID47.pdf
+2026-02-10 07:52:29,980 - __main__ - ERROR - Failed to generate report for Komarapalayam: 'fields_lines'
+2026-02-10 07:52:30,050 - report_generator - INFO - [OK] Generated report: Audit_Report_Pallipalayam_ID49.pdf
+2026-02-10 07:52:30,056 - __main__ - ERROR - Failed to generate report for Pallipalayam: 'fields_lines'
+2026-02-10 07:52:30,166 - report_generator - INFO - [OK] Generated report: Audit_Report_Rasipuram_ID48.pdf
+2026-02-10 07:52:30,171 - __main__ - ERROR - Failed to generate report for Rasipuram: 'fields_lines'
+2026-02-10 07:52:30,283 - report_generator - INFO - [OK] Generated report: Audit_Report_Tiruchengode__ID46.pdf
+2026-02-10 07:52:30,287 - __main__ - ERROR - Failed to generate report for Tiruchengode : 'fields_lines'
+2026-02-10 07:52:30,392 - report_generator - INFO - [OK] Generated report: Audit_Report_Attur_ID40.pdf
+2026-02-10 07:52:30,395 - __main__ - ERROR - Failed to generate report for Attur: 'fields_lines'
+2026-02-10 07:52:30,497 - report_generator - INFO - [OK] Generated report: Audit_Report_Edanganasalai_ID44.pdf
+2026-02-10 07:52:30,500 - __main__ - ERROR - Failed to generate report for Edanganasalai: 'fields_lines'
+2026-02-10 07:52:30,591 - report_generator - INFO - [OK] Generated report: Audit_Report_Idappadi_ID42.pdf
+2026-02-10 07:52:30,596 - __main__ - ERROR - Failed to generate report for Idappadi: 'fields_lines'
+2026-02-10 07:52:30,715 - report_generator - INFO - [OK] Generated report: Audit_Report_Mettur_ID41.pdf
+2026-02-10 07:52:30,718 - __main__ - ERROR - Failed to generate report for Mettur: 'fields_lines'
+2026-02-10 07:52:30,817 - report_generator - INFO - [OK] Generated report: Audit_Report_Narasingapuram_ID43.pdf
+2026-02-10 07:52:30,821 - __main__ - ERROR - Failed to generate report for Narasingapuram: 'fields_lines'
+2026-02-10 07:52:30,923 - report_generator - INFO - [OK] Generated report: Audit_Report_Sangakri_ID55.pdf
+2026-02-10 07:52:30,926 - __main__ - ERROR - Failed to generate report for Sangakri: 'fields_lines'
+2026-02-10 07:52:31,031 - report_generator - INFO - [OK] Generated report: Audit_Report_Tharamangalam_ID45.pdf
+2026-02-10 07:52:31,035 - __main__ - ERROR - Failed to generate report for Tharamangalam: 'fields_lines'
+2026-02-10 07:52:31,129 - report_generator - INFO - [OK] Generated report: Audit_Report_Ariyalur_ID74.pdf
+2026-02-10 07:52:31,135 - __main__ - ERROR - Failed to generate report for Ariyalur: 'fields_lines'
+2026-02-10 07:52:31,220 - report_generator - INFO - [OK] Generated report: Audit_Report_Jayankondam_ID75.pdf
+2026-02-10 07:52:31,223 - __main__ - ERROR - Failed to generate report for Jayankondam: 'fields_lines'
+2026-02-10 07:52:31,321 - report_generator - INFO - [OK] Generated report: Audit_Report_Mayiladuthurai_ID60.pdf
+2026-02-10 07:52:31,326 - __main__ - ERROR - Failed to generate report for Mayiladuthurai: 'fields_lines'
+2026-02-10 07:52:31,391 - report_generator - INFO - [OK] Generated report: Audit_Report_Sirkali_ID61.pdf
+2026-02-10 07:52:31,395 - __main__ - ERROR - Failed to generate report for Sirkali: 'fields_lines'
+2026-02-10 07:52:31,475 - report_generator - INFO - [OK] Generated report: Audit_Report_Nagappattinam_ID58.pdf
+2026-02-10 07:52:31,480 - __main__ - ERROR - Failed to generate report for Nagappattinam: 'fields_lines'
+2026-02-10 07:52:31,564 - report_generator - INFO - [OK] Generated report: Audit_Report_Vedaranyam_ID59.pdf
+2026-02-10 07:52:31,568 - __main__ - ERROR - Failed to generate report for Vedaranyam: 'fields_lines'
+2026-02-10 07:52:31,637 - report_generator - INFO - [OK] Generated report: Audit_Report_Perambalur_ID73.pdf
+2026-02-10 07:52:31,641 - __main__ - ERROR - Failed to generate report for Perambalur: 'fields_lines'
+2026-02-10 07:52:31,715 - report_generator - INFO - [OK] Generated report: Audit_Report_Aranthangi_ID67.pdf
+2026-02-10 07:52:31,718 - __main__ - ERROR - Failed to generate report for Aranthangi: 'fields_lines'
+2026-02-10 07:52:31,798 - report_generator - INFO - [OK] Generated report: Audit_Report_Adirampattinam_ID57.pdf
+2026-02-10 07:52:31,802 - __main__ - ERROR - Failed to generate report for Adirampattinam: 'fields_lines'
+2026-02-10 07:52:31,883 - report_generator - INFO - [OK] Generated report: Audit_Report_Pattukkottai_ID56.pdf
+2026-02-10 07:52:31,886 - __main__ - ERROR - Failed to generate report for Pattukkottai: 'fields_lines'
+2026-02-10 07:52:31,982 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruvaiyaru_ID66.pdf
+2026-02-10 07:52:31,986 - __main__ - ERROR - Failed to generate report for Thiruvaiyaru: 'fields_lines'
+2026-02-10 07:52:32,078 - report_generator - INFO - [OK] Generated report: Audit_Report_Koothanallur_ID65.pdf
+2026-02-10 07:52:32,082 - __main__ - ERROR - Failed to generate report for Koothanallur: 'fields_lines'
+2026-02-10 07:52:32,156 - report_generator - INFO - [OK] Generated report: Audit_Report_Mannargudi_ID63.pdf
+2026-02-10 07:52:32,160 - __main__ - ERROR - Failed to generate report for Mannargudi: 'fields_lines'
+2026-02-10 07:52:32,244 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruthuraipoondi_ID64.pdf
+2026-02-10 07:52:32,247 - __main__ - ERROR - Failed to generate report for Thiruthuraipoondi: 'fields_lines'
+2026-02-10 07:52:32,358 - report_generator - INFO - [OK] Generated report: Audit_Report_Tiruvarur_ID62.pdf
+2026-02-10 07:52:32,362 - __main__ - ERROR - Failed to generate report for Tiruvarur: 'fields_lines'
+2026-02-10 07:52:32,453 - report_generator - INFO - [OK] Generated report: Audit_Report_Lalgudi_ID72.pdf
+2026-02-10 07:52:32,456 - __main__ - ERROR - Failed to generate report for Lalgudi: 'fields_lines'
+2026-02-10 07:52:32,523 - report_generator - INFO - [OK] Generated report: Audit_Report_Manapparai_ID68.pdf
+2026-02-10 07:52:32,527 - __main__ - ERROR - Failed to generate report for Manapparai: 'fields_lines'
+2026-02-10 07:52:32,644 - report_generator - INFO - [OK] Generated report: Audit_Report_Musiri_ID71.pdf
+2026-02-10 07:52:32,648 - __main__ - ERROR - Failed to generate report for Musiri: 'fields_lines'
+2026-02-10 07:52:32,750 - report_generator - INFO - [OK] Generated report: Audit_Report_Thuraiyur_ID69.pdf
+2026-02-10 07:52:32,754 - __main__ - ERROR - Failed to generate report for Thuraiyur: 'fields_lines'
+2026-02-10 07:52:32,826 - report_generator - INFO - [OK] Generated report: Audit_Report_Thuvakudi_ID70.pdf
+2026-02-10 07:52:32,830 - __main__ - ERROR - Failed to generate report for Thuvakudi: 'fields_lines'
+2026-02-10 07:52:32,992 - report_generator - INFO - [OK] Generated report: Audit_Report_Colachel_ID112.pdf
+2026-02-10 07:52:32,997 - __main__ - ERROR - Failed to generate report for Colachel: 'fields_lines'
+2026-02-10 07:52:33,089 - report_generator - INFO - [OK] Generated report: Audit_Report_kanyakumari_ID121.pdf
+2026-02-10 07:52:33,093 - __main__ - ERROR - Failed to generate report for kanyakumari: 'fields_lines'
+2026-02-10 07:52:33,181 - report_generator - INFO - [OK] Generated report: Audit_Report_Kollengodu_ID115.pdf
+2026-02-10 07:52:33,184 - __main__ - ERROR - Failed to generate report for Kollengodu: 'fields_lines'
+2026-02-10 07:52:33,273 - report_generator - INFO - [OK] Generated report: Audit_Report_Kuzhithurai_ID114.pdf
+2026-02-10 07:52:33,276 - __main__ - ERROR - Failed to generate report for Kuzhithurai: 'fields_lines'
+2026-02-10 07:52:33,384 - report_generator - INFO - [OK] Generated report: Audit_Report_Padmanabhapuram__ID113.pdf
+2026-02-10 07:52:33,388 - __main__ - ERROR - Failed to generate report for Padmanabhapuram : 'fields_lines'
+2026-02-10 07:52:33,509 - report_generator - INFO - [OK] Generated report: Audit_Report_Kadayanallur_ID102.pdf
+2026-02-10 07:52:33,514 - __main__ - ERROR - Failed to generate report for Kadayanallur: 'fields_lines'
+2026-02-10 07:52:33,616 - report_generator - INFO - [OK] Generated report: Audit_Report_Puliyangudi_ID104.pdf
+2026-02-10 07:52:33,621 - __main__ - ERROR - Failed to generate report for Puliyangudi: 'fields_lines'
+2026-02-10 07:52:33,702 - report_generator - INFO - [OK] Generated report: Audit_Report_Sankarankoil_ID101.pdf
+2026-02-10 07:52:33,707 - __main__ - ERROR - Failed to generate report for Sankarankoil: 'fields_lines'
+2026-02-10 07:52:33,819 - report_generator - INFO - [OK] Generated report: Audit_Report_Sengottai_ID120.pdf
+2026-02-10 07:52:33,824 - __main__ - ERROR - Failed to generate report for Sengottai: 'fields_lines'
+2026-02-10 07:52:33,925 - report_generator - INFO - [OK] Generated report: Audit_Report_Surandai_ID105.pdf
+2026-02-10 07:52:33,929 - __main__ - ERROR - Failed to generate report for Surandai: 'fields_lines'
+2026-02-10 07:52:34,025 - report_generator - INFO - [OK] Generated report: Audit_Report_Tenkasi_ID100.pdf
+2026-02-10 07:52:34,029 - __main__ - ERROR - Failed to generate report for Tenkasi: 'fields_lines'
+2026-02-10 07:52:34,102 - report_generator - INFO - [OK] Generated report: Audit_Report_Kayalpattinam_ID110.pdf
+2026-02-10 07:52:34,106 - __main__ - ERROR - Failed to generate report for Kayalpattinam: 'fields_lines'
+2026-02-10 07:52:34,213 - report_generator - INFO - [OK] Generated report: Audit_Report_Kovilpatti_ID109.pdf
+2026-02-10 07:52:34,218 - __main__ - ERROR - Failed to generate report for Kovilpatti: 'fields_lines'
+2026-02-10 07:52:34,333 - report_generator - INFO - [OK] Generated report: Audit_Report_Tiruchendur_ID111.pdf
+2026-02-10 07:52:34,338 - __main__ - ERROR - Failed to generate report for Tiruchendur: 'fields_lines'
+2026-02-10 07:52:34,412 - report_generator - INFO - [OK] Generated report: Audit_Report_Ambasamudram_ID106.pdf
+2026-02-10 07:52:34,416 - __main__ - ERROR - Failed to generate report for Ambasamudram: 'fields_lines'
+2026-02-10 07:52:34,509 - report_generator - INFO - [OK] Generated report: Audit_Report_Kalakaad_ID108.pdf
+2026-02-10 07:52:34,513 - __main__ - ERROR - Failed to generate report for Kalakaad: 'fields_lines'
+2026-02-10 07:52:34,583 - report_generator - INFO - [OK] Generated report: Audit_Report_Vickramasingapuram_ID107.pdf
+2026-02-10 07:52:34,589 - __main__ - ERROR - Failed to generate report for Vickramasingapuram: 'fields_lines'
+2026-02-10 07:52:34,661 - report_generator - INFO - [OK] Generated report: Audit_Report_Aruppukottai_ID117.pdf
+2026-02-10 07:52:34,665 - __main__ - ERROR - Failed to generate report for Aruppukottai: 'fields_lines'
+2026-02-10 07:52:34,745 - report_generator - INFO - [OK] Generated report: Audit_Report_Rajapalayam_ID116.pdf
+2026-02-10 07:52:34,749 - __main__ - ERROR - Failed to generate report for Rajapalayam: 'fields_lines'
+2026-02-10 07:52:34,828 - report_generator - INFO - [OK] Generated report: Audit_Report_Sattur_ID119.pdf
+2026-02-10 07:52:34,833 - __main__ - ERROR - Failed to generate report for Sattur: 'fields_lines'
+2026-02-10 07:52:34,924 - report_generator - INFO - [OK] Generated report: Audit_Report_Srivilliputhur_ID118.pdf
+2026-02-10 07:52:34,929 - __main__ - ERROR - Failed to generate report for Srivilliputhur: 'fields_lines'
+2026-02-10 07:52:35,034 - report_generator - INFO - [OK] Generated report: Audit_Report_virudhunagar_ID103.pdf
+2026-02-10 07:52:35,037 - __main__ - ERROR - Failed to generate report for virudhunagar: 'fields_lines'
+2026-02-10 07:52:35,104 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudalur_(CBE)_ID79.pdf
+2026-02-10 07:52:35,108 - __main__ - ERROR - Failed to generate report for Gudalur (CBE): 'fields_lines'
+2026-02-10 07:52:35,201 - report_generator - INFO - [OK] Generated report: Audit_Report_Karamadai_ID80.pdf
+2026-02-10 07:52:35,207 - __main__ - ERROR - Failed to generate report for Karamadai: 'fields_lines'
+2026-02-10 07:52:35,316 - report_generator - INFO - [OK] Generated report: Audit_Report_Karumathampatti_ID81.pdf
+2026-02-10 07:52:35,321 - __main__ - ERROR - Failed to generate report for Karumathampatti: 'fields_lines'
+2026-02-10 07:52:35,422 - report_generator - INFO - [OK] Generated report: Audit_Report_Madukkarai_ID82.pdf
+2026-02-10 07:52:35,426 - __main__ - ERROR - Failed to generate report for Madukkarai: 'fields_lines'
+2026-02-10 07:52:35,559 - report_generator - INFO - [OK] Generated report: Audit_Report_Mettupalayam_ID77.pdf
+2026-02-10 07:52:35,562 - __main__ - ERROR - Failed to generate report for Mettupalayam: 'fields_lines'
+2026-02-10 07:52:35,680 - report_generator - INFO - [OK] Generated report: Audit_Report_Pollachi_ID76.pdf
+2026-02-10 07:52:35,684 - __main__ - ERROR - Failed to generate report for Pollachi: 'fields_lines'
+2026-02-10 07:52:35,813 - report_generator - INFO - [OK] Generated report: Audit_Report_Valparai_ID78.pdf
+2026-02-10 07:52:35,819 - __main__ - ERROR - Failed to generate report for Valparai: 'fields_lines'
+2026-02-10 07:52:35,920 - report_generator - INFO - [OK] Generated report: Audit_Report_Bhavani_ID91.pdf
+2026-02-10 07:52:35,925 - __main__ - ERROR - Failed to generate report for Bhavani: 'fields_lines'
+2026-02-10 07:52:36,016 - report_generator - INFO - [OK] Generated report: Audit_Report_Gobichettipalayam_ID89.pdf
+2026-02-10 07:52:36,020 - __main__ - ERROR - Failed to generate report for Gobichettipalayam: 'fields_lines'
+2026-02-10 07:52:36,125 - report_generator - INFO - [OK] Generated report: Audit_Report_Perundurai_ID97.pdf
+2026-02-10 07:52:36,129 - __main__ - ERROR - Failed to generate report for Perundurai: 'fields_lines'
+2026-02-10 07:52:36,228 - report_generator - INFO - [OK] Generated report: Audit_Report_Punjaipuliampatti_ID92.pdf
+2026-02-10 07:52:36,233 - __main__ - ERROR - Failed to generate report for Punjaipuliampatti: 'fields_lines'
+2026-02-10 07:52:36,341 - report_generator - INFO - [OK] Generated report: Audit_Report_Sathyamangalam_ID90.pdf
+2026-02-10 07:52:36,345 - __main__ - ERROR - Failed to generate report for Sathyamangalam: 'fields_lines'
+2026-02-10 07:52:36,446 - report_generator - INFO - [OK] Generated report: Audit_Report_Coonoor_ID94.pdf
+2026-02-10 07:52:36,451 - __main__ - ERROR - Failed to generate report for Coonoor: 'fields_lines'
+2026-02-10 07:52:36,538 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudalur_(Nilgiris)_ID95.pdf
+2026-02-10 07:52:36,542 - __main__ - ERROR - Failed to generate report for Gudalur (Nilgiris): 'fields_lines'
+2026-02-10 07:52:36,615 - report_generator - INFO - [OK] Generated report: Audit_Report_Kotagiri_ID99.pdf
+2026-02-10 07:52:36,619 - __main__ - ERROR - Failed to generate report for Kotagiri: 'fields_lines'
+2026-02-10 07:52:36,707 - report_generator - INFO - [OK] Generated report: Audit_Report_Nelliyalam_ID96.pdf
+2026-02-10 07:52:36,711 - __main__ - ERROR - Failed to generate report for Nelliyalam: 'fields_lines'
+2026-02-10 07:52:36,799 - report_generator - INFO - [OK] Generated report: Audit_Report_Udhagamandalam_ID93.pdf
+2026-02-10 07:52:36,803 - __main__ - ERROR - Failed to generate report for Udhagamandalam: 'fields_lines'
+2026-02-10 07:52:36,883 - report_generator - INFO - [OK] Generated report: Audit_Report_Avinasi_ID98.pdf
+2026-02-10 07:52:36,886 - __main__ - ERROR - Failed to generate report for Avinasi: 'fields_lines'
+2026-02-10 07:52:36,993 - report_generator - INFO - [OK] Generated report: Audit_Report_Dharapuram_ID84.pdf
+2026-02-10 07:52:36,996 - __main__ - ERROR - Failed to generate report for Dharapuram: 'fields_lines'
+2026-02-10 07:52:37,086 - report_generator - INFO - [OK] Generated report: Audit_Report_Kangeyam_ID85.pdf
+2026-02-10 07:52:37,090 - __main__ - ERROR - Failed to generate report for Kangeyam: 'fields_lines'
+2026-02-10 07:52:37,168 - report_generator - INFO - [OK] Generated report: Audit_Report_Palladam_ID86.pdf
+2026-02-10 07:52:37,173 - __main__ - ERROR - Failed to generate report for Palladam: 'fields_lines'
+2026-02-10 07:52:37,263 - report_generator - INFO - [OK] Generated report: Audit_Report_Thirumuruganpoondi_ID88.pdf
+2026-02-10 07:52:37,268 - __main__ - ERROR - Failed to generate report for Thirumuruganpoondi: 'fields_lines'
+2026-02-10 07:52:37,381 - report_generator - INFO - [OK] Generated report: Audit_Report_Udumalpet_ID83.pdf
+2026-02-10 07:52:37,387 - __main__ - ERROR - Failed to generate report for Udumalpet: 'fields_lines'
+2026-02-10 07:52:37,477 - report_generator - INFO - [OK] Generated report: Audit_Report_Vellakovil_ID87.pdf
+2026-02-10 07:52:37,481 - __main__ - ERROR - Failed to generate report for Vellakovil: 'fields_lines'
+2026-02-10 07:52:37,570 - report_generator - INFO - [OK] Generated report: Audit_Report_Kallakurichi_ID140.pdf
+2026-02-10 07:52:37,573 - __main__ - ERROR - Failed to generate report for Kallakurichi: 'fields_lines'
+2026-02-10 07:52:37,665 - report_generator - INFO - [OK] Generated report: Audit_Report_Tirukkoyilur_ID142.pdf
+2026-02-10 07:52:37,668 - __main__ - ERROR - Failed to generate report for Tirukkoyilur: 'fields_lines'
+2026-02-10 07:52:37,769 - report_generator - INFO - [OK] Generated report: Audit_Report_Ulundurpettai_ID141.pdf
+2026-02-10 07:52:37,772 - __main__ - ERROR - Failed to generate report for Ulundurpettai: 'fields_lines'
+2026-02-10 07:52:37,850 - report_generator - INFO - [OK] Generated report: Audit_Report_Arakkonam_ID129.pdf
+2026-02-10 07:52:37,855 - __main__ - ERROR - Failed to generate report for Arakkonam: 'fields_lines'
+2026-02-10 07:52:37,936 - report_generator - INFO - [OK] Generated report: Audit_Report_Arcot_ID130.pdf
+2026-02-10 07:52:37,940 - __main__ - ERROR - Failed to generate report for Arcot: 'fields_lines'
+2026-02-10 07:52:38,020 - report_generator - INFO - [OK] Generated report: Audit_Report_Melvisharam_ID131.pdf
+2026-02-10 07:52:38,026 - __main__ - ERROR - Failed to generate report for Melvisharam: 'fields_lines'
+2026-02-10 07:52:38,130 - report_generator - INFO - [OK] Generated report: Audit_Report_Ranipet_ID128.pdf
+2026-02-10 07:52:38,134 - __main__ - ERROR - Failed to generate report for Ranipet: 'fields_lines'
+2026-02-10 07:52:38,282 - report_generator - INFO - [OK] Generated report: Audit_Report_Sholinghur_ID133.pdf
+2026-02-10 07:52:38,286 - __main__ - ERROR - Failed to generate report for Sholinghur: 'fields_lines'
+2026-02-10 07:52:38,349 - report_generator - INFO - [OK] Generated report: Audit_Report_Walajapet_ID132.pdf
+2026-02-10 07:52:38,353 - __main__ - ERROR - Failed to generate report for Walajapet: 'fields_lines'
+2026-02-10 07:52:38,445 - report_generator - INFO - [OK] Generated report: Audit_Report_Ambur_ID125.pdf
+2026-02-10 07:52:38,449 - __main__ - ERROR - Failed to generate report for Ambur: 'fields_lines'
+2026-02-10 07:52:38,526 - report_generator - INFO - [OK] Generated report: Audit_Report_Jolarpet_ID126.pdf
+2026-02-10 07:52:38,532 - __main__ - ERROR - Failed to generate report for Jolarpet: 'fields_lines'
+2026-02-10 07:52:38,668 - report_generator - INFO - [OK] Generated report: Audit_Report_Thirupathur_ID124.pdf
+2026-02-10 07:52:38,671 - __main__ - ERROR - Failed to generate report for Thirupathur: 'fields_lines'
+2026-02-10 07:52:38,793 - report_generator - INFO - [OK] Generated report: Audit_Report_Vaniyambadi_ID127.pdf
+2026-02-10 07:52:38,797 - __main__ - ERROR - Failed to generate report for Vaniyambadi: 'fields_lines'
+2026-02-10 07:52:38,932 - report_generator - INFO - [OK] Generated report: Audit_Report_Arani_ID134.pdf
+2026-02-10 07:52:38,936 - __main__ - ERROR - Failed to generate report for Arani: 'fields_lines'
+2026-02-10 07:52:39,025 - report_generator - INFO - [OK] Generated report: Audit_Report_Polur_ID144.pdf
+2026-02-10 07:52:39,028 - __main__ - ERROR - Failed to generate report for Polur: 'fields_lines'
+2026-02-10 07:52:39,113 - report_generator - INFO - [OK] Generated report: Audit_Report_Senkam_ID143.pdf
+2026-02-10 07:52:39,116 - __main__ - ERROR - Failed to generate report for Senkam: 'fields_lines'
+2026-02-10 07:52:39,248 - report_generator - INFO - [OK] Generated report: Audit_Report_Thirvathipuram_ID135.pdf
+2026-02-10 07:52:39,252 - __main__ - ERROR - Failed to generate report for Thirvathipuram: 'fields_lines'
+2026-02-10 07:52:39,315 - report_generator - INFO - [OK] Generated report: Audit_Report_Vandavasi_ID136.pdf
+2026-02-10 07:52:39,319 - __main__ - ERROR - Failed to generate report for Vandavasi: 'fields_lines'
+2026-02-10 07:52:39,389 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudiyatham_ID122.pdf
+2026-02-10 07:52:39,394 - __main__ - ERROR - Failed to generate report for Gudiyatham: 'fields_lines'
+2026-02-10 07:52:39,471 - report_generator - INFO - [OK] Generated report: Audit_Report_Pernampet_ID123.pdf
+2026-02-10 07:52:39,476 - __main__ - ERROR - Failed to generate report for Pernampet: 'fields_lines'
+2026-02-10 07:52:39,576 - report_generator - INFO - [OK] Generated report: Audit_Report_Kottakuppam_ID139.pdf
+2026-02-10 07:52:39,581 - __main__ - ERROR - Failed to generate report for Kottakuppam: 'fields_lines'
+2026-02-10 07:52:39,684 - report_generator - INFO - [OK] Generated report: Audit_Report_Tindivanam_ID138.pdf
+2026-02-10 07:52:39,688 - __main__ - ERROR - Failed to generate report for Tindivanam: 'fields_lines'
+2026-02-10 07:52:39,795 - report_generator - INFO - [OK] Generated report: Audit_Report_Villupuram_ID137.pdf
+2026-02-10 07:52:39,801 - __main__ - ERROR - Failed to generate report for Villupuram: 'fields_lines'
+2026-02-10 07:52:39,802 - __main__ - INFO - [OK] Generated 0 ULB reports
+2026-02-10 07:52:39,802 - __main__ - INFO - [OK] Generated 0 ULB Excel reports
+2026-02-10 07:52:39,802 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:52:39,802 - __main__ - INFO - STEP 5: Generating Master Dashboard (Excel)
+2026-02-10 07:52:39,803 - __main__ - INFO - ================================================================================
+2026-02-10 07:52:41,241 - report_generator - INFO - [OK] Generated master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 07:52:41,242 - __main__ - INFO - [OK] Master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 07:52:42,180 - report_generator - INFO - [OK] Generated detailed report: Master_Detailed_Report.xlsx
+2026-02-10 07:52:42,181 - __main__ - INFO - [OK] Detailed report: Master_Detailed_Report.xlsx
+2026-02-10 07:52:42,181 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:52:42,182 - __main__ - INFO - AUDIT FRAMEWORK EXECUTION COMPLETE
+2026-02-10 07:52:42,182 - __main__ - INFO - ================================================================================
+2026-02-10 07:52:42,183 - __main__ - INFO - End Time: 2026-02-10 07:52:42
+2026-02-10 07:52:42,183 - __main__ - INFO - 
+All reports saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 07:52:42,184 - __main__ - INFO - 
+SUMMARY:
+2026-02-10 07:52:42,184 - __main__ - INFO -   • ULBs Processed: 145
+2026-02-10 07:52:42,184 - __main__ - INFO -   • Total Findings: 2062
+2026-02-10 07:52:42,185 - __main__ - INFO -   • Individual Reports: 0
+2026-02-10 07:52:42,185 - __main__ - INFO -   • Individual Excel Reports: 0
+2026-02-10 07:52:42,186 - __main__ - INFO -   • Master Dashboard: 1
+2026-02-10 07:52:42,186 - __main__ - INFO -   • Detailed Report: 1
+2026-02-10 07:52:42,187 - __main__ - INFO - 
+[OK] Audit execution successful!

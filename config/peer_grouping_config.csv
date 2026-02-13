@@ -1,0 +1,4 @@
+﻿peer_type,table_name,column_name,description
+population_size,p1_1_1_2,p1_1_3_4_tot_25_no,Population column from Part 1
+district,p1_1_1_2,district_name,District column from Part 1 master table
+municipality_grade,p1_1_1_2,p1_1_1_2_grade,Municipality grade column from

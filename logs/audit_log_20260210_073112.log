@@ -1,0 +1,320 @@
+2026-02-10 07:31:12,373 - __main__ - INFO - ================================================================================
+2026-02-10 07:31:12,374 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 07:31:12,374 - __main__ - INFO - ================================================================================
+2026-02-10 07:31:12,374 - __main__ - INFO - Start Time: 2026-02-10 07:31:12
+2026-02-10 07:31:12,375 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-10 07:31:12,381 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-10 07:31:12,382 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 07:31:12,382 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:31:12,382 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 07:31:12,382 - __main__ - INFO - ================================================================================
+2026-02-10 07:31:12,407 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 07:31:12,407 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-10 07:31:12,408 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:31:12,408 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 07:31:12,409 - __main__ - INFO - ================================================================================
+2026-02-10 07:31:12,410 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 07:31:12,416 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-10 07:31:12,418 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-10 07:31:12,419 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-10 07:31:12,425 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-10 07:31:12,438 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-10 07:31:12,447 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-10 07:31:12,449 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-10 07:31:12,471 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-10 07:31:12,488 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-10 07:31:12,522 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-10 07:31:12,527 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-10 07:31:12,534 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-10 07:31:12,544 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-10 07:31:12,572 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-10 07:31:12,580 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-10 07:31:12,595 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-10 07:31:12,612 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-10 07:31:12,623 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-10 07:31:12,626 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-10 07:31:12,628 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-10 07:31:12,628 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-10 07:31:12,630 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-10 07:31:12,630 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-10 07:31:12,631 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-10 07:31:12,631 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:31:12,631 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-10 07:31:12,631 - __main__ - INFO - ================================================================================
+2026-02-10 07:31:12,632 - rule_executor - INFO - 
+Executing 125 enabled rules...
+2026-02-10 07:31:12,633 - rule_executor - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-10 07:34:53,426 - rule_executor - WARNING - Rule P9-21 skipped (non-numeric data in p9_9_12_gtot_fin_req)
+2026-02-10 07:34:55,182 - rule_executor - INFO - 
+[2/2] Executing 12 statistical rules...
+2026-02-10 07:34:55,183 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-01 - Commercial Property Ratio Outlier
+2026-02-10 07:35:00,034 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 07:35:00,035 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 07:35:00,035 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 07:35:00,036 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 07:35:00,037 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 07:35:00,037 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 07:35:00,037 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 07:35:00,038 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 07:35:00,039 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 07:35:00,039 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 07:35:00,039 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 07:35:00,040 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 07:35:00,040 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 07:35:00,042 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 07:35:00,042 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 07:35:00,043 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 07:35:00,045 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 07:35:00,045 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 07:35:00,045 - rule_executor - INFO -   [OK] Found 4 statistical outliers
+2026-02-10 07:35:00,046 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-02 - Industrial Property Ratio Outlier
+2026-02-10 07:35:04,967 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 07:35:04,968 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 07:35:04,969 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 07:35:04,969 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 07:35:04,970 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 07:35:04,970 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 07:35:04,971 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 07:35:04,972 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 07:35:04,972 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 07:35:04,972 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 07:35:04,972 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 07:35:04,973 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 07:35:04,973 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 07:35:04,974 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 07:35:04,975 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 07:35:04,976 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 07:35:04,977 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 07:35:04,978 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 07:35:04,978 - rule_executor - INFO -   [OK] Found 17 statistical outliers
+2026-02-10 07:35:04,978 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-03 - Property Tax Collection Efficiency (Current)
+2026-02-10 07:35:09,999 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 07:35:09,999 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-04 - Bus Stand Fee Performance
+2026-02-10 07:35:14,967 - rule_executor - INFO -   [OK] Found 22 statistical outliers
+2026-02-10 07:35:14,967 - rule_executor - INFO -   Evaluating statistical rule: P8-07 - Per Capita Water Supply (LPCD) Outlier
+2026-02-10 07:35:17,640 - rule_executor - WARNING -   Insufficient data for group 'pop_50k-200k' (0 ULBs), skipping
+2026-02-10 07:35:17,641 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-10 07:35:17,641 - rule_executor - INFO -   Evaluating statistical rule: P8-12 - Sewage Generation vs Water Supply Ratio Outlier
+2026-02-10 07:35:20,188 - rule_executor - INFO -   [OK] Found 36 statistical outliers
+2026-02-10 07:35:20,189 - rule_executor - INFO -   Evaluating statistical rule: P8-14 - Open Defecation Percentage Outlier
+2026-02-10 07:35:23,043 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 07:35:23,044 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 07:35:23,045 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 07:35:23,045 - rule_executor - WARNING -   Insufficient data for group 'Sivagangai' (2 ULBs), skipping
+2026-02-10 07:35:23,046 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 07:35:23,046 - rule_executor - WARNING -   Insufficient data for group 'Karur' (2 ULBs), skipping
+2026-02-10 07:35:23,046 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 07:35:23,047 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (1 ULBs), skipping
+2026-02-10 07:35:23,047 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 07:35:23,047 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 07:35:23,048 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 07:35:23,048 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 07:35:23,048 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 07:35:23,050 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 07:35:23,050 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 07:35:23,052 - rule_executor - WARNING -   Insufficient data for group 'Kallakurichi' (2 ULBs), skipping
+2026-02-10 07:35:23,053 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 07:35:23,054 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 07:35:23,054 - rule_executor - INFO -   [OK] Found 9 statistical outliers
+2026-02-10 07:35:23,054 - rule_executor - INFO -   Evaluating statistical rule: P8-16 - SWM Generation Per Capita Outlier
+2026-02-10 07:35:27,218 - rule_executor - INFO -   [OK] Found 44 statistical outliers
+2026-02-10 07:35:27,219 - rule_executor - INFO -   Evaluating statistical rule: P9-02 - Sanity: Cost per Unit (BT Roads) outlier check
+2026-02-10 07:35:29,125 - rule_executor - INFO -   [OK] Found 2 statistical outliers
+2026-02-10 07:35:29,125 - rule_executor - INFO -   Evaluating statistical rule: P9-09 - Cost Norms: CC Roads (Cost/Unit Outlier)
+2026-02-10 07:35:30,036 - rule_executor - INFO -   [OK] Found 6 statistical outliers
+2026-02-10 07:35:30,037 - rule_executor - INFO -   Evaluating statistical rule: P9-10 - Cost Norms: Storm Water Drains (Cost/Unit Outlier)
+2026-02-10 07:35:30,833 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 07:35:30,834 - rule_executor - INFO -   Evaluating statistical rule: P9-11 - Cost Norms: STP (Cost/Unit Outlier)
+2026-02-10 07:35:31,710 - rule_executor - INFO -   [OK] Found 1 statistical outliers
+2026-02-10 07:35:31,711 - rule_executor - INFO - 
+[OK] Total findings across all rules: 2062
+2026-02-10 07:35:31,712 - __main__ - INFO - [OK] Audit execution complete
+2026-02-10 07:35:31,712 - __main__ - INFO - [OK] Total findings: 2062
+2026-02-10 07:35:31,713 - __main__ - INFO - 
+Findings by Severity:
+2026-02-10 07:35:31,713 - __main__ - INFO -   • Critical: 241
+2026-02-10 07:35:31,713 - __main__ - INFO -   • High: 864
+2026-02-10 07:35:31,714 - __main__ - INFO -   • Medium: 883
+2026-02-10 07:35:31,714 - __main__ - INFO -   • Low: 74
+2026-02-10 07:35:31,714 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:35:31,715 - __main__ - INFO - STEP 4: Generating Individual ULB Reports (PDF)
+2026-02-10 07:35:31,715 - __main__ - INFO - ================================================================================
+2026-02-10 07:35:31,716 - report_generator - INFO - Reports will be saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports\Audit_20260210_073531
+2026-02-10 07:35:31,980 - __main__ - ERROR - Failed to generate report for Chengalpattu: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,981 - __main__ - ERROR - Failed to generate report for Madhuranthagam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,983 - __main__ - ERROR - Failed to generate report for Mamallapuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,984 - __main__ - ERROR - Failed to generate report for Maraimalainagar: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,985 - __main__ - ERROR - Failed to generate report for Nandhivaram Guduvancheri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,987 - __main__ - ERROR - Failed to generate report for Chidambaram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,988 - __main__ - ERROR - Failed to generate report for Nellikuppam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,989 - __main__ - ERROR - Failed to generate report for Panruti: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,990 - __main__ - ERROR - Failed to generate report for Thittakudi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,991 - __main__ - ERROR - Failed to generate report for Vadalur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,992 - __main__ - ERROR - Failed to generate report for Virudhachalam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,993 - __main__ - ERROR - Failed to generate report for Kundrathur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,994 - __main__ - ERROR - Failed to generate report for Mangadu: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,996 - __main__ - ERROR - Failed to generate report for Sriperumbuthur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,997 - __main__ - ERROR - Failed to generate report for Ponnamallee: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:31,998 - __main__ - ERROR - Failed to generate report for Ponneri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,000 - __main__ - ERROR - Failed to generate report for Thiruninravur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,001 - __main__ - ERROR - Failed to generate report for Thiruthani: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,002 - __main__ - ERROR - Failed to generate report for Thiruvallur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,003 - __main__ - ERROR - Failed to generate report for Thiruverkadu: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,004 - __main__ - ERROR - Failed to generate report for Kodaikanal: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,005 - __main__ - ERROR - Failed to generate report for Oddanchatram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,006 - __main__ - ERROR - Failed to generate report for Palani: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,007 - __main__ - ERROR - Failed to generate report for Melur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,008 - __main__ - ERROR - Failed to generate report for Tirumangalam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,011 - __main__ - ERROR - Failed to generate report for Usilampatti: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,013 - __main__ - ERROR - Failed to generate report for Keelakarai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,014 - __main__ - ERROR - Failed to generate report for Paramakudi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,016 - __main__ - ERROR - Failed to generate report for Ramanathapuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,018 - __main__ - ERROR - Failed to generate report for Rameswaram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,019 - __main__ - ERROR - Failed to generate report for Devakottai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,020 - __main__ - ERROR - Failed to generate report for Manamadurai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,021 - __main__ - ERROR - Failed to generate report for Sivagangai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,022 - __main__ - ERROR - Failed to generate report for Bodinayakanur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,023 - __main__ - ERROR - Failed to generate report for Chinnamanur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,024 - __main__ - ERROR - Failed to generate report for Cumbum: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,025 - __main__ - ERROR - Failed to generate report for Gudalur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,026 - __main__ - ERROR - Failed to generate report for Periyakulam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,029 - __main__ - ERROR - Failed to generate report for Theni-Allinagaram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,030 - __main__ - ERROR - Failed to generate report for Dharmapuri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,032 - __main__ - ERROR - Failed to generate report for Harur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,033 - __main__ - ERROR - Failed to generate report for Kulithalai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,034 - __main__ - ERROR - Failed to generate report for Pallapatti: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,035 - __main__ - ERROR - Failed to generate report for Pugalur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,036 - __main__ - ERROR - Failed to generate report for Krishnagiri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,037 - __main__ - ERROR - Failed to generate report for Komarapalayam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,038 - __main__ - ERROR - Failed to generate report for Pallipalayam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,039 - __main__ - ERROR - Failed to generate report for Rasipuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,040 - __main__ - ERROR - Failed to generate report for Tiruchengode : Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,041 - __main__ - ERROR - Failed to generate report for Attur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,042 - __main__ - ERROR - Failed to generate report for Edanganasalai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,043 - __main__ - ERROR - Failed to generate report for Idappadi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,045 - __main__ - ERROR - Failed to generate report for Mettur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,047 - __main__ - ERROR - Failed to generate report for Narasingapuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,048 - __main__ - ERROR - Failed to generate report for Sangakri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,049 - __main__ - ERROR - Failed to generate report for Tharamangalam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,050 - __main__ - ERROR - Failed to generate report for Ariyalur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,051 - __main__ - ERROR - Failed to generate report for Jayankondam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,052 - __main__ - ERROR - Failed to generate report for Mayiladuthurai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,053 - __main__ - ERROR - Failed to generate report for Sirkali: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,054 - __main__ - ERROR - Failed to generate report for Nagappattinam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,055 - __main__ - ERROR - Failed to generate report for Vedaranyam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,056 - __main__ - ERROR - Failed to generate report for Perambalur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,057 - __main__ - ERROR - Failed to generate report for Aranthangi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,058 - __main__ - ERROR - Failed to generate report for Adirampattinam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,059 - __main__ - ERROR - Failed to generate report for Pattukkottai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,061 - __main__ - ERROR - Failed to generate report for Thiruvaiyaru: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,063 - __main__ - ERROR - Failed to generate report for Koothanallur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,065 - __main__ - ERROR - Failed to generate report for Mannargudi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,066 - __main__ - ERROR - Failed to generate report for Thiruthuraipoondi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,067 - __main__ - ERROR - Failed to generate report for Tiruvarur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,068 - __main__ - ERROR - Failed to generate report for Lalgudi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,068 - __main__ - ERROR - Failed to generate report for Manapparai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,069 - __main__ - ERROR - Failed to generate report for Musiri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,070 - __main__ - ERROR - Failed to generate report for Thuraiyur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,071 - __main__ - ERROR - Failed to generate report for Thuvakudi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,072 - __main__ - ERROR - Failed to generate report for Colachel: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,073 - __main__ - ERROR - Failed to generate report for kanyakumari: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,074 - __main__ - ERROR - Failed to generate report for Kollengodu: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,074 - __main__ - ERROR - Failed to generate report for Kuzhithurai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,075 - __main__ - ERROR - Failed to generate report for Padmanabhapuram : Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,076 - __main__ - ERROR - Failed to generate report for Kadayanallur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,079 - __main__ - ERROR - Failed to generate report for Puliyangudi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,080 - __main__ - ERROR - Failed to generate report for Sankarankoil: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,081 - __main__ - ERROR - Failed to generate report for Sengottai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,082 - __main__ - ERROR - Failed to generate report for Surandai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,083 - __main__ - ERROR - Failed to generate report for Tenkasi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,084 - __main__ - ERROR - Failed to generate report for Kayalpattinam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,085 - __main__ - ERROR - Failed to generate report for Kovilpatti: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,086 - __main__ - ERROR - Failed to generate report for Tiruchendur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,087 - __main__ - ERROR - Failed to generate report for Ambasamudram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,088 - __main__ - ERROR - Failed to generate report for Kalakaad: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,088 - __main__ - ERROR - Failed to generate report for Vickramasingapuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,089 - __main__ - ERROR - Failed to generate report for Aruppukottai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,090 - __main__ - ERROR - Failed to generate report for Rajapalayam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,091 - __main__ - ERROR - Failed to generate report for Sattur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,092 - __main__ - ERROR - Failed to generate report for Srivilliputhur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,093 - __main__ - ERROR - Failed to generate report for virudhunagar: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,095 - __main__ - ERROR - Failed to generate report for Gudalur (CBE): Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,097 - __main__ - ERROR - Failed to generate report for Karamadai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,098 - __main__ - ERROR - Failed to generate report for Karumathampatti: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,098 - __main__ - ERROR - Failed to generate report for Madukkarai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,099 - __main__ - ERROR - Failed to generate report for Mettupalayam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,100 - __main__ - ERROR - Failed to generate report for Pollachi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,101 - __main__ - ERROR - Failed to generate report for Valparai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,102 - __main__ - ERROR - Failed to generate report for Bhavani: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,103 - __main__ - ERROR - Failed to generate report for Gobichettipalayam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,104 - __main__ - ERROR - Failed to generate report for Perundurai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,105 - __main__ - ERROR - Failed to generate report for Punjaipuliampatti: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,106 - __main__ - ERROR - Failed to generate report for Sathyamangalam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,107 - __main__ - ERROR - Failed to generate report for Coonoor: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,108 - __main__ - ERROR - Failed to generate report for Gudalur (Nilgiris): Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,109 - __main__ - ERROR - Failed to generate report for Kotagiri: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,111 - __main__ - ERROR - Failed to generate report for Nelliyalam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,114 - __main__ - ERROR - Failed to generate report for Udhagamandalam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,115 - __main__ - ERROR - Failed to generate report for Avinasi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,116 - __main__ - ERROR - Failed to generate report for Dharapuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,117 - __main__ - ERROR - Failed to generate report for Kangeyam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,117 - __main__ - ERROR - Failed to generate report for Palladam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,118 - __main__ - ERROR - Failed to generate report for Thirumuruganpoondi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,119 - __main__ - ERROR - Failed to generate report for Udumalpet: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,120 - __main__ - ERROR - Failed to generate report for Vellakovil: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,121 - __main__ - ERROR - Failed to generate report for Kallakurichi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,122 - __main__ - ERROR - Failed to generate report for Tirukkoyilur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,123 - __main__ - ERROR - Failed to generate report for Ulundurpettai: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,124 - __main__ - ERROR - Failed to generate report for Arakkonam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,125 - __main__ - ERROR - Failed to generate report for Arcot: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,127 - __main__ - ERROR - Failed to generate report for Melvisharam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,129 - __main__ - ERROR - Failed to generate report for Ranipet: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,131 - __main__ - ERROR - Failed to generate report for Sholinghur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,132 - __main__ - ERROR - Failed to generate report for Walajapet: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,133 - __main__ - ERROR - Failed to generate report for Ambur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,134 - __main__ - ERROR - Failed to generate report for Jolarpet: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,135 - __main__ - ERROR - Failed to generate report for Thirupathur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,136 - __main__ - ERROR - Failed to generate report for Vaniyambadi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,137 - __main__ - ERROR - Failed to generate report for Arani: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,139 - __main__ - ERROR - Failed to generate report for Polur: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,140 - __main__ - ERROR - Failed to generate report for Senkam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,141 - __main__ - ERROR - Failed to generate report for Thirvathipuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,142 - __main__ - ERROR - Failed to generate report for Vandavasi: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,144 - __main__ - ERROR - Failed to generate report for Gudiyatham: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,146 - __main__ - ERROR - Failed to generate report for Pernampet: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,148 - __main__ - ERROR - Failed to generate report for Kottakuppam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,149 - __main__ - ERROR - Failed to generate report for Tindivanam: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,151 - __main__ - ERROR - Failed to generate report for Villupuram: Bad cap value dashed in ['LINEABOVE', (0, 0), (-1, -1), 0.5, Color(.501961,.501961,.501961,1), 'dashed']
+2026-02-10 07:35:32,151 - __main__ - INFO - [OK] Generated 0 ULB reports
+2026-02-10 07:35:32,151 - __main__ - INFO - [OK] Generated 0 ULB Excel reports
+2026-02-10 07:35:32,151 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:35:32,152 - __main__ - INFO - STEP 5: Generating Master Dashboard (Excel)
+2026-02-10 07:35:32,152 - __main__ - INFO - ================================================================================
+2026-02-10 07:35:32,630 - report_generator - INFO - [OK] Generated master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 07:35:32,631 - __main__ - INFO - [OK] Master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 07:35:32,995 - report_generator - INFO - [OK] Generated detailed report: Master_Detailed_Report.xlsx
+2026-02-10 07:35:32,997 - __main__ - INFO - [OK] Detailed report: Master_Detailed_Report.xlsx
+2026-02-10 07:35:32,997 - __main__ - INFO - 
+================================================================================
+2026-02-10 07:35:32,998 - __main__ - INFO - AUDIT FRAMEWORK EXECUTION COMPLETE
+2026-02-10 07:35:32,998 - __main__ - INFO - ================================================================================
+2026-02-10 07:35:32,998 - __main__ - INFO - End Time: 2026-02-10 07:35:32
+2026-02-10 07:35:32,999 - __main__ - INFO - 
+All reports saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 07:35:32,999 - __main__ - INFO - 
+SUMMARY:
+2026-02-10 07:35:32,999 - __main__ - INFO -   • ULBs Processed: 145
+2026-02-10 07:35:32,999 - __main__ - INFO -   • Total Findings: 2062
+2026-02-10 07:35:32,999 - __main__ - INFO -   • Individual Reports: 0
+2026-02-10 07:35:32,999 - __main__ - INFO -   • Individual Excel Reports: 0
+2026-02-10 07:35:33,000 - __main__ - INFO -   • Master Dashboard: 1
+2026-02-10 07:35:33,000 - __main__ - INFO -   • Detailed Report: 1
+2026-02-10 07:35:33,000 - __main__ - INFO - 
+[OK] Audit execution successful!

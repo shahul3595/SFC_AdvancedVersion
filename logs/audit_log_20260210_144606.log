@@ -1,0 +1,153 @@
+2026-02-10 14:46:06,769 - __main__ - INFO - ================================================================================
+2026-02-10 14:46:06,770 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 14:46:06,770 - __main__ - INFO - ================================================================================
+2026-02-10 14:46:06,770 - __main__ - INFO - Start Time: 2026-02-10 14:46:06
+2026-02-10 14:46:06,771 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-10 14:46:06,771 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-10 14:46:06,772 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 14:46:06,772 - __main__ - INFO - 
+================================================================================
+2026-02-10 14:46:06,773 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 14:46:06,773 - __main__ - INFO - ================================================================================
+2026-02-10 14:46:07,199 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 14:46:07,199 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-10 14:46:07,200 - __main__ - INFO - 
+================================================================================
+2026-02-10 14:46:07,200 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 14:46:07,200 - __main__ - INFO - ================================================================================
+2026-02-10 14:46:07,201 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 14:46:07,213 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-10 14:46:07,216 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-10 14:46:07,219 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-10 14:46:07,225 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-10 14:46:07,245 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-10 14:46:07,253 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-10 14:46:07,256 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-10 14:46:07,281 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-10 14:46:07,303 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-10 14:46:07,349 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-10 14:46:07,353 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-10 14:46:07,366 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-10 14:46:07,378 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-10 14:46:07,413 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-10 14:46:07,423 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-10 14:46:07,445 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-10 14:46:07,469 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-10 14:46:07,486 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-10 14:46:07,489 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-10 14:46:07,491 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-10 14:46:07,492 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-10 14:46:07,500 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-10 14:46:07,500 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-10 14:46:07,500 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-10 14:46:07,500 - __main__ - INFO - 
+================================================================================
+2026-02-10 14:46:07,500 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-10 14:46:07,500 - __main__ - INFO - ================================================================================
+2026-02-10 14:46:07,501 - rule_executor - INFO - 
+Executing 125 enabled rules...
+2026-02-10 14:46:07,506 - rule_executor - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-10 14:48:09,992 - rule_executor - WARNING - Rule P9-21 skipped (non-numeric data in p9_9_12_gtot_fin_req)
+2026-02-10 14:48:12,971 - rule_executor - INFO - 
+[2/2] Executing 12 statistical rules...
+2026-02-10 14:48:12,973 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-01 - Commercial Property Ratio Outlier
+2026-02-10 14:48:21,221 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 14:48:21,222 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 14:48:21,222 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 14:48:21,223 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 14:48:21,224 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 14:48:21,224 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 14:48:21,225 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 14:48:21,226 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 14:48:21,227 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 14:48:21,227 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 14:48:21,227 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 14:48:21,228 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 14:48:21,228 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 14:48:21,229 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 14:48:21,230 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 14:48:21,231 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 14:48:21,232 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 14:48:21,233 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 14:48:21,233 - rule_executor - INFO -   [OK] Found 4 statistical outliers
+2026-02-10 14:48:21,234 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-02 - Industrial Property Ratio Outlier
+2026-02-10 14:48:29,370 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 14:48:29,371 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 14:48:29,371 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 14:48:29,372 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 14:48:29,373 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 14:48:29,373 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 14:48:29,373 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 14:48:29,374 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 14:48:29,375 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 14:48:29,375 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 14:48:29,375 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 14:48:29,375 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 14:48:29,376 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 14:48:29,377 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 14:48:29,377 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 14:48:29,380 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 14:48:29,381 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 14:48:29,382 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 14:48:29,382 - rule_executor - INFO -   [OK] Found 17 statistical outliers
+2026-02-10 14:48:29,382 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-03 - Property Tax Collection Efficiency (Current)
+2026-02-10 14:48:37,222 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 14:48:37,223 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-04 - Bus Stand Fee Performance
+2026-02-10 14:48:46,303 - rule_executor - INFO -   [OK] Found 22 statistical outliers
+2026-02-10 14:48:46,303 - rule_executor - INFO -   Evaluating statistical rule: P8-07 - Per Capita Water Supply (LPCD) Outlier
+2026-02-10 14:48:51,218 - rule_executor - WARNING -   Insufficient data for group 'pop_50k-200k' (0 ULBs), skipping
+2026-02-10 14:48:51,219 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-10 14:48:51,220 - rule_executor - INFO -   Evaluating statistical rule: P8-12 - Sewage Generation vs Water Supply Ratio Outlier
+2026-02-10 14:48:56,135 - rule_executor - INFO -   [OK] Found 36 statistical outliers
+2026-02-10 14:48:56,136 - rule_executor - INFO -   Evaluating statistical rule: P8-14 - Open Defecation Percentage Outlier
+2026-02-10 14:49:01,278 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 14:49:01,279 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 14:49:01,280 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 14:49:01,281 - rule_executor - WARNING -   Insufficient data for group 'Sivagangai' (2 ULBs), skipping
+2026-02-10 14:49:01,282 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 14:49:01,282 - rule_executor - WARNING -   Insufficient data for group 'Karur' (2 ULBs), skipping
+2026-02-10 14:49:01,283 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 14:49:01,284 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (1 ULBs), skipping
+2026-02-10 14:49:01,284 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 14:49:01,285 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 14:49:01,285 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 14:49:01,285 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 14:49:01,286 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 14:49:01,288 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 14:49:01,288 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 14:49:01,290 - rule_executor - WARNING -   Insufficient data for group 'Kallakurichi' (2 ULBs), skipping
+2026-02-10 14:49:01,292 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 14:49:01,293 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 14:49:01,293 - rule_executor - INFO -   [OK] Found 9 statistical outliers
+2026-02-10 14:49:01,293 - rule_executor - INFO -   Evaluating statistical rule: P8-16 - SWM Generation Per Capita Outlier
+2026-02-10 14:49:08,038 - rule_executor - INFO -   [OK] Found 44 statistical outliers
+2026-02-10 14:49:08,051 - rule_executor - INFO -   Evaluating statistical rule: P9-02 - Sanity: Cost per Unit (BT Roads) outlier check
+2026-02-10 14:49:10,946 - rule_executor - INFO -   [OK] Found 2 statistical outliers
+2026-02-10 14:49:10,947 - rule_executor - INFO -   Evaluating statistical rule: P9-09 - Cost Norms: CC Roads (Cost/Unit Outlier)
+2026-02-10 14:49:13,915 - rule_executor - INFO -   [OK] Found 6 statistical outliers
+2026-02-10 14:49:13,916 - rule_executor - INFO -   Evaluating statistical rule: P9-10 - Cost Norms: Storm Water Drains (Cost/Unit Outlier)
+2026-02-10 14:49:16,837 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 14:49:16,839 - rule_executor - INFO -   Evaluating statistical rule: P9-11 - Cost Norms: STP (Cost/Unit Outlier)
+2026-02-10 14:49:19,778 - rule_executor - INFO -   [OK] Found 1 statistical outliers
+2026-02-10 14:49:19,779 - rule_executor - INFO - 
+[OK] Total findings across all rules: 2062
+2026-02-10 14:49:19,779 - __main__ - INFO - [OK] Audit execution complete
+2026-02-10 14:49:19,780 - __main__ - INFO - [OK] Total findings: 2062
+2026-02-10 14:49:19,780 - __main__ - INFO - 
+Findings by Severity:
+2026-02-10 14:49:19,781 - __main__ - INFO -   • Critical: 241
+2026-02-10 14:49:19,781 - __main__ - INFO -   • High: 864
+2026-02-10 14:49:19,782 - __main__ - INFO -   • Medium: 883
+2026-02-10 14:49:19,782 - __main__ - INFO -   • Low: 74
+2026-02-10 14:49:19,782 - __main__ - INFO - 
+================================================================================
+2026-02-10 14:49:19,782 - __main__ - INFO - STEP 4: Generating Individual ULB Reports (PDF)
+2026-02-10 14:49:19,782 - __main__ - INFO - ================================================================================
+2026-02-10 14:49:19,782 - __main__ - ERROR - 
+[ERROR] FATAL ERROR: ReportGenerator.__init__() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\run_audit.py", line 141, in main
+    report_generator = ReportGenerator(reports_dir)
+TypeError: ReportGenerator.__init__() takes 1 positional argument but 2 were given

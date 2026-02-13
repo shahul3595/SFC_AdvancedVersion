@@ -1,0 +1,465 @@
+2026-02-10 15:50:54,107 - __main__ - INFO - ================================================================================
+2026-02-10 15:50:54,108 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 15:50:54,109 - __main__ - INFO - ================================================================================
+2026-02-10 15:50:54,109 - __main__ - INFO - Start Time: 2026-02-10 15:50:54
+2026-02-10 15:50:54,110 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-10 15:50:54,111 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-10 15:50:54,112 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 15:50:54,112 - __main__ - INFO - 
+================================================================================
+2026-02-10 15:50:54,113 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 15:50:54,113 - __main__ - INFO - ================================================================================
+2026-02-10 15:50:54,167 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 15:50:54,168 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-10 15:50:54,169 - __main__ - INFO - 
+================================================================================
+2026-02-10 15:50:54,170 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 15:50:54,170 - __main__ - INFO - ================================================================================
+2026-02-10 15:50:54,172 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 15:50:54,179 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-10 15:50:54,185 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-10 15:50:54,191 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-10 15:50:54,196 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-10 15:50:54,224 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-10 15:50:54,238 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-10 15:50:54,240 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-10 15:50:54,270 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-10 15:50:54,302 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-10 15:50:54,430 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-10 15:50:54,445 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-10 15:50:54,490 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-10 15:50:54,522 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-10 15:50:54,586 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-10 15:50:54,603 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-10 15:50:54,626 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-10 15:50:54,656 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-10 15:50:54,674 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-10 15:50:54,678 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-10 15:50:54,682 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-10 15:50:54,683 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-10 15:50:54,700 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-10 15:50:54,702 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-10 15:50:54,703 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-10 15:50:54,704 - __main__ - INFO - 
+================================================================================
+2026-02-10 15:50:54,705 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-10 15:50:54,705 - __main__ - INFO - ================================================================================
+2026-02-10 15:50:54,706 - rule_executor - INFO - 
+Executing 125 enabled rules...
+2026-02-10 15:50:54,718 - rule_executor - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-10 15:55:54,755 - rule_executor - WARNING - Rule P9-21 skipped (non-numeric data in p9_9_12_gtot_fin_req)
+2026-02-10 15:55:58,047 - rule_executor - INFO - 
+[2/2] Executing 12 statistical rules...
+2026-02-10 15:55:58,051 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-01 - Commercial Property Ratio Outlier
+2026-02-10 15:56:06,378 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 15:56:06,379 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 15:56:06,380 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 15:56:06,381 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 15:56:06,382 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 15:56:06,383 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 15:56:06,383 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 15:56:06,385 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 15:56:06,385 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 15:56:06,386 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 15:56:06,386 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 15:56:06,387 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 15:56:06,388 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 15:56:06,390 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 15:56:06,390 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 15:56:06,394 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 15:56:06,396 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 15:56:06,396 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 15:56:06,397 - rule_executor - INFO -   [OK] Found 4 statistical outliers
+2026-02-10 15:56:06,397 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-02 - Industrial Property Ratio Outlier
+2026-02-10 15:56:14,162 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 15:56:14,163 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 15:56:14,163 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 15:56:14,165 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 15:56:14,166 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 15:56:14,167 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 15:56:14,167 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 15:56:14,169 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 15:56:14,169 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 15:56:14,170 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 15:56:14,171 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 15:56:14,172 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 15:56:14,173 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 15:56:14,175 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 15:56:14,176 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 15:56:14,178 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 15:56:14,180 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 15:56:14,180 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 15:56:14,181 - rule_executor - INFO -   [OK] Found 17 statistical outliers
+2026-02-10 15:56:14,182 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-03 - Property Tax Collection Efficiency (Current)
+2026-02-10 15:56:22,000 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 15:56:22,001 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-04 - Bus Stand Fee Performance
+2026-02-10 15:56:28,486 - rule_executor - INFO -   [OK] Found 22 statistical outliers
+2026-02-10 15:56:28,487 - rule_executor - INFO -   Evaluating statistical rule: P8-07 - Per Capita Water Supply (LPCD) Outlier
+2026-02-10 15:56:32,396 - rule_executor - WARNING -   Insufficient data for group 'pop_50k-200k' (0 ULBs), skipping
+2026-02-10 15:56:32,396 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-10 15:56:32,397 - rule_executor - INFO -   Evaluating statistical rule: P8-12 - Sewage Generation vs Water Supply Ratio Outlier
+2026-02-10 15:56:37,295 - rule_executor - INFO -   [OK] Found 36 statistical outliers
+2026-02-10 15:56:37,296 - rule_executor - INFO -   Evaluating statistical rule: P8-14 - Open Defecation Percentage Outlier
+2026-02-10 15:56:41,951 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 15:56:41,953 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 15:56:41,955 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 15:56:41,956 - rule_executor - WARNING -   Insufficient data for group 'Sivagangai' (2 ULBs), skipping
+2026-02-10 15:56:41,957 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 15:56:41,958 - rule_executor - WARNING -   Insufficient data for group 'Karur' (2 ULBs), skipping
+2026-02-10 15:56:41,958 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 15:56:41,960 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (1 ULBs), skipping
+2026-02-10 15:56:41,960 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 15:56:41,961 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 15:56:41,962 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 15:56:41,963 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 15:56:41,963 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 15:56:41,971 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 15:56:41,972 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 15:56:41,977 - rule_executor - WARNING -   Insufficient data for group 'Kallakurichi' (2 ULBs), skipping
+2026-02-10 15:56:41,986 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 15:56:41,987 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 15:56:41,987 - rule_executor - INFO -   [OK] Found 9 statistical outliers
+2026-02-10 15:56:41,988 - rule_executor - INFO -   Evaluating statistical rule: P8-16 - SWM Generation Per Capita Outlier
+2026-02-10 15:56:48,937 - rule_executor - INFO -   [OK] Found 44 statistical outliers
+2026-02-10 15:56:48,938 - rule_executor - INFO -   Evaluating statistical rule: P9-02 - Sanity: Cost per Unit (BT Roads) outlier check
+2026-02-10 15:56:52,982 - rule_executor - INFO -   [OK] Found 2 statistical outliers
+2026-02-10 15:56:52,983 - rule_executor - INFO -   Evaluating statistical rule: P9-09 - Cost Norms: CC Roads (Cost/Unit Outlier)
+2026-02-10 15:56:56,143 - rule_executor - INFO -   [OK] Found 6 statistical outliers
+2026-02-10 15:56:56,143 - rule_executor - INFO -   Evaluating statistical rule: P9-10 - Cost Norms: Storm Water Drains (Cost/Unit Outlier)
+2026-02-10 15:56:58,835 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 15:56:58,835 - rule_executor - INFO -   Evaluating statistical rule: P9-11 - Cost Norms: STP (Cost/Unit Outlier)
+2026-02-10 15:57:01,556 - rule_executor - INFO -   [OK] Found 1 statistical outliers
+2026-02-10 15:57:01,557 - rule_executor - INFO - 
+[OK] Total findings across all rules: 2062
+2026-02-10 15:57:01,557 - __main__ - INFO - [OK] Audit execution complete
+2026-02-10 15:57:01,558 - __main__ - INFO - [OK] Total findings: 2062
+2026-02-10 15:57:01,560 - __main__ - INFO - 
+Findings by Severity:
+2026-02-10 15:57:01,560 - __main__ - INFO -   • Critical: 241
+2026-02-10 15:57:01,569 - __main__ - INFO -   • High: 864
+2026-02-10 15:57:01,569 - __main__ - INFO -   • Medium: 883
+2026-02-10 15:57:01,570 - __main__ - INFO -   • Low: 74
+2026-02-10 15:57:01,570 - __main__ - INFO - 
+================================================================================
+2026-02-10 15:57:01,571 - __main__ - INFO - STEP 4: Generating Individual ULB Reports (PDF)
+2026-02-10 15:57:01,571 - __main__ - INFO - ================================================================================
+2026-02-10 15:57:01,572 - report_generator - INFO - Reports will be saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports\Audit_20260210_155701
+2026-02-10 15:57:02,578 - __main__ - ERROR - Failed to generate report for Chengalpattu: Flowable <Table@0x24268DC56E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267296490> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,608 - __main__ - ERROR - Failed to generate report for Madhuranthagam: Flowable <Table@0x24268DC5E00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242675268d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,628 - __main__ - ERROR - Failed to generate report for Mamallapuram: Flowable <Table@0x24268DC6780 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aad0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,655 - __main__ - ERROR - Failed to generate report for Maraimalainagar: Flowable <Table@0x24268DC7230 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b350> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,683 - __main__ - ERROR - Failed to generate report for Nandhivaram Guduvancheri: Flowable <Table@0x24268DC7820 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a450> containing :<Table@0x24268DC'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,708 - __main__ - ERROR - Failed to generate report for Chidambaram: Flowable <Table@0x24268DC4D60 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b250> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,733 - __main__ - ERROR - Failed to generate report for Nellikuppam: Flowable <Table@0x24268DC50F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b6d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,770 - __main__ - ERROR - Failed to generate report for Panruti: Flowable <Table@0x24268DC4B00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aa50> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,800 - __main__ - ERROR - Failed to generate report for Thittakudi: Flowable <Table@0x24268DC5480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b6d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,827 - __main__ - ERROR - Failed to generate report for Vadalur: Flowable <Table@0x24268DC63F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b250> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,857 - __main__ - ERROR - Failed to generate report for Virudhachalam: Flowable <Table@0x24268DC6FD0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a5d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,877 - __main__ - ERROR - Failed to generate report for Kundrathur: Flowable <Table@0x24268DC50F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a4d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,904 - __main__ - ERROR - Failed to generate report for Mangadu: Flowable <Table@0x24268DC75C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69450> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,926 - __main__ - ERROR - Failed to generate report for Sriperumbuthur: Flowable <Table@0x24268DC5CD0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69450> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,947 - __main__ - ERROR - Failed to generate report for Ponnamallee: Flowable <Table@0x24268DC5E00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a0d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,968 - __main__ - ERROR - Failed to generate report for Ponneri: Flowable <Table@0x24268DC7A80 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a0d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:02,989 - __main__ - ERROR - Failed to generate report for Thiruninravur: Flowable <Table@0x24268DC63F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69ed0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,010 - __main__ - ERROR - Failed to generate report for Thiruthani: Flowable <Table@0x24268DC6190 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a7d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,030 - __main__ - ERROR - Failed to generate report for Thiruvallur: Flowable <Table@0x24268DC6C40 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69a50> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,053 - __main__ - ERROR - Failed to generate report for Thiruverkadu: Flowable <Table@0x24268DC4E90 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a450> containing :<Table@0x24268DC'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,090 - __main__ - ERROR - Failed to generate report for Kodaikanal: Flowable <Table@0x24268DC75C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b692d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,115 - __main__ - ERROR - Failed to generate report for Oddanchatram: Flowable <Table@0x242677CE3F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855b50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,136 - __main__ - ERROR - Failed to generate report for Palani: Flowable <Table@0x242677CC3E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855450> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,157 - __main__ - ERROR - Failed to generate report for Melur: Flowable <Table@0x242677CCB00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678549d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,178 - __main__ - ERROR - Failed to generate report for Tirumangalam: Flowable <Table@0x242677CE780 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,218 - __main__ - ERROR - Failed to generate report for Usilampatti: Flowable <Table@0x242677CC2B0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857550> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,238 - __main__ - ERROR - Failed to generate report for Keelakarai: Flowable <Table@0x242677CE9E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69bd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,262 - __main__ - ERROR - Failed to generate report for Paramakudi: Flowable <Table@0x242677CEFD0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b3d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,284 - __main__ - ERROR - Failed to generate report for Ramanathapuram: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678557d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,306 - __main__ - ERROR - Failed to generate report for Rameswaram: Flowable <Table@0x242677CD0F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678544d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,324 - __main__ - ERROR - Failed to generate report for Devakottai: Flowable <Table@0x242677CCB00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267856c50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,353 - __main__ - ERROR - Failed to generate report for Manamadurai: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855dd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,385 - __main__ - ERROR - Failed to generate report for Sivagangai: Flowable <Table@0x242677CE8B0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a450> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,404 - __main__ - ERROR - Failed to generate report for Bodinayakanur: Flowable <Table@0x242677CC2B0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678553d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,426 - __main__ - ERROR - Failed to generate report for Chinnamanur: Flowable <Table@0x242677CD350 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678555d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,454 - __main__ - ERROR - Failed to generate report for Cumbum: Flowable <Table@0x242677CD810 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678561d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,471 - __main__ - ERROR - Failed to generate report for Gudalur: Flowable <Table@0x242677CD480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678558d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,488 - __main__ - ERROR - Failed to generate report for Periyakulam: Flowable <Table@0x242677CE190 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678562d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,508 - __main__ - ERROR - Failed to generate report for Theni-Allinagaram: Flowable <Table@0x242677CFA80 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b8d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,525 - __main__ - ERROR - Failed to generate report for Dharmapuri: Flowable <Table@0x242677CD0F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857150> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,545 - __main__ - ERROR - Failed to generate report for Harur: Flowable <Table@0x242677CCFC0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b699d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,561 - __main__ - ERROR - Failed to generate report for Kulithalai: Flowable <Table@0x242677CC2B0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267856750> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,578 - __main__ - ERROR - Failed to generate report for Pallapatti: Flowable <Table@0x242677CED70 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857750> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,597 - __main__ - ERROR - Failed to generate report for Pugalur: Flowable <Table@0x242677CFE10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855850> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,618 - __main__ - ERROR - Failed to generate report for Krishnagiri: Flowable <Table@0x242677CEB10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855f50> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,651 - __main__ - ERROR - Failed to generate report for Komarapalayam: Flowable <Table@0x242677CE520 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678571d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,673 - __main__ - ERROR - Failed to generate report for Pallipalayam: Flowable <Table@0x242677CEC40 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bb50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,697 - __main__ - ERROR - Failed to generate report for Rasipuram: Flowable <Table@0x242677CCFC0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,717 - __main__ - ERROR - Failed to generate report for Tiruchengode : Flowable <Table@0x242677CEFD0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857450> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,754 - __main__ - ERROR - Failed to generate report for Attur: Flowable <Table@0x242677CD220 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242677fb850> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,782 - __main__ - ERROR - Failed to generate report for Edanganasalai: Flowable <Table@0x242677CEB10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,801 - __main__ - ERROR - Failed to generate report for Idappadi: Flowable <Table@0x242677CE2C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678567d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,820 - __main__ - ERROR - Failed to generate report for Mettur: Flowable <Table@0x242677CD480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b1a5d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,842 - __main__ - ERROR - Failed to generate report for Narasingapuram: Flowable <Table@0x242677CF820 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b68ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,864 - __main__ - ERROR - Failed to generate report for Sangakri: Flowable <Table@0x242677CE060 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,888 - __main__ - ERROR - Failed to generate report for Tharamangalam: Flowable <Table@0x242677CD810 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678549d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,912 - __main__ - ERROR - Failed to generate report for Ariyalur: Flowable <Table@0x242677CC510 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857d50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,949 - __main__ - ERROR - Failed to generate report for Jayankondam: Flowable <Table@0x242677CFA80 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678575d0> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,971 - __main__ - ERROR - Failed to generate report for Mayiladuthurai: Flowable <Table@0x242677CDE00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267854250> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:03,991 - __main__ - ERROR - Failed to generate report for Sirkali: Flowable <Table@0x242677CD350 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857150> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,011 - __main__ - ERROR - Failed to generate report for Nagappattinam: Flowable <Table@0x242677CC510 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,036 - __main__ - ERROR - Failed to generate report for Vedaranyam: Flowable <Table@0x242677CF360 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857950> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,051 - __main__ - ERROR - Failed to generate report for Perambalur: Flowable <Table@0x242677CEB10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678554d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,069 - __main__ - ERROR - Failed to generate report for Aranthangi: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857b50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,092 - __main__ - ERROR - Failed to generate report for Adirampattinam: Flowable <Table@0x242677CD940 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,123 - __main__ - ERROR - Failed to generate report for Pattukkottai: Flowable <Table@0x242677CE9E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a750> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,152 - __main__ - ERROR - Failed to generate report for Thiruvaiyaru: Flowable <Table@0x242677CEC40 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69bd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,175 - __main__ - ERROR - Failed to generate report for Koothanallur: Flowable <Table@0x242677CDF30 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857850> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,202 - __main__ - ERROR - Failed to generate report for Mannargudi: Flowable <Table@0x242677CFA80 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857f50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,235 - __main__ - ERROR - Failed to generate report for Thiruthuraipoondi: Flowable <Table@0x242677CCE90 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678570d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,266 - __main__ - ERROR - Failed to generate report for Tiruvarur: Flowable <Table@0x242677CD480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267856650> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,285 - __main__ - ERROR - Failed to generate report for Lalgudi: Flowable <Table@0x242677CC9D0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857650> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,310 - __main__ - ERROR - Failed to generate report for Manapparai: Flowable <Table@0x242677CF360 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a750> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,339 - __main__ - ERROR - Failed to generate report for Musiri: Flowable <Table@0x242677CCD60 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b3d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,359 - __main__ - ERROR - Failed to generate report for Thuraiyur: Flowable <Table@0x24268DC69E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855950> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,376 - __main__ - ERROR - Failed to generate report for Thuvakudi: Flowable <Table@0x24268DC6780 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bcd0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,402 - __main__ - ERROR - Failed to generate report for Colachel: Flowable <Table@0x24268DC6190 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267854fd0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,424 - __main__ - ERROR - Failed to generate report for kanyakumari: Flowable <Table@0x242677CE9E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b250> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,443 - __main__ - ERROR - Failed to generate report for Kollengodu: Flowable <Table@0x242677CED70 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b988d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,467 - __main__ - ERROR - Failed to generate report for Kuzhithurai: Flowable <Table@0x242677CEC40 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a450> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,484 - __main__ - ERROR - Failed to generate report for Padmanabhapuram : Flowable <Table@0x242677CE650 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b9a3d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,504 - __main__ - ERROR - Failed to generate report for Kadayanallur: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69250> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,525 - __main__ - ERROR - Failed to generate report for Puliyangudi: Flowable <Table@0x242677CE3F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b9b5d0> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,543 - __main__ - ERROR - Failed to generate report for Sankarankoil: Flowable <Table@0x242677CD220 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b993d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,563 - __main__ - ERROR - Failed to generate report for Sengottai: Flowable <Table@0x242677CEB10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69ed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,590 - __main__ - ERROR - Failed to generate report for Surandai: Flowable <Table@0x242677CD6E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bb50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,607 - __main__ - ERROR - Failed to generate report for Tenkasi: Flowable <Table@0x242677CED70 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b68c50> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,637 - __main__ - ERROR - Failed to generate report for Kayalpattinam: Flowable <Table@0x242677CC180 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b680d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,660 - __main__ - ERROR - Failed to generate report for Kovilpatti: Flowable <Table@0x242677CE060 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b68c50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,683 - __main__ - ERROR - Failed to generate report for Tiruchendur: Flowable <Table@0x242677CDF30 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b250> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,700 - __main__ - ERROR - Failed to generate report for Ambasamudram: Flowable <Table@0x242677CE190 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bd50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,720 - __main__ - ERROR - Failed to generate report for Kalakaad: Flowable <Table@0x242677CFBB0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,740 - __main__ - ERROR - Failed to generate report for Vickramasingapuram: Flowable <Table@0x242677CCC30 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69250> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,759 - __main__ - ERROR - Failed to generate report for Aruppukottai: Flowable <Table@0x242677CF100 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bc50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,776 - __main__ - ERROR - Failed to generate report for Rajapalayam: Flowable <Table@0x242677CC8A0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b250> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,799 - __main__ - ERROR - Failed to generate report for Sattur: Flowable <Table@0x242677CCE90 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b9a0d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,818 - __main__ - ERROR - Failed to generate report for Srivilliputhur: Flowable <Table@0x242677CE520 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,840 - __main__ - ERROR - Failed to generate report for virudhunagar: Flowable <Table@0x242677CE2C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69b50> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,858 - __main__ - ERROR - Failed to generate report for Gudalur (CBE): Flowable <Table@0x242677CE060 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b99ad0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,880 - __main__ - ERROR - Failed to generate report for Karamadai: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b982d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,899 - __main__ - ERROR - Failed to generate report for Karumathampatti: Flowable <Table@0x242677CDCD0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b99f50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,928 - __main__ - ERROR - Failed to generate report for Madukkarai: Flowable <Table@0x242677CFA80 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69dd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,953 - __main__ - ERROR - Failed to generate report for Mettupalayam: Flowable <Table@0x242677CF230 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b985d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:04,975 - __main__ - ERROR - Failed to generate report for Pollachi: Flowable <Table@0x24268DC6780 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bed0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,000 - __main__ - ERROR - Failed to generate report for Valparai: Flowable <Table@0x24268DC5F30 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b990d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,022 - __main__ - ERROR - Failed to generate report for Bhavani: Flowable <Table@0x242677CF820 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bbd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,039 - __main__ - ERROR - Failed to generate report for Gobichettipalayam: Flowable <Table@0x242677CC3E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b98a50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,057 - __main__ - ERROR - Failed to generate report for Perundurai: Flowable <Table@0x242677CEC40 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,075 - __main__ - ERROR - Failed to generate report for Punjaipuliampatti: Flowable <Table@0x242677CF490 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b98bd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,094 - __main__ - ERROR - Failed to generate report for Sathyamangalam: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aad0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,121 - __main__ - ERROR - Failed to generate report for Coonoor: Flowable <Table@0x242677CC2B0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,152 - __main__ - ERROR - Failed to generate report for Gudalur (Nilgiris): Flowable <Table@0x242677CD220 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b988d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,172 - __main__ - ERROR - Failed to generate report for Kotagiri: Flowable <Table@0x242677CEB10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b697d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,192 - __main__ - ERROR - Failed to generate report for Nelliyalam: Flowable <Table@0x242677CF100 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b98150> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,210 - __main__ - ERROR - Failed to generate report for Udhagamandalam: Flowable <Table@0x242677CE190 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bcd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,236 - __main__ - ERROR - Failed to generate report for Avinasi: Flowable <Table@0x242677CEC40 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b8d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,271 - __main__ - ERROR - Failed to generate report for Dharapuram: Flowable <Table@0x242677CD350 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6bcd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,294 - __main__ - ERROR - Failed to generate report for Kangeyam: Flowable <Table@0x242677CC510 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6aed0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,315 - __main__ - ERROR - Failed to generate report for Palladam: Flowable <Table@0x242677CF5C0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6acd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,335 - __main__ - ERROR - Failed to generate report for Thirumuruganpoondi: Flowable <Table@0x242677CD480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b68c50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,359 - __main__ - ERROR - Failed to generate report for Udumalpet: Flowable <Table@0x242677CD220 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b050> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,392 - __main__ - ERROR - Failed to generate report for Vellakovil: Flowable <Table@0x242677CD940 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b68c50> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,417 - __main__ - ERROR - Failed to generate report for Kallakurichi: Flowable <Table@0x242677CC640 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b9d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,435 - __main__ - ERROR - Failed to generate report for Tirukkoyilur: Flowable <Table@0x242677CCB00 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b697d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,455 - __main__ - ERROR - Failed to generate report for Ulundurpettai: Flowable <Table@0x242677CF820 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a150> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,472 - __main__ - ERROR - Failed to generate report for Arakkonam: Flowable <Table@0x242677CC3E0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b699d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,491 - __main__ - ERROR - Failed to generate report for Arcot: Flowable <Table@0x242677CC180 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b750> containing :<Table@0x242677C'(498.23622047244106 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,507 - __main__ - ERROR - Failed to generate report for Melvisharam: Flowable <Table@0x242677CD480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b98850> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,526 - __main__ - ERROR - Failed to generate report for Ranipet: Flowable <Table@0x242677CFCE0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b69dd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,548 - __main__ - ERROR - Failed to generate report for Sholinghur: Flowable <Table@0x242677CC050 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b9a5d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,565 - __main__ - ERROR - Failed to generate report for Walajapet: Flowable <Table@0x24268DC6520 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6ae50> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,582 - __main__ - ERROR - Failed to generate report for Ambur: Flowable <Table@0x24268DC5480 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b5d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,600 - __main__ - ERROR - Failed to generate report for Jolarpet: Flowable <Table@0x24268DC48A0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267857650> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,629 - __main__ - ERROR - Failed to generate report for Thirupathur: Flowable <Table@0x24268DC6FD0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6b750> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,652 - __main__ - ERROR - Failed to generate report for Vaniyambadi: Flowable <Table@0x242677CEEA0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267855450> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,677 - __main__ - ERROR - Failed to generate report for Arani: Flowable <Table@0x242677CD940 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6a3d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,696 - __main__ - ERROR - Failed to generate report for Polur: Flowable <Table@0x24268DC48A0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267854950> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,716 - __main__ - ERROR - Failed to generate report for Senkam: Flowable <Table@0x24268DC5940 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678563d0> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,738 - __main__ - ERROR - Failed to generate report for Thirvathipuram: Flowable <Table@0x24268DC7E10 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b6ae50> containing :<Table@0x24268DC'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,758 - __main__ - ERROR - Failed to generate report for Vandavasi: Flowable <Table@0x242677CF360 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x242678569d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,779 - __main__ - ERROR - Failed to generate report for Gudiyatham: Flowable <Table@0x242677CFA80 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267854cd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,799 - __main__ - ERROR - Failed to generate report for Pernampet: Flowable <Table@0x242677CF820 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267854650> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,819 - __main__ - ERROR - Failed to generate report for Kottakuppam: Flowable <Table@0x242677CC180 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267856050> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,837 - __main__ - ERROR - Failed to generate report for Tindivanam: Flowable <Table@0x242677CE3F0 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24267854fd0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,855 - __main__ - ERROR - Failed to generate report for Villupuram: Flowable <Table@0x242677CC770 1 rows x 1 cols(tallest row 16777235)> with cell(0,0) containing
+'<KeepTogether at 0x24268b9a9d0> containing :<Table@0x242677C'(498.236220472441 x 16777235), tallest cell 16777235.0 points,  too large on page 2 in frame 'normal'(498.236220472441 x 716.5039370078742*) of template 'Later'
+2026-02-10 15:57:05,856 - __main__ - INFO - [OK] Generated 0 ULB reports
+2026-02-10 15:57:05,856 - __main__ - INFO - [OK] Generated 0 ULB Excel reports
+2026-02-10 15:57:05,856 - __main__ - INFO - 
+================================================================================
+2026-02-10 15:57:05,857 - __main__ - INFO - STEP 5: Generating Master Dashboard (Excel)
+2026-02-10 15:57:05,857 - __main__ - INFO - ================================================================================
+2026-02-10 15:57:07,159 - report_generator - INFO - [OK] Generated master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 15:57:07,160 - __main__ - INFO - [OK] Master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 15:57:08,021 - report_generator - INFO - [OK] Generated detailed report: Master_Detailed_Report.xlsx
+2026-02-10 15:57:08,022 - __main__ - INFO - [OK] Detailed report: Master_Detailed_Report.xlsx
+2026-02-10 15:57:08,023 - __main__ - INFO - 
+================================================================================
+2026-02-10 15:57:08,023 - __main__ - INFO - AUDIT FRAMEWORK EXECUTION COMPLETE
+2026-02-10 15:57:08,024 - __main__ - INFO - ================================================================================
+2026-02-10 15:57:08,025 - __main__ - INFO - End Time: 2026-02-10 15:57:08
+2026-02-10 15:57:08,026 - __main__ - INFO - 
+All reports saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 15:57:08,026 - __main__ - INFO - 
+SUMMARY:
+2026-02-10 15:57:08,027 - __main__ - INFO -   • ULBs Processed: 145
+2026-02-10 15:57:08,027 - __main__ - INFO -   • Total Findings: 2062
+2026-02-10 15:57:08,028 - __main__ - INFO -   • Individual Reports: 0
+2026-02-10 15:57:08,029 - __main__ - INFO -   • Individual Excel Reports: 0
+2026-02-10 15:57:08,029 - __main__ - INFO -   • Master Dashboard: 1
+2026-02-10 15:57:08,030 - __main__ - INFO -   • Detailed Report: 1
+2026-02-10 15:57:08,030 - __main__ - INFO - 
+[OK] Audit execution successful!

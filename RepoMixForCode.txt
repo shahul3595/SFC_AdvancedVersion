@@ -1,0 +1,1 @@
+npx repomix . --include "**/*.py" --style markdown -o full_codebase.md

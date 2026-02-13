@@ -1,0 +1,64 @@
+2026-02-11 08:15:42,017 - __main__ - INFO - ================================================================================
+2026-02-11 08:15:42,017 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-11 08:15:42,017 - __main__ - INFO - ================================================================================
+2026-02-11 08:15:42,018 - __main__ - INFO - Start Time: 2026-02-11 08:15:42
+2026-02-11 08:15:42,018 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-11 08:15:42,018 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-11 08:15:42,018 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-11 08:15:42,019 - __main__ - INFO - 
+================================================================================
+2026-02-11 08:15:42,019 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-11 08:15:42,019 - __main__ - INFO - ================================================================================
+2026-02-11 08:15:42,042 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-11 08:15:42,042 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-11 08:15:42,043 - __main__ - INFO - 
+================================================================================
+2026-02-11 08:15:42,043 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-11 08:15:42,043 - __main__ - INFO - ================================================================================
+2026-02-11 08:15:42,044 - data_loader - INFO - Loading data from CSV files...
+2026-02-11 08:15:42,049 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-11 08:15:42,051 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-11 08:15:42,053 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-11 08:15:42,059 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-11 08:15:42,073 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-11 08:15:42,080 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-11 08:15:42,082 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-11 08:15:42,101 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-11 08:15:42,118 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-11 08:15:42,151 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-11 08:15:42,153 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-11 08:15:42,161 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-11 08:15:42,171 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-11 08:15:42,196 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-11 08:15:42,203 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-11 08:15:42,218 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-11 08:15:42,235 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-11 08:15:42,248 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-11 08:15:42,250 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-11 08:15:42,251 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-11 08:15:42,252 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-11 08:15:42,254 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-11 08:15:42,255 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-11 08:15:42,255 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-11 08:15:42,255 - __main__ - INFO - 
+================================================================================
+2026-02-11 08:15:42,255 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-11 08:15:42,256 - __main__ - INFO - ================================================================================
+2026-02-11 08:15:42,256 - validation.rule_engine - INFO - 
+Executing 125 enabled rules...
+2026-02-11 08:15:42,258 - validation.rule_engine - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-11 08:15:42,260 - __main__ - ERROR - 
+[ERROR] FATAL ERROR: name 'validation_type' is not defined
+Traceback (most recent call last):
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\run_audit.py", line 118, in main
+    all_findings = rule_executor.execute_all_ulbs()
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\validation\rule_engine.py", line 76, in execute_all_ulbs
+    findings = self._execute_threshold_rule_all_ulbs(rule)
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\validation\rule_engine.py", line 95, in _execute_threshold_rule_all_ulbs
+    result = self._execute_single_rule(mp_id, rule)
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\validation\rule_engine.py", line 133, in _execute_single_rule
+    if validation_type == 'threshold':
+       ^^^^^^^^^^^^^^^
+NameError: name 'validation_type' is not defined

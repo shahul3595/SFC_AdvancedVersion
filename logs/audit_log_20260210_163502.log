@@ -1,0 +1,465 @@
+2026-02-10 16:35:02,042 - __main__ - INFO - ================================================================================
+2026-02-10 16:35:02,043 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 16:35:02,043 - __main__ - INFO - ================================================================================
+2026-02-10 16:35:02,044 - __main__ - INFO - Start Time: 2026-02-10 16:35:02
+2026-02-10 16:35:02,044 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-10 16:35:02,044 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-10 16:35:02,045 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 16:35:02,045 - __main__ - INFO - 
+================================================================================
+2026-02-10 16:35:02,045 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 16:35:02,045 - __main__ - INFO - ================================================================================
+2026-02-10 16:35:02,068 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 16:35:02,069 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-10 16:35:02,069 - __main__ - INFO - 
+================================================================================
+2026-02-10 16:35:02,069 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 16:35:02,069 - __main__ - INFO - ================================================================================
+2026-02-10 16:35:02,070 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 16:35:02,078 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-10 16:35:02,080 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-10 16:35:02,082 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-10 16:35:02,086 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-10 16:35:02,100 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-10 16:35:02,107 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-10 16:35:02,110 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-10 16:35:02,128 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-10 16:35:02,144 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-10 16:35:02,173 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-10 16:35:02,176 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-10 16:35:02,184 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-10 16:35:02,192 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-10 16:35:02,216 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-10 16:35:02,223 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-10 16:35:02,238 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-10 16:35:02,255 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-10 16:35:02,267 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-10 16:35:02,269 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-10 16:35:02,270 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-10 16:35:02,271 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-10 16:35:02,274 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-10 16:35:02,275 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-10 16:35:02,275 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-10 16:35:02,275 - __main__ - INFO - 
+================================================================================
+2026-02-10 16:35:02,276 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-10 16:35:02,276 - __main__ - INFO - ================================================================================
+2026-02-10 16:35:02,276 - rule_executor - INFO - 
+Executing 125 enabled rules...
+2026-02-10 16:35:02,278 - rule_executor - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-10 16:39:13,636 - rule_executor - WARNING - Rule P9-21 skipped (non-numeric data in p9_9_12_gtot_fin_req)
+2026-02-10 16:39:16,781 - rule_executor - INFO - 
+[2/2] Executing 12 statistical rules...
+2026-02-10 16:39:16,783 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-01 - Commercial Property Ratio Outlier
+2026-02-10 16:39:25,211 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 16:39:25,212 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 16:39:25,213 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 16:39:25,214 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 16:39:25,215 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 16:39:25,215 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 16:39:25,216 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 16:39:25,217 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 16:39:25,218 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 16:39:25,218 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 16:39:25,218 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 16:39:25,219 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 16:39:25,219 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 16:39:25,221 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 16:39:25,222 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 16:39:25,224 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 16:39:25,226 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 16:39:25,227 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 16:39:25,227 - rule_executor - INFO -   [OK] Found 4 statistical outliers
+2026-02-10 16:39:25,228 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-02 - Industrial Property Ratio Outlier
+2026-02-10 16:39:33,307 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 16:39:33,308 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 16:39:33,309 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 16:39:33,310 - rule_executor - WARNING -   Could not calculate bounds for group 'Sivagangai'
+2026-02-10 16:39:33,311 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 16:39:33,312 - rule_executor - WARNING -   Could not calculate bounds for group 'Karur'
+2026-02-10 16:39:33,313 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 16:39:33,314 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (2 ULBs), skipping
+2026-02-10 16:39:33,314 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 16:39:33,315 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 16:39:33,315 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 16:39:33,316 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 16:39:33,316 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 16:39:33,318 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 16:39:33,318 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 16:39:33,320 - rule_executor - WARNING -   Could not calculate bounds for group 'Kallakurichi'
+2026-02-10 16:39:33,322 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 16:39:33,323 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 16:39:33,323 - rule_executor - INFO -   [OK] Found 17 statistical outliers
+2026-02-10 16:39:33,324 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-03 - Property Tax Collection Efficiency (Current)
+2026-02-10 16:39:41,253 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 16:39:41,254 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-04 - Bus Stand Fee Performance
+2026-02-10 16:39:48,772 - rule_executor - INFO -   [OK] Found 22 statistical outliers
+2026-02-10 16:39:48,773 - rule_executor - INFO -   Evaluating statistical rule: P8-07 - Per Capita Water Supply (LPCD) Outlier
+2026-02-10 16:39:53,194 - rule_executor - WARNING -   Insufficient data for group 'pop_50k-200k' (0 ULBs), skipping
+2026-02-10 16:39:53,196 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-10 16:39:53,196 - rule_executor - INFO -   Evaluating statistical rule: P8-12 - Sewage Generation vs Water Supply Ratio Outlier
+2026-02-10 16:39:57,470 - rule_executor - INFO -   [OK] Found 36 statistical outliers
+2026-02-10 16:39:57,471 - rule_executor - INFO -   Evaluating statistical rule: P8-14 - Open Defecation Percentage Outlier
+2026-02-10 16:40:02,153 - rule_executor - WARNING -   Could not calculate bounds for group 'Kancheepuram'
+2026-02-10 16:40:02,154 - rule_executor - WARNING -   Could not calculate bounds for group 'Dindigul'
+2026-02-10 16:40:02,155 - rule_executor - WARNING -   Could not calculate bounds for group 'Madurai'
+2026-02-10 16:40:02,156 - rule_executor - WARNING -   Insufficient data for group 'Sivagangai' (2 ULBs), skipping
+2026-02-10 16:40:02,157 - rule_executor - WARNING -   Insufficient data for group 'Dharmapuri' (2 ULBs), skipping
+2026-02-10 16:40:02,158 - rule_executor - WARNING -   Insufficient data for group 'Karur' (2 ULBs), skipping
+2026-02-10 16:40:02,158 - rule_executor - WARNING -   Insufficient data for group 'Krishangiri' (1 ULBs), skipping
+2026-02-10 16:40:02,160 - rule_executor - WARNING -   Insufficient data for group 'Ariyalur' (1 ULBs), skipping
+2026-02-10 16:40:02,161 - rule_executor - WARNING -   Insufficient data for group 'Mayiladuthurai' (2 ULBs), skipping
+2026-02-10 16:40:02,162 - rule_executor - WARNING -   Insufficient data for group 'Nagappattinam' (2 ULBs), skipping
+2026-02-10 16:40:02,162 - rule_executor - WARNING -   Insufficient data for group 'Perambalur' (1 ULBs), skipping
+2026-02-10 16:40:02,163 - rule_executor - WARNING -   Insufficient data for group 'Pudukkottai' (1 ULBs), skipping
+2026-02-10 16:40:02,163 - rule_executor - WARNING -   Could not calculate bounds for group 'Thanjavur'
+2026-02-10 16:40:02,165 - rule_executor - WARNING -   Could not calculate bounds for group 'Thoothukudi'
+2026-02-10 16:40:02,165 - rule_executor - WARNING -   Could not calculate bounds for group 'Tirunelveli'
+2026-02-10 16:40:02,169 - rule_executor - WARNING -   Insufficient data for group 'Kallakurichi' (2 ULBs), skipping
+2026-02-10 16:40:02,170 - rule_executor - WARNING -   Insufficient data for group 'Vellore' (2 ULBs), skipping
+2026-02-10 16:40:02,171 - rule_executor - WARNING -   Could not calculate bounds for group 'Villupuram'
+2026-02-10 16:40:02,172 - rule_executor - INFO -   [OK] Found 9 statistical outliers
+2026-02-10 16:40:02,173 - rule_executor - INFO -   Evaluating statistical rule: P8-16 - SWM Generation Per Capita Outlier
+2026-02-10 16:40:08,872 - rule_executor - INFO -   [OK] Found 44 statistical outliers
+2026-02-10 16:40:08,873 - rule_executor - INFO -   Evaluating statistical rule: P9-02 - Sanity: Cost per Unit (BT Roads) outlier check
+2026-02-10 16:40:11,931 - rule_executor - INFO -   [OK] Found 2 statistical outliers
+2026-02-10 16:40:11,932 - rule_executor - INFO -   Evaluating statistical rule: P9-09 - Cost Norms: CC Roads (Cost/Unit Outlier)
+2026-02-10 16:40:14,868 - rule_executor - INFO -   [OK] Found 6 statistical outliers
+2026-02-10 16:40:14,869 - rule_executor - INFO -   Evaluating statistical rule: P9-10 - Cost Norms: Storm Water Drains (Cost/Unit Outlier)
+2026-02-10 16:40:18,023 - rule_executor - INFO -   [OK] Found 14 statistical outliers
+2026-02-10 16:40:18,024 - rule_executor - INFO -   Evaluating statistical rule: P9-11 - Cost Norms: STP (Cost/Unit Outlier)
+2026-02-10 16:40:20,991 - rule_executor - INFO -   [OK] Found 1 statistical outliers
+2026-02-10 16:40:20,992 - rule_executor - INFO - 
+[OK] Total findings across all rules: 2062
+2026-02-10 16:40:20,993 - __main__ - INFO - [OK] Audit execution complete
+2026-02-10 16:40:20,993 - __main__ - INFO - [OK] Total findings: 2062
+2026-02-10 16:40:20,994 - __main__ - INFO - 
+Findings by Severity:
+2026-02-10 16:40:20,995 - __main__ - INFO -   • Critical: 241
+2026-02-10 16:40:20,995 - __main__ - INFO -   • High: 864
+2026-02-10 16:40:20,996 - __main__ - INFO -   • Medium: 883
+2026-02-10 16:40:20,996 - __main__ - INFO -   • Low: 74
+2026-02-10 16:40:20,997 - __main__ - INFO - 
+================================================================================
+2026-02-10 16:40:20,997 - __main__ - INFO - STEP 4: Generating Individual ULB Reports (PDF)
+2026-02-10 16:40:20,998 - __main__ - INFO - ================================================================================
+2026-02-10 16:40:20,999 - report_generator - INFO - Reports will be saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports\Audit_20260210_164020
+2026-02-10 16:40:21,917 - report_generator - INFO - [OK] Generated report: Audit_Report_Chengalpattu_ID1.pdf
+2026-02-10 16:40:22,028 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Chengalpattu_ID1.xlsx
+2026-02-10 16:40:22,084 - report_generator - INFO - [OK] Generated report: Audit_Report_Madhuranthagam_ID3.pdf
+2026-02-10 16:40:22,166 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Madhuranthagam_ID3.xlsx
+2026-02-10 16:40:22,223 - report_generator - INFO - [OK] Generated report: Audit_Report_Mamallapuram_ID20.pdf
+2026-02-10 16:40:22,301 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Mamallapuram_ID20.xlsx
+2026-02-10 16:40:22,368 - report_generator - INFO - [OK] Generated report: Audit_Report_Maraimalainagar_ID2.pdf
+2026-02-10 16:40:22,434 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Maraimalainagar_ID2.xlsx
+2026-02-10 16:40:22,476 - report_generator - INFO - [OK] Generated report: Audit_Report_Nandhivaram_Guduvancheri_ID4.pdf
+2026-02-10 16:40:22,542 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Nandhivaram_Guduvancheri_ID4.xlsx
+2026-02-10 16:40:22,602 - report_generator - INFO - [OK] Generated report: Audit_Report_Chidambaram_ID13.pdf
+2026-02-10 16:40:22,685 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Chidambaram_ID13.xlsx
+2026-02-10 16:40:22,743 - report_generator - INFO - [OK] Generated report: Audit_Report_Nellikuppam_ID16.pdf
+2026-02-10 16:40:22,815 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Nellikuppam_ID16.xlsx
+2026-02-10 16:40:22,870 - report_generator - INFO - [OK] Generated report: Audit_Report_Panruti_ID15.pdf
+2026-02-10 16:40:22,943 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Panruti_ID15.xlsx
+2026-02-10 16:40:23,017 - report_generator - INFO - [OK] Generated report: Audit_Report_Thittakudi_ID18.pdf
+2026-02-10 16:40:23,093 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thittakudi_ID18.xlsx
+2026-02-10 16:40:23,163 - report_generator - INFO - [OK] Generated report: Audit_Report_Vadalur_ID17.pdf
+2026-02-10 16:40:23,254 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Vadalur_ID17.xlsx
+2026-02-10 16:40:23,343 - report_generator - INFO - [OK] Generated report: Audit_Report_Virudhachalam_ID14.pdf
+2026-02-10 16:40:23,419 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Virudhachalam_ID14.xlsx
+2026-02-10 16:40:23,485 - report_generator - INFO - [OK] Generated report: Audit_Report_Kundrathur_ID6.pdf
+2026-02-10 16:40:23,554 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kundrathur_ID6.xlsx
+2026-02-10 16:40:23,609 - report_generator - INFO - [OK] Generated report: Audit_Report_Mangadu_ID5.pdf
+2026-02-10 16:40:23,668 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Mangadu_ID5.xlsx
+2026-02-10 16:40:23,724 - report_generator - INFO - [OK] Generated report: Audit_Report_Sriperumbuthur_ID19.pdf
+2026-02-10 16:40:23,793 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sriperumbuthur_ID19.xlsx
+2026-02-10 16:40:23,842 - report_generator - INFO - [OK] Generated report: Audit_Report_Ponnamallee_ID8.pdf
+2026-02-10 16:40:23,905 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ponnamallee_ID8.xlsx
+2026-02-10 16:40:23,968 - report_generator - INFO - [OK] Generated report: Audit_Report_Ponneri_ID11.pdf
+2026-02-10 16:40:24,037 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ponneri_ID11.xlsx
+2026-02-10 16:40:24,090 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruninravur_ID12.pdf
+2026-02-10 16:40:24,153 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thiruninravur_ID12.xlsx
+2026-02-10 16:40:24,211 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruthani_ID9.pdf
+2026-02-10 16:40:24,282 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thiruthani_ID9.xlsx
+2026-02-10 16:40:24,334 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruvallur_ID7.pdf
+2026-02-10 16:40:24,398 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thiruvallur_ID7.xlsx
+2026-02-10 16:40:24,462 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruverkadu_ID10.pdf
+2026-02-10 16:40:24,530 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thiruverkadu_ID10.xlsx
+2026-02-10 16:40:24,615 - report_generator - INFO - [OK] Generated report: Audit_Report_Kodaikanal_ID30.pdf
+2026-02-10 16:40:24,692 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kodaikanal_ID30.xlsx
+2026-02-10 16:40:24,748 - report_generator - INFO - [OK] Generated report: Audit_Report_Oddanchatram_ID32.pdf
+2026-02-10 16:40:24,812 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Oddanchatram_ID32.xlsx
+2026-02-10 16:40:24,874 - report_generator - INFO - [OK] Generated report: Audit_Report_Palani_ID31.pdf
+2026-02-10 16:40:24,941 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Palani_ID31.xlsx
+2026-02-10 16:40:24,996 - report_generator - INFO - [OK] Generated report: Audit_Report_Melur_ID22.pdf
+2026-02-10 16:40:25,065 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Melur_ID22.xlsx
+2026-02-10 16:40:25,106 - report_generator - INFO - [OK] Generated report: Audit_Report_Tirumangalam_ID21.pdf
+2026-02-10 16:40:25,166 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tirumangalam_ID21.xlsx
+2026-02-10 16:40:25,234 - report_generator - INFO - [OK] Generated report: Audit_Report_Usilampatti_ID23.pdf
+2026-02-10 16:40:25,305 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Usilampatti_ID23.xlsx
+2026-02-10 16:40:25,361 - report_generator - INFO - [OK] Generated report: Audit_Report_Keelakarai_ID39.pdf
+2026-02-10 16:40:25,428 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Keelakarai_ID39.xlsx
+2026-02-10 16:40:25,514 - report_generator - INFO - [OK] Generated report: Audit_Report_Paramakudi_ID37.pdf
+2026-02-10 16:40:25,585 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Paramakudi_ID37.xlsx
+2026-02-10 16:40:25,649 - report_generator - INFO - [OK] Generated report: Audit_Report_Ramanathapuram_ID36.pdf
+2026-02-10 16:40:25,717 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ramanathapuram_ID36.xlsx
+2026-02-10 16:40:25,773 - report_generator - INFO - [OK] Generated report: Audit_Report_Rameswaram_ID38.pdf
+2026-02-10 16:40:25,852 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Rameswaram_ID38.xlsx
+2026-02-10 16:40:25,906 - report_generator - INFO - [OK] Generated report: Audit_Report_Devakottai_ID34.pdf
+2026-02-10 16:40:25,979 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Devakottai_ID34.xlsx
+2026-02-10 16:40:26,069 - report_generator - INFO - [OK] Generated report: Audit_Report_Manamadurai_ID35.pdf
+2026-02-10 16:40:26,143 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Manamadurai_ID35.xlsx
+2026-02-10 16:40:26,219 - report_generator - INFO - [OK] Generated report: Audit_Report_Sivagangai_ID33.pdf
+2026-02-10 16:40:26,294 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sivagangai_ID33.xlsx
+2026-02-10 16:40:26,354 - report_generator - INFO - [OK] Generated report: Audit_Report_Bodinayakanur_ID25.pdf
+2026-02-10 16:40:26,424 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Bodinayakanur_ID25.xlsx
+2026-02-10 16:40:26,483 - report_generator - INFO - [OK] Generated report: Audit_Report_Chinnamanur_ID28.pdf
+2026-02-10 16:40:26,556 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Chinnamanur_ID28.xlsx
+2026-02-10 16:40:26,612 - report_generator - INFO - [OK] Generated report: Audit_Report_Cumbum_ID26.pdf
+2026-02-10 16:40:26,684 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Cumbum_ID26.xlsx
+2026-02-10 16:40:26,737 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudalur_ID29.pdf
+2026-02-10 16:40:26,801 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Gudalur_ID29.xlsx
+2026-02-10 16:40:26,890 - report_generator - INFO - [OK] Generated report: Audit_Report_Periyakulam_ID27.pdf
+2026-02-10 16:40:26,957 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Periyakulam_ID27.xlsx
+2026-02-10 16:40:27,020 - report_generator - INFO - [OK] Generated report: Audit_Report_Theni-Allinagaram_ID24.pdf
+2026-02-10 16:40:27,093 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Theni-Allinagaram_ID24.xlsx
+2026-02-10 16:40:27,161 - report_generator - INFO - [OK] Generated report: Audit_Report_Dharmapuri_ID50.pdf
+2026-02-10 16:40:27,230 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Dharmapuri_ID50.xlsx
+2026-02-10 16:40:27,281 - report_generator - INFO - [OK] Generated report: Audit_Report_Harur_ID145.pdf
+2026-02-10 16:40:27,343 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Harur_ID145.xlsx
+2026-02-10 16:40:27,390 - report_generator - INFO - [OK] Generated report: Audit_Report_Kulithalai_ID52.pdf
+2026-02-10 16:40:27,454 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kulithalai_ID52.xlsx
+2026-02-10 16:40:27,504 - report_generator - INFO - [OK] Generated report: Audit_Report_Pallapatti_ID54.pdf
+2026-02-10 16:40:27,572 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Pallapatti_ID54.xlsx
+2026-02-10 16:40:27,628 - report_generator - INFO - [OK] Generated report: Audit_Report_Pugalur_ID53.pdf
+2026-02-10 16:40:27,694 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Pugalur_ID53.xlsx
+2026-02-10 16:40:27,745 - report_generator - INFO - [OK] Generated report: Audit_Report_Krishnagiri_ID51.pdf
+2026-02-10 16:40:27,818 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Krishnagiri_ID51.xlsx
+2026-02-10 16:40:27,885 - report_generator - INFO - [OK] Generated report: Audit_Report_Komarapalayam_ID47.pdf
+2026-02-10 16:40:27,950 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Komarapalayam_ID47.xlsx
+2026-02-10 16:40:28,001 - report_generator - INFO - [OK] Generated report: Audit_Report_Pallipalayam_ID49.pdf
+2026-02-10 16:40:28,065 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Pallipalayam_ID49.xlsx
+2026-02-10 16:40:28,131 - report_generator - INFO - [OK] Generated report: Audit_Report_Rasipuram_ID48.pdf
+2026-02-10 16:40:28,199 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Rasipuram_ID48.xlsx
+2026-02-10 16:40:28,262 - report_generator - INFO - [OK] Generated report: Audit_Report_Tiruchengode__ID46.pdf
+2026-02-10 16:40:28,331 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tiruchengode__ID46.xlsx
+2026-02-10 16:40:28,401 - report_generator - INFO - [OK] Generated report: Audit_Report_Attur_ID40.pdf
+2026-02-10 16:40:28,466 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Attur_ID40.xlsx
+2026-02-10 16:40:28,529 - report_generator - INFO - [OK] Generated report: Audit_Report_Edanganasalai_ID44.pdf
+2026-02-10 16:40:28,601 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Edanganasalai_ID44.xlsx
+2026-02-10 16:40:28,657 - report_generator - INFO - [OK] Generated report: Audit_Report_Idappadi_ID42.pdf
+2026-02-10 16:40:28,724 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Idappadi_ID42.xlsx
+2026-02-10 16:40:28,772 - report_generator - INFO - [OK] Generated report: Audit_Report_Mettur_ID41.pdf
+2026-02-10 16:40:28,839 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Mettur_ID41.xlsx
+2026-02-10 16:40:28,905 - report_generator - INFO - [OK] Generated report: Audit_Report_Narasingapuram_ID43.pdf
+2026-02-10 16:40:28,976 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Narasingapuram_ID43.xlsx
+2026-02-10 16:40:29,051 - report_generator - INFO - [OK] Generated report: Audit_Report_Sangakri_ID55.pdf
+2026-02-10 16:40:29,124 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sangakri_ID55.xlsx
+2026-02-10 16:40:29,195 - report_generator - INFO - [OK] Generated report: Audit_Report_Tharamangalam_ID45.pdf
+2026-02-10 16:40:29,270 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tharamangalam_ID45.xlsx
+2026-02-10 16:40:29,339 - report_generator - INFO - [OK] Generated report: Audit_Report_Ariyalur_ID74.pdf
+2026-02-10 16:40:29,406 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ariyalur_ID74.xlsx
+2026-02-10 16:40:29,457 - report_generator - INFO - [OK] Generated report: Audit_Report_Jayankondam_ID75.pdf
+2026-02-10 16:40:29,523 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Jayankondam_ID75.xlsx
+2026-02-10 16:40:29,586 - report_generator - INFO - [OK] Generated report: Audit_Report_Mayiladuthurai_ID60.pdf
+2026-02-10 16:40:29,662 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Mayiladuthurai_ID60.xlsx
+2026-02-10 16:40:29,705 - report_generator - INFO - [OK] Generated report: Audit_Report_Sirkali_ID61.pdf
+2026-02-10 16:40:29,768 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sirkali_ID61.xlsx
+2026-02-10 16:40:29,820 - report_generator - INFO - [OK] Generated report: Audit_Report_Nagappattinam_ID58.pdf
+2026-02-10 16:40:29,892 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Nagappattinam_ID58.xlsx
+2026-02-10 16:40:29,949 - report_generator - INFO - [OK] Generated report: Audit_Report_Vedaranyam_ID59.pdf
+2026-02-10 16:40:30,022 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Vedaranyam_ID59.xlsx
+2026-02-10 16:40:30,080 - report_generator - INFO - [OK] Generated report: Audit_Report_Perambalur_ID73.pdf
+2026-02-10 16:40:30,146 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Perambalur_ID73.xlsx
+2026-02-10 16:40:30,197 - report_generator - INFO - [OK] Generated report: Audit_Report_Aranthangi_ID67.pdf
+2026-02-10 16:40:30,255 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Aranthangi_ID67.xlsx
+2026-02-10 16:40:30,313 - report_generator - INFO - [OK] Generated report: Audit_Report_Adirampattinam_ID57.pdf
+2026-02-10 16:40:30,381 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Adirampattinam_ID57.xlsx
+2026-02-10 16:40:30,437 - report_generator - INFO - [OK] Generated report: Audit_Report_Pattukkottai_ID56.pdf
+2026-02-10 16:40:30,501 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Pattukkottai_ID56.xlsx
+2026-02-10 16:40:30,557 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruvaiyaru_ID66.pdf
+2026-02-10 16:40:30,627 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thiruvaiyaru_ID66.xlsx
+2026-02-10 16:40:30,691 - report_generator - INFO - [OK] Generated report: Audit_Report_Koothanallur_ID65.pdf
+2026-02-10 16:40:30,755 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Koothanallur_ID65.xlsx
+2026-02-10 16:40:30,808 - report_generator - INFO - [OK] Generated report: Audit_Report_Mannargudi_ID63.pdf
+2026-02-10 16:40:30,874 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Mannargudi_ID63.xlsx
+2026-02-10 16:40:30,935 - report_generator - INFO - [OK] Generated report: Audit_Report_Thiruthuraipoondi_ID64.pdf
+2026-02-10 16:40:31,008 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thiruthuraipoondi_ID64.xlsx
+2026-02-10 16:40:31,087 - report_generator - INFO - [OK] Generated report: Audit_Report_Tiruvarur_ID62.pdf
+2026-02-10 16:40:31,160 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tiruvarur_ID62.xlsx
+2026-02-10 16:40:31,220 - report_generator - INFO - [OK] Generated report: Audit_Report_Lalgudi_ID72.pdf
+2026-02-10 16:40:31,288 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Lalgudi_ID72.xlsx
+2026-02-10 16:40:31,346 - report_generator - INFO - [OK] Generated report: Audit_Report_Manapparai_ID68.pdf
+2026-02-10 16:40:31,413 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Manapparai_ID68.xlsx
+2026-02-10 16:40:31,490 - report_generator - INFO - [OK] Generated report: Audit_Report_Musiri_ID71.pdf
+2026-02-10 16:40:31,562 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Musiri_ID71.xlsx
+2026-02-10 16:40:31,627 - report_generator - INFO - [OK] Generated report: Audit_Report_Thuraiyur_ID69.pdf
+2026-02-10 16:40:31,697 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thuraiyur_ID69.xlsx
+2026-02-10 16:40:31,746 - report_generator - INFO - [OK] Generated report: Audit_Report_Thuvakudi_ID70.pdf
+2026-02-10 16:40:31,815 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thuvakudi_ID70.xlsx
+2026-02-10 16:40:31,914 - report_generator - INFO - [OK] Generated report: Audit_Report_Colachel_ID112.pdf
+2026-02-10 16:40:31,998 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Colachel_ID112.xlsx
+2026-02-10 16:40:32,074 - report_generator - INFO - [OK] Generated report: Audit_Report_kanyakumari_ID121.pdf
+2026-02-10 16:40:32,143 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_kanyakumari_ID121.xlsx
+2026-02-10 16:40:32,201 - report_generator - INFO - [OK] Generated report: Audit_Report_Kollengodu_ID115.pdf
+2026-02-10 16:40:32,270 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kollengodu_ID115.xlsx
+2026-02-10 16:40:32,325 - report_generator - INFO - [OK] Generated report: Audit_Report_Kuzhithurai_ID114.pdf
+2026-02-10 16:40:32,387 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kuzhithurai_ID114.xlsx
+2026-02-10 16:40:32,454 - report_generator - INFO - [OK] Generated report: Audit_Report_Padmanabhapuram__ID113.pdf
+2026-02-10 16:40:32,526 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Padmanabhapuram__ID113.xlsx
+2026-02-10 16:40:32,599 - report_generator - INFO - [OK] Generated report: Audit_Report_Kadayanallur_ID102.pdf
+2026-02-10 16:40:32,670 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kadayanallur_ID102.xlsx
+2026-02-10 16:40:32,737 - report_generator - INFO - [OK] Generated report: Audit_Report_Puliyangudi_ID104.pdf
+2026-02-10 16:40:32,807 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Puliyangudi_ID104.xlsx
+2026-02-10 16:40:32,863 - report_generator - INFO - [OK] Generated report: Audit_Report_Sankarankoil_ID101.pdf
+2026-02-10 16:40:32,927 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sankarankoil_ID101.xlsx
+2026-02-10 16:40:33,002 - report_generator - INFO - [OK] Generated report: Audit_Report_Sengottai_ID120.pdf
+2026-02-10 16:40:33,083 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sengottai_ID120.xlsx
+2026-02-10 16:40:33,162 - report_generator - INFO - [OK] Generated report: Audit_Report_Surandai_ID105.pdf
+2026-02-10 16:40:33,240 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Surandai_ID105.xlsx
+2026-02-10 16:40:33,317 - report_generator - INFO - [OK] Generated report: Audit_Report_Tenkasi_ID100.pdf
+2026-02-10 16:40:33,399 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tenkasi_ID100.xlsx
+2026-02-10 16:40:33,458 - report_generator - INFO - [OK] Generated report: Audit_Report_Kayalpattinam_ID110.pdf
+2026-02-10 16:40:33,537 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kayalpattinam_ID110.xlsx
+2026-02-10 16:40:33,623 - report_generator - INFO - [OK] Generated report: Audit_Report_Kovilpatti_ID109.pdf
+2026-02-10 16:40:33,713 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kovilpatti_ID109.xlsx
+2026-02-10 16:40:33,794 - report_generator - INFO - [OK] Generated report: Audit_Report_Tiruchendur_ID111.pdf
+2026-02-10 16:40:33,877 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tiruchendur_ID111.xlsx
+2026-02-10 16:40:33,922 - report_generator - INFO - [OK] Generated report: Audit_Report_Ambasamudram_ID106.pdf
+2026-02-10 16:40:33,985 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ambasamudram_ID106.xlsx
+2026-02-10 16:40:34,046 - report_generator - INFO - [OK] Generated report: Audit_Report_Kalakaad_ID108.pdf
+2026-02-10 16:40:34,112 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kalakaad_ID108.xlsx
+2026-02-10 16:40:34,167 - report_generator - INFO - [OK] Generated report: Audit_Report_Vickramasingapuram_ID107.pdf
+2026-02-10 16:40:34,236 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Vickramasingapuram_ID107.xlsx
+2026-02-10 16:40:34,285 - report_generator - INFO - [OK] Generated report: Audit_Report_Aruppukottai_ID117.pdf
+2026-02-10 16:40:34,352 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Aruppukottai_ID117.xlsx
+2026-02-10 16:40:34,407 - report_generator - INFO - [OK] Generated report: Audit_Report_Rajapalayam_ID116.pdf
+2026-02-10 16:40:34,472 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Rajapalayam_ID116.xlsx
+2026-02-10 16:40:34,531 - report_generator - INFO - [OK] Generated report: Audit_Report_Sattur_ID119.pdf
+2026-02-10 16:40:34,602 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sattur_ID119.xlsx
+2026-02-10 16:40:34,666 - report_generator - INFO - [OK] Generated report: Audit_Report_Srivilliputhur_ID118.pdf
+2026-02-10 16:40:34,734 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Srivilliputhur_ID118.xlsx
+2026-02-10 16:40:34,802 - report_generator - INFO - [OK] Generated report: Audit_Report_virudhunagar_ID103.pdf
+2026-02-10 16:40:34,878 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_virudhunagar_ID103.xlsx
+2026-02-10 16:40:34,924 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudalur_(CBE)_ID79.pdf
+2026-02-10 16:40:34,994 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Gudalur_(CBE)_ID79.xlsx
+2026-02-10 16:40:35,060 - report_generator - INFO - [OK] Generated report: Audit_Report_Karamadai_ID80.pdf
+2026-02-10 16:40:35,133 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Karamadai_ID80.xlsx
+2026-02-10 16:40:35,217 - report_generator - INFO - [OK] Generated report: Audit_Report_Karumathampatti_ID81.pdf
+2026-02-10 16:40:35,298 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Karumathampatti_ID81.xlsx
+2026-02-10 16:40:35,365 - report_generator - INFO - [OK] Generated report: Audit_Report_Madukkarai_ID82.pdf
+2026-02-10 16:40:35,437 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Madukkarai_ID82.xlsx
+2026-02-10 16:40:35,524 - report_generator - INFO - [OK] Generated report: Audit_Report_Mettupalayam_ID77.pdf
+2026-02-10 16:40:35,601 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Mettupalayam_ID77.xlsx
+2026-02-10 16:40:35,680 - report_generator - INFO - [OK] Generated report: Audit_Report_Pollachi_ID76.pdf
+2026-02-10 16:40:35,760 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Pollachi_ID76.xlsx
+2026-02-10 16:40:35,838 - report_generator - INFO - [OK] Generated report: Audit_Report_Valparai_ID78.pdf
+2026-02-10 16:40:35,917 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Valparai_ID78.xlsx
+2026-02-10 16:40:35,984 - report_generator - INFO - [OK] Generated report: Audit_Report_Bhavani_ID91.pdf
+2026-02-10 16:40:36,058 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Bhavani_ID91.xlsx
+2026-02-10 16:40:36,125 - report_generator - INFO - [OK] Generated report: Audit_Report_Gobichettipalayam_ID89.pdf
+2026-02-10 16:40:36,198 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Gobichettipalayam_ID89.xlsx
+2026-02-10 16:40:36,280 - report_generator - INFO - [OK] Generated report: Audit_Report_Perundurai_ID97.pdf
+2026-02-10 16:40:36,353 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Perundurai_ID97.xlsx
+2026-02-10 16:40:36,428 - report_generator - INFO - [OK] Generated report: Audit_Report_Punjaipuliampatti_ID92.pdf
+2026-02-10 16:40:36,505 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Punjaipuliampatti_ID92.xlsx
+2026-02-10 16:40:36,571 - report_generator - INFO - [OK] Generated report: Audit_Report_Sathyamangalam_ID90.pdf
+2026-02-10 16:40:36,643 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sathyamangalam_ID90.xlsx
+2026-02-10 16:40:36,716 - report_generator - INFO - [OK] Generated report: Audit_Report_Coonoor_ID94.pdf
+2026-02-10 16:40:36,788 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Coonoor_ID94.xlsx
+2026-02-10 16:40:36,845 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudalur_(Nilgiris)_ID95.pdf
+2026-02-10 16:40:36,911 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Gudalur_(Nilgiris)_ID95.xlsx
+2026-02-10 16:40:36,962 - report_generator - INFO - [OK] Generated report: Audit_Report_Kotagiri_ID99.pdf
+2026-02-10 16:40:37,035 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kotagiri_ID99.xlsx
+2026-02-10 16:40:37,102 - report_generator - INFO - [OK] Generated report: Audit_Report_Nelliyalam_ID96.pdf
+2026-02-10 16:40:37,170 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Nelliyalam_ID96.xlsx
+2026-02-10 16:40:37,230 - report_generator - INFO - [OK] Generated report: Audit_Report_Udhagamandalam_ID93.pdf
+2026-02-10 16:40:37,304 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Udhagamandalam_ID93.xlsx
+2026-02-10 16:40:37,367 - report_generator - INFO - [OK] Generated report: Audit_Report_Avinasi_ID98.pdf
+2026-02-10 16:40:37,430 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Avinasi_ID98.xlsx
+2026-02-10 16:40:37,495 - report_generator - INFO - [OK] Generated report: Audit_Report_Dharapuram_ID84.pdf
+2026-02-10 16:40:37,562 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Dharapuram_ID84.xlsx
+2026-02-10 16:40:37,627 - report_generator - INFO - [OK] Generated report: Audit_Report_Kangeyam_ID85.pdf
+2026-02-10 16:40:37,699 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kangeyam_ID85.xlsx
+2026-02-10 16:40:37,758 - report_generator - INFO - [OK] Generated report: Audit_Report_Palladam_ID86.pdf
+2026-02-10 16:40:37,821 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Palladam_ID86.xlsx
+2026-02-10 16:40:37,878 - report_generator - INFO - [OK] Generated report: Audit_Report_Thirumuruganpoondi_ID88.pdf
+2026-02-10 16:40:37,944 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thirumuruganpoondi_ID88.xlsx
+2026-02-10 16:40:38,012 - report_generator - INFO - [OK] Generated report: Audit_Report_Udumalpet_ID83.pdf
+2026-02-10 16:40:38,089 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Udumalpet_ID83.xlsx
+2026-02-10 16:40:38,146 - report_generator - INFO - [OK] Generated report: Audit_Report_Vellakovil_ID87.pdf
+2026-02-10 16:40:38,214 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Vellakovil_ID87.xlsx
+2026-02-10 16:40:38,276 - report_generator - INFO - [OK] Generated report: Audit_Report_Kallakurichi_ID140.pdf
+2026-02-10 16:40:38,348 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kallakurichi_ID140.xlsx
+2026-02-10 16:40:38,417 - report_generator - INFO - [OK] Generated report: Audit_Report_Tirukkoyilur_ID142.pdf
+2026-02-10 16:40:38,489 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tirukkoyilur_ID142.xlsx
+2026-02-10 16:40:38,560 - report_generator - INFO - [OK] Generated report: Audit_Report_Ulundurpettai_ID141.pdf
+2026-02-10 16:40:38,636 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ulundurpettai_ID141.xlsx
+2026-02-10 16:40:38,685 - report_generator - INFO - [OK] Generated report: Audit_Report_Arakkonam_ID129.pdf
+2026-02-10 16:40:38,752 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Arakkonam_ID129.xlsx
+2026-02-10 16:40:38,814 - report_generator - INFO - [OK] Generated report: Audit_Report_Arcot_ID130.pdf
+2026-02-10 16:40:38,885 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Arcot_ID130.xlsx
+2026-02-10 16:40:38,936 - report_generator - INFO - [OK] Generated report: Audit_Report_Melvisharam_ID131.pdf
+2026-02-10 16:40:38,997 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Melvisharam_ID131.xlsx
+2026-02-10 16:40:39,068 - report_generator - INFO - [OK] Generated report: Audit_Report_Ranipet_ID128.pdf
+2026-02-10 16:40:39,147 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ranipet_ID128.xlsx
+2026-02-10 16:40:39,251 - report_generator - INFO - [OK] Generated report: Audit_Report_Sholinghur_ID133.pdf
+2026-02-10 16:40:39,339 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Sholinghur_ID133.xlsx
+2026-02-10 16:40:39,389 - report_generator - INFO - [OK] Generated report: Audit_Report_Walajapet_ID132.pdf
+2026-02-10 16:40:39,454 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Walajapet_ID132.xlsx
+2026-02-10 16:40:39,519 - report_generator - INFO - [OK] Generated report: Audit_Report_Ambur_ID125.pdf
+2026-02-10 16:40:39,589 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Ambur_ID125.xlsx
+2026-02-10 16:40:39,646 - report_generator - INFO - [OK] Generated report: Audit_Report_Jolarpet_ID126.pdf
+2026-02-10 16:40:39,713 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Jolarpet_ID126.xlsx
+2026-02-10 16:40:39,802 - report_generator - INFO - [OK] Generated report: Audit_Report_Thirupathur_ID124.pdf
+2026-02-10 16:40:39,881 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thirupathur_ID124.xlsx
+2026-02-10 16:40:39,957 - report_generator - INFO - [OK] Generated report: Audit_Report_Vaniyambadi_ID127.pdf
+2026-02-10 16:40:40,035 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Vaniyambadi_ID127.xlsx
+2026-02-10 16:40:40,115 - report_generator - INFO - [OK] Generated report: Audit_Report_Arani_ID134.pdf
+2026-02-10 16:40:40,198 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Arani_ID134.xlsx
+2026-02-10 16:40:40,255 - report_generator - INFO - [OK] Generated report: Audit_Report_Polur_ID144.pdf
+2026-02-10 16:40:40,324 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Polur_ID144.xlsx
+2026-02-10 16:40:40,384 - report_generator - INFO - [OK] Generated report: Audit_Report_Senkam_ID143.pdf
+2026-02-10 16:40:40,459 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Senkam_ID143.xlsx
+2026-02-10 16:40:40,549 - report_generator - INFO - [OK] Generated report: Audit_Report_Thirvathipuram_ID135.pdf
+2026-02-10 16:40:40,631 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Thirvathipuram_ID135.xlsx
+2026-02-10 16:40:40,679 - report_generator - INFO - [OK] Generated report: Audit_Report_Vandavasi_ID136.pdf
+2026-02-10 16:40:40,742 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Vandavasi_ID136.xlsx
+2026-02-10 16:40:40,797 - report_generator - INFO - [OK] Generated report: Audit_Report_Gudiyatham_ID122.pdf
+2026-02-10 16:40:40,861 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Gudiyatham_ID122.xlsx
+2026-02-10 16:40:40,916 - report_generator - INFO - [OK] Generated report: Audit_Report_Pernampet_ID123.pdf
+2026-02-10 16:40:40,984 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Pernampet_ID123.xlsx
+2026-02-10 16:40:41,055 - report_generator - INFO - [OK] Generated report: Audit_Report_Kottakuppam_ID139.pdf
+2026-02-10 16:40:41,126 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Kottakuppam_ID139.xlsx
+2026-02-10 16:40:41,184 - report_generator - INFO - [OK] Generated report: Audit_Report_Tindivanam_ID138.pdf
+2026-02-10 16:40:41,254 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Tindivanam_ID138.xlsx
+2026-02-10 16:40:41,314 - report_generator - INFO - [OK] Generated report: Audit_Report_Villupuram_ID137.pdf
+2026-02-10 16:40:41,389 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Villupuram_ID137.xlsx
+2026-02-10 16:40:41,389 - __main__ - INFO - [OK] Generated 145 ULB reports
+2026-02-10 16:40:41,390 - __main__ - INFO - [OK] Generated 145 ULB Excel reports
+2026-02-10 16:40:41,390 - __main__ - INFO - 
+================================================================================
+2026-02-10 16:40:41,391 - __main__ - INFO - STEP 5: Generating Master Dashboard (Excel)
+2026-02-10 16:40:41,391 - __main__ - INFO - ================================================================================
+2026-02-10 16:40:42,727 - report_generator - INFO - [OK] Generated master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 16:40:42,728 - __main__ - INFO - [OK] Master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-10 16:40:43,751 - report_generator - INFO - [OK] Generated detailed report: Master_Detailed_Report.xlsx
+2026-02-10 16:40:43,752 - __main__ - INFO - [OK] Detailed report: Master_Detailed_Report.xlsx
+2026-02-10 16:40:43,753 - __main__ - INFO - 
+================================================================================
+2026-02-10 16:40:43,754 - __main__ - INFO - AUDIT FRAMEWORK EXECUTION COMPLETE
+2026-02-10 16:40:43,754 - __main__ - INFO - ================================================================================
+2026-02-10 16:40:43,755 - __main__ - INFO - End Time: 2026-02-10 16:40:43
+2026-02-10 16:40:43,756 - __main__ - INFO - 
+All reports saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-10 16:40:43,756 - __main__ - INFO - 
+SUMMARY:
+2026-02-10 16:40:43,757 - __main__ - INFO -   • ULBs Processed: 145
+2026-02-10 16:40:43,758 - __main__ - INFO -   • Total Findings: 2062
+2026-02-10 16:40:43,759 - __main__ - INFO -   • Individual Reports: 145
+2026-02-10 16:40:43,759 - __main__ - INFO -   • Individual Excel Reports: 145
+2026-02-10 16:40:43,760 - __main__ - INFO -   • Master Dashboard: 1
+2026-02-10 16:40:43,761 - __main__ - INFO -   • Detailed Report: 1
+2026-02-10 16:40:43,761 - __main__ - INFO - 
+[OK] Audit execution successful!

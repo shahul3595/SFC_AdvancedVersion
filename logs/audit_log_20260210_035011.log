@@ -1,0 +1,41 @@
+2026-02-10 03:50:11,784 - __main__ - INFO - ================================================================================
+2026-02-10 03:50:11,784 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 03:50:11,784 - __main__ - INFO - ================================================================================
+2026-02-10 03:50:11,785 - __main__ - INFO - Start Time: 2026-02-10 03:50:11
+2026-02-10 03:50:11,785 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1 - Copy\Upload to GitHub
+2026-02-10 03:50:11,785 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1 - Copy\Upload to GitHub\data
+2026-02-10 03:50:11,786 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1 - Copy\Upload to GitHub\reports
+2026-02-10 03:50:11,786 - __main__ - INFO - 
+================================================================================
+2026-02-10 03:50:11,786 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 03:50:11,786 - __main__ - INFO - ================================================================================
+2026-02-10 03:50:11,809 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 03:50:11,810 - __main__ - INFO - [OK] 2 rules are enabled
+2026-02-10 03:50:11,810 - __main__ - INFO - 
+================================================================================
+2026-02-10 03:50:11,810 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 03:50:11,810 - __main__ - INFO - ================================================================================
+2026-02-10 03:50:11,811 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 03:50:11,811 - data_loader - WARNING -   [WARNING] No file found matching pattern mp_*_p1_1_1_2.csv
+2026-02-10 03:50:11,815 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-10 03:50:11,817 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-10 03:50:11,823 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-10 03:50:11,837 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-10 03:50:11,844 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-10 03:50:11,846 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-10 03:50:11,868 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-10 03:50:11,884 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-10 03:50:11,914 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-10 03:50:11,973 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-10 03:50:12,037 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-10 03:50:12,105 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-10 03:50:12,106 - data_loader - WARNING -   [WARNING] No file found matching pattern mp_*_p6_1_6sv.csv
+2026-02-10 03:50:12,112 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-10 03:50:12,113 - data_loader - WARNING -   [WARNING] No file found matching pattern mp_*_p7_assets.csv
+2026-02-10 03:50:12,130 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-10 03:50:12,143 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-10 03:50:12,145 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-10 03:50:12,146 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-10 03:50:12,147 - data_loader - INFO - 
+[OK] Successfully loaded 17 out of 20 expected files
+2026-02-10 03:50:12,151 - __main__ - ERROR - No ULBs found in data. Please check Part 1 CSV file.

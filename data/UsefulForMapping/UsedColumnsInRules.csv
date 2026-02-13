@@ -1,0 +1,142 @@
+column_1,a
+p1_1_1_3_area,Current Area of the Corporation (in Sq.Km)
+p1_1_3_4_tot_25_tot,Total Household / Population
+p8_8_4_1_stot_25,Sub Total
+p8_8_1_5_tot,Length of Pipe Lines (Distribution Network) (kms)
+p8_8_7_1_c_26,Total No. of lights installed
+p1_1_4_1_25_tot,As on 31.03.2025 (Estimate)
+p1_1_4_1_25_nos,As on 31.03.2025 (Estimate)
+p1_1_5_populatn,Population Below Poverty Line (2004 Survey)
+p1_1_5_family,Population Below Poverty Line (2004 Survey)
+p1_1_6_1_avg_day,Average Floating Population per day
+p1_1_6_1_avg_week,Average Floating Population during peak events per day
+p1_1_3_1_sc_25_tot,S.C Population
+p1_1_3_4_tot_25_no,Total Household / Population
+p2_2_1_sal,Annual Salary Paid
+p2_2_1_vp,Posts Vacant 
+p2_2_1_ops,Under OPS
+p2_2_1_trained,No. of Staff Trained in Last 2 Years
+p5_5_1_2_b_25,CPS deducted from salary but not remitted 
+p2_2_1_5_tot_os_sal,CPS deducted from salary but not remitted 
+p2_2_2_tot_25,Outsourcing Staff
+p2_2_4_tot_25,Total Salaries 
+p2_2_3_1_tot_25,Total 
+p2_2_4_4_25,Grand Total
+p3_3_1_i_tot_25,Pension / Family Pension
+p3_3_1_i_a_1_25,Total Revenue Income (I) ( A+ B + C + D + E )
+p3_3_1_i_d_1_25,Property Tax
+p3_3_1_i_d_2_25,Building Licence Fee
+p3_3_2_ii_b_tast_25,SWM - User Charges
+p4_4_1_1_a_asst_25,Total Assets ( A + B )
+p4_4_1_1_b_asst_25,No. of Assessment
+p4_4_1_1_c_asst_25,No. of Assessment
+p4_4_1_1_a_cl_cu_25,No. of Assessment
+p4_4_1_1_a_cl_tot_25,Current
+p4_4_1_1_a_cl_ar_25,Total
+p4_4_1_1_a_de_ar_25,Arrear
+p4_4_1_1_a_bl_ucl_25,Arrear
+p4_4_2_9_cl_tot_25,"Uncollectibles for the financial year (due to lawsuits,court cases etc.,)"
+p4_4_1_1_a_de_tot_25,Total
+p4_4_1_1_a_bl_tot_25,Total
+p5_5_2_1_b_25,Total
+p5_5_2_1_d_25,Demand raised by TNPDCL / TANGEDCO
+p5_5_2_1_c_25,Amount due
+p5_5_4_1_25,Amount  Remitted by Local Body
+p5_5_2_4_a_25,Deposits refundable 
+p5b_5_6_outstan_loan,Principal
+p5b_5_6_year,Outstanding Loan amount ((3 - 8) +(12+13))
+p5b_5_6_roi,Year of drawal
+p5_5_5_tot_25,Interest Rate  -%
+p5_5_1_1_a_25,Total
+p5_5_1_2_a_25,Pension
+p5_5_1_3_a_25,Interest due on PF not claimed from DLFA
+p5_5_2_6_25,Pay arrears due to the working staff 
+p5_5_3_1_25,
+p5b_5_6_ovdue_tot,Payable to Contractors for works
+p6_6_1_25_tot,Total Overdue (11+12+13)
+p6_6_1_25_det,2024-25
+p6_6_1_25_sow,2024-25
+p6_6_1_25_oth,2024-25
+p6_6_1_25_g_fd,2024-25
+p7_total_units,2024-25
+p7_comm_year,
+p8_8_1_9_b,
+p8_8_1_9_f_me_i_25,Number of House holds currently provided with House Service Connection
+p8_8_2_8_c_i_26,Residential
+p8_8_1_9_a,No. of House holds not having toilet facilities-Having space 
+p8_8_1_13,Total No. of House holds in the Jurisdiction
+p8_8_1_2,
+p8_8_2_5_f,Water Supplied in MLD
+p8_8_2_7_a,Percentage of Coverage (%)
+p8_8_2_7_d,Total estimate of Liquid waste generated (MLD) per day
+p8_8_2_8_c_ii_26,No of  FSTPs Established
+p8_8_3_3_a,No. of House holds not having toilet facilities- Not having space for 
+p8_8_3_3_b,Waste generated per day (MT)
+p8_8_3_4_a,Waste collected per day (MT)
+p8_8_3_3_c,Total No. of compost yard
+p8_8_3_3_e,Quantity of Wet waste collected per day (MT)
+p8_8_6_a,Total No of Battery operated vehicles used to collect the waste generated
+p9_9_2_5_no_uni,Kutcha Drains
+p9_9_2_5_fin_req,Upgradation to BT roads
+p9_9_2_stot_no_uni,Upgradation to BT roads
+p9_9_4_stot_no_uni,Subtotal
+p9_9_7_2_no_uni,Sub-total
+p9_9_5_stot_no_uni,New connections (kms)
+p9_9_2_1_fin_req,Sub-total
+p9_9_4_stot_fin_req,New Cement Concrete Roads
+p9_9_7_3_fin_req,Sub-total
+p9_9_8_5_b_yes_no,Treatment Plant (Nos)
+p9_9_6_2_a_no_uni,Is the Local Body financially self-sufficient? (Yes/No)
+p9_9_2_1_no_uni,Extension of Pipe Lines (kms)
+p9_9_12_gtot_fin_req,New Cement Concrete Roads
+p1_1_1_4_i_wards,#N/A
+p1_1_3_4_tot_11_tot,Number of Wards
+p1_1_3_4_tot_11_no,Total Household / Population
+p2_2_1_sp,Total Household / Population
+p2_2_1_cps,No. of  posts sanctioned
+p2_2_1_5_tot_os_app,Under CPS 
+p2_2_2_tot_24,Outsourcing Staff
+p3_3_1_ii_a_1_25,Total Salaries 
+p3_3_1_i_tot_24,"Pay, Dearness Allowance (DA), HRA and Bonuses"
+p4_4_2_4_cl_tot_25,Total Revenue Income (I) ( A+ B + C + D + E )
+p4_4_2_14_cl_tot_25,Total Revenue Income (I) ( A+ B + C + D + E )
+p3_3_2_i_tot_25,Total
+p4_4_1_1_a_de_cu_25,Total
+p4_4_1_1_a_bl_tot_24,Total Liabilities & Fund Balance ( A + B + C )
+p4_4_1_1_a_de_ar_24,Total
+p4_4_1_1_a_bl_ucl_24,Current
+p4_4_1_1_a_nos_25,Total
+p3_3_1_ii_c_1_25,Arrear
+p3_3_2_i_c_2_25,"Uncollectibles for the financial year (due to lawsuits,court cases etc.,)"
+p5_5_2_4_b_25,Total No. of Properties
+p5b_5_6_amt,Electricity Charges for Pumping Stations / Street Lights etc
+p2_2_4_1_25,"Deposits Received (e.g., from contractors)"
+p2_2_2_tot_26,Interest
+p4_4_1_1_b_cl_tot_25,Amount of loan
+p3_3_1_ii_sup_def_25,Total No. of Pensioners
+p8_8_3_7_yes_no,Total Salaries 
+p8_8_1_9_f_me_i_24,Total
+p8_8_1_8_a_ind_no,
+p8_8_2_2_c,
+p8_8_2_7_f,Residential
+p8_8_2_8_a_26,Independent
+p8_8_2_11_a_26,Capacity of Treatment Plant (MLD)
+p8_8_3_4_b,Quantity of Sludge processed at FSTPs (KLD)
+p8_8_3_3_d,Total number of Households
+p8_8_3_3_f,Number of Units (ISP)
+p8_8_6_b,Total quantity handled at compost yards (in MT)
+p8_8_2_5_e,Quantity of Dry waste collected per day (MT)
+p9_9_2_stot_ex_uni,Total No of Diesel vehicles used to collect the waste generated
+p9_9_7_3_no_uni,Pucca Drains
+p9_9_8_5_b_no,Number of House holds not covered with UGD House Service Connection.  
+p9_9_7_1_no_uni,Subtotal
+p9_9_2_1_ex_uni,Treatment Plant (Nos)
+p3_3_1_ii_a_3_25,"If No, specify the quantum of additional financial assistance  (Gap Filling Fund - Rs)"
+p3_3_1_ii_a_2_25,Extension of Sewer Lines (kms)
+p8_8_6_c,New Cement Concrete Roads
+p4_4_1_1_d_asst_25,"Other Salary Components (Includes Allowances, Bonus, etc.)"
+p4_4_1_1_e_asst_25,Wages - Others
+p1_1_4_2_25_tot,Pucca Closed Drains
+p1_1_4_2_25_nos,No. of Assessment
+p1_1_3_2_st_25_tot,No. of Assessment
+p2_2_3_2_tot_25,As on 31.03.2025 (Estimate)

@@ -1,0 +1,142 @@
+Database Column,Form Location,Section Name,Description
+p1_1_1_3_area,Part 1 > 1.1.3,General,Current Area of the ULB (in Sq.Km)
+p1_1_3_4_tot_25_tot,Part 1 > 1.3.4 > As on 31.03.2025 (Estimate),Demography,Total Population (Total of all categories) for 2025 Estimate
+p8_8_4_1_stot_25,Part 8 > 8.4.1 > Sub Total,Roads,Sub-total length of roads maintained by local body as on 31.03.2025
+p8_8_1_5_tot,Part 8 > 8.1.5,Water Supply,Total Length of Pipe Lines (Distribution Network) in kms
+p8_8_7_1_c_26,Part 8 > 8.7.1(c),Street Lighting,Total No. of lights installed (Estimated 2025-26)
+p1_1_4_1_25_tot,Part 1 > 1.4.1 > As on 31.03.2025 (Estimate),Slum Information,Total Slum Population in Notified Slums (2025 Estimate)
+p1_1_4_1_25_nos,Part 1 > 1.4.1 > As on 31.03.2025 (Estimate),Slum Information,Number of Households in Notified Slums (2025 Estimate)
+p1_1_5_populatn,Part 1 > 1.5 (b),Urban Poor,Population Below Poverty Line
+p1_1_5_family,Part 1 > 1.5 (a),Urban Poor,Number of Families Below Poverty Line
+p1_1_6_1_avg_day,Part 1 > 1.6.1,Floating Population,Average Floating Population per day
+p1_1_6_1_avg_week,Part 1 > 1.6.2,Floating Population,Average per day Floating Population during peak events
+p1_1_3_1_sc_25_tot,Part 1 > 1.3.1 > As on 31.03.2025 (Estimate),Demography,Total S.C Population (2025 Estimate)
+p1_1_3_4_tot_25_no,Part 1 > 1.3.4 > As on 31.03.2025 (Estimate),Demography,Total Number of Households (2025 Estimate)
+p2_2_1_sal,Part 2 > 2.1,Staff Particulars,Annual Salary Paid for the specific post
+p2_2_1_vp,Part 2 > 2.1,Staff Particulars,Number of Vacant posts
+p2_2_1_ops,Part 2 > 2.1,Staff Particulars,Number of staff under Old Pension Scheme (OPS)
+p2_2_1_trained,Part 2 > 2.1,Staff Particulars,Number of staff trained in the last 2 years
+p5_5_1_2_b_25,Part 5 > 5.1.2 > b,Employee Liabilities,CPS deducted from salary but not remitted (2024-2025)
+p2_2_1_5_tot_os_sal,Part 2 > 2.1.6 > Total,Non-Categorised Staffs,Total Annual Salary for Outsourcing Staff
+p2_2_2_tot_25,Part 2 > 2.3 > Total,Summary of Staff Salary,Total Salaries Actuals (2024-25)
+p2_2_4_tot_25,Part 2 > 2.2 > Total,Terminal Benefits,Total Terminal Benefits Actuals (2024-25)
+p2_2_3_1_tot_25,Part 2 > 2.4.1 > Total,Staff Retirement Details,Total Number of Employees retired during 2024-25
+p2_2_4_4_25,Part 2 > 2.2.3,Terminal Benefits,Pension / Family Pension Actuals (2024-25)
+p3_3_1_i_tot_25,Part 3 > 3.1 > Total,Revenue Income,Total Revenue Income (2024-25)
+p3_3_1_i_a_1_25,Part 3 > 3.1 > 110 01,Revenue Income,Property Tax (2024-25)
+p3_3_1_i_d_1_25,Part 3 > 3.1 > 140 11 03,Revenue Income,Building Licence Fee (2024-25)
+p3_3_1_i_d_2_25,Part 3 > 3.1 > 140 50 10,Revenue Income,SWM - User Charges (2024-25)
+p3_3_2_ii_b_tast_25,Part 3 > 3.2 > Total,Financial Position,Total Assets (A+B) (2024-25)
+p4_4_1_1_a_asst_25,Part 4 > 4.1.1(a) > Residential,Property Tax,No. of Assessments (2024-25)
+p4_4_1_1_b_asst_25,Part 4 > 4.1.1(b) > Commercial,Property Tax,No. of Assessments (2024-25)
+p4_4_1_1_c_asst_25,Part 4 > 4.1.1(c) > Industrial,Property Tax,No. of Assessments (2024-25)
+p4_4_1_1_a_cl_cu_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Collection - Current (2024-25)
+p4_4_1_1_a_cl_tot_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Collection - Total (2024-25)
+p4_4_1_1_a_cl_ar_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Collection - Arrear (2024-25)
+p4_4_1_1_a_de_ar_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Demand - Arrear (2024-25)
+p4_4_1_1_a_bl_ucl_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Uncollectibles (2024-25)
+p4_4_2_9_cl_tot_25,Part 4 > 4.2.9,Bus Stand Fee,Collection - Total (2024-25)
+p4_4_1_1_a_de_tot_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Demand - Total (2024-25)
+p4_4_1_1_a_bl_tot_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Balance - Total (2024-25)
+p5_5_2_1_b_25,Part 5 > 5.2.1 > b,Liabilities,Demand raised by TNPDCL / TANGEDCO (2024-25)
+p5_5_2_1_d_25,Part 5 > 5.2.1 > d,Liabilities,Amount due for Electricity Charges (2024-25)
+p5_5_2_1_c_25,Part 5 > 5.2.1 > c,Liabilities,Electricity Charges Remitted by Local Body (2024-25)
+p5_5_4_1_25,Part 5 > 5.4.1,Liabilities,Deposits refundable to Citizens/Public (2024-25)
+p5_5_2_4_a_25,Part 5 > 5.2.4 > a,Liabilities,Ways & Means Advances - Principal (2024-25)
+p5b_5_6_outstan_loan,Part 5 > 5.6,Loan Statement,Outstanding Loan Amount (as on 31.03.2025)
+p5b_5_6_year,Part 5 > 5.6,Loan Statement,Year of Drawal of the loan
+p5b_5_6_roi,Part 5 > 5.6,Loan Statement,Interest Rate % of the loan
+p5_5_5_tot_25,Part 5 > 5.5,Liabilities,Other Liabilities Total (Calculated) (2024-25)
+p5_5_1_1_a_25,Part 5 > 5.1.1 > a,Employee Liabilities,Pension due but not settled (2024-25)
+p5_5_1_2_a_25,Part 5 > 5.1.2 > a,Employee Liabilities,Interest due on PF not claimed from DLFA (2024-25)
+p5_5_1_3_a_25,Part 5 > 5.1.3 > a,Employee Liabilities,Pay arrears due to the working staff (2024-25)
+p5_5_2_6_25,Part 5 > 5.2.6,Liabilities,Goods and Services Tax (GST) payable (2024-25)
+p5_5_3_1_25,Part 5 > 5.3.1,Liabilities,Payable to Contractors for works (2024-25)
+p5b_5_6_ovdue_tot,Part 5 > 5.6,Loan Statement,Total Overdue amount
+p6_6_1_25_tot,Part 6 > 6.1,Capital Works,Total value of works (Det+Gen+Oth) (2024-25)
+p6_6_1_25_det,Part 6 > 6.1,Capital Works,Detailed Estimates (2024-25)
+p6_6_1_25_sow,Part 6 > 6.1,Capital Works,Status of Work (2024-25)
+p6_6_1_25_oth,Part 6 > 6.1,Capital Works,Other Funds (2024-25)
+p6_6_1_25_g_fd,Part 6 > 6.1,Capital Works,General Fund (2024-25)
+p7_total_units,Part 7 > 7.1,Asset Inventory,"Total Quantity (e.g., KMs of Road)"
+p7_comm_year,Part 7 > 7.2,Asset Inventory,Commissioning Year / Acquisition Upto 2017-18
+p8_8_1_9_b,Part 8 > 8.1.9(b),Water Supply,Number of House holds currently provided with House Service Connection
+p8_8_1_9_f_me_i_25,Part 8 > 8.1.9(f)(i),Water Supply,Metered Residential Connections (2024-25)
+p8_8_2_8_c_i_26,Part 8 > 8.2.8(c)(i),Sanitation,Households NOT having toilet facility (Having space) (Est 2025-26)
+p8_8_1_9_a,Part 8 > 8.1.9(a),Water Supply,Total No. of House holds in the Jurisdiction
+p8_8_1_13,Part 8 > 8.1.13,Water Supply,Per capita Water Supply (LPCD)
+p8_8_1_2,Part 8 > 8.1.2,Water Supply,Water Supplied in MLD
+p8_8_2_5_f,Part 8 > 8.2.5(f),Sewerage,Percentage of Coverage (%) of UGD
+p8_8_2_7_a,Part 8 > 8.2.7(a),Sewerage,Total estimate of Liquid waste generated (MLD)
+p8_8_2_7_d,Part 8 > 8.2.7(d),Sewerage,No of FSTPs Established
+p8_8_2_8_c_ii_26,Part 8 > 8.2.8(c)(ii),Sanitation,Households NOT having toilet facility (Not having space) (Est 2025-26)
+p8_8_3_3_a,Part 8 > 8.3.3(a),Solid Waste,Waste generated per day (MT)
+p8_8_3_3_b,Part 8 > 8.3.3(b),Solid Waste,Waste collected per day (MT)
+p8_8_3_4_a,Part 8 > 8.3.4(a),Solid Waste,Total No. of compost yard
+p8_8_3_3_c,Part 8 > 8.3.3(c),Solid Waste,Quantity of Wet waste collected per day (MT)
+p8_8_3_3_e,Part 8 > 8.3.3(e),Solid Waste,Total No of Battery operated vehicles
+p8_8_6_a,Part 8 > 8.6(a),Storm Water,Length of Kutcha Drains (in Kms)
+p9_9_2_5_no_uni,Part 9 > 9.2.5,Roads,Upgradation to BT roads - Proposed No of Units
+p9_9_2_5_fin_req,Part 9 > 9.2.5,Roads,Upgradation to BT roads - Financial Requirements
+p9_9_2_stot_no_uni,Part 9 > 9.2 Subtotal,Roads,Subtotal (Roads) - Proposed No of Units
+p9_9_4_stot_no_uni,Part 9 > 9.4 Subtotal,Storm Water,Sub-total (Storm Water) - Proposed No of Units
+p9_9_7_2_no_uni,Part 9 > 9.7.2,Sewerage,New connections (kms) - Proposed No of Units
+p9_9_5_stot_no_uni,Part 9 > 9.5 Subtotal,Street Lighting,Sub-total (Lighting) - Proposed No of Units
+p9_9_2_1_fin_req,Part 9 > 9.2.1,Roads,New Cement Concrete Roads - Financial Requirements
+p9_9_4_stot_fin_req,Part 9 > 9.4 Subtotal,Storm Water,Sub-total (Storm Water) - Financial Requirements
+p9_9_7_3_fin_req,Part 9 > 9.7.3,Sewerage,Treatment Plant (Nos) - Financial Requirements
+p9_9_8_5_b_yes_no,Part 9 > 9.8.5(b),SWM,Is Local Body financially self-sufficient? (Yes/No)
+p9_9_6_2_a_no_uni,Part 9 > 9.6.2(a),Water Supply,Extension of Pipe Lines (kms) - Proposed No of Units
+p9_9_2_1_no_uni,Part 9 > 9.2.1,Roads,New Cement Concrete Roads - Proposed No of Units
+p9_9_12_gtot_fin_req,Part 9 > 9.12,Felt Needs,Grand Total Financial Requirements (All Projects)
+p1_1_1_4_i_wards,Part 1 > 1.1.4 (i),General,Number of Wards / Divisions
+p1_1_3_4_tot_11_tot,Part 1 > 1.3.4 > 2011 Census,Demography,Total Population (2011 Census)
+p1_1_3_4_tot_11_no,Part 1 > 1.3.4 > 2011 Census,Demography,Number of Households (2011 Census)
+p2_2_1_sp,Part 2 > 2.1,Staff Particulars,Sanctioned Posts
+p2_2_1_cps,Part 2 > 2.1,Staff Particulars,Number of staff under Contributory Pension Scheme (CPS)
+p2_2_1_5_tot_os_app,Part 2 > 2.1.6 > Total,Non-Categorised Staffs,Total Number of Outsourcing Staff
+p2_2_2_tot_24,Part 2 > 2.3 > Total,Summary of Staff Salary,Total Salaries Actuals (2023-24)
+p3_3_1_ii_a_1_25,Part 3 > 3.1 > 210 10,Revenue Expenditure,"Pay, DA, HRA, Bonuses (2024-25)"
+p3_3_1_i_tot_24,Part 3 > 3.1 > Total,Revenue Income,Total Revenue Income (2023-24)
+p4_4_2_4_cl_tot_25,Part 4 > 4.2.4,Building License,Collection - Total (2024-25)
+p4_4_2_14_cl_tot_25,Part 4 > 4.2.14,SWM User Charges,Collection - Total (2024-25)
+p3_3_2_i_tot_25,Part 3 > 3.2 > Total,Financial Position,Total Liabilities (2024-25)
+p4_4_1_1_a_de_cu_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Demand - Current (2024-25)
+p4_4_1_1_a_bl_tot_24,Part 4 > 4.1.1(a) > Residential,Property Tax,Balance - Total (2023-24)
+p4_4_1_1_a_de_ar_24,Part 4 > 4.1.1(a) > Residential,Property Tax,Demand - Arrear (2023-24)
+p4_4_1_1_a_bl_ucl_24,Part 4 > 4.1.1(a) > Residential,Property Tax,Uncollectibles (2023-24)
+p4_4_1_1_a_nos_25,Part 4 > 4.1.1(a) > Residential,Property Tax,Total No. of Properties (2024-25)
+p3_3_1_ii_c_1_25,Part 3 > 3.1 > 230 10,Revenue Expenditure,Electricity Charges (Pump/Street) (2024-25)
+p3_3_2_i_c_2_25,Part 3 > 3.2 > 340,Financial Position,Deposits Received (2024-25)
+p5_5_2_4_b_25,Part 5 > 5.2.4 > b,Liabilities,Ways & Means Advances - Interest (2024-25)
+p5b_5_6_amt,Part 5 > 5.6,Loan Statement,Amount of Loan
+p2_2_4_1_25,Part 2 > 2.2 > Row 1,Terminal Benefits,Total No. of Pensioners (2024-25)
+p2_2_2_tot_26,Part 2 > 2.3 > Total,Summary of Staff Salary,Total Salaries Estimation (2025-26)
+p4_4_1_1_b_cl_tot_25,Part 4 > 4.1.1(b) > Commercial,Property Tax,Collection - Total (2024-25)
+p3_3_1_ii_sup_def_25,Part 3 > 3.1 > Total,Revenue Expenditure,Surplus / Deficit (2024-25)
+p8_8_3_7_yes_no,Part 8 > 8.3.7,Solid Waste,Whether recovery of Recyclable materials carried out?
+p8_8_1_9_f_me_i_24,Part 8 > 8.1.9(f)(i),Water Supply,Metered Residential Connections (2023-24)
+p8_8_1_8_a_ind_no,Part 8 > 8.1.8(a),Water Supply,Independent Over Head Tanks (Numbers)
+p8_8_2_2_c,Part 8 > 8.2.2(c),Sewerage,Capacity of Treatment Plant (MLD)
+p8_8_2_7_f,Part 8 > 8.2.7(f),Sewerage,Quantity of Sludge processed at FSTPs
+p8_8_2_8_a_26,Part 8 > 8.2.8(a),Sanitation,Total number of Households (Est 2025-26)
+p8_8_2_11_a_26,Part 8 > 8.2.10(a),Sanitation,Community Toilet (Free) - Number of Units (ISP) (Est 2025-26)
+p8_8_3_4_b,Part 8 > 8.3.4(b),Solid Waste,Total quantity handled at compost yards (in MT)
+p8_8_3_3_d,Part 8 > 8.3.3(d),Solid Waste,Quantity of Dry waste collected per day (MT)
+p8_8_3_3_f,Part 8 > 8.3.3(f),Solid Waste,Total No of Diesel vehicles
+p8_8_6_b,Part 8 > 8.6(b),Storm Water,Length of Pucca Drains (in Kms)
+p8_8_2_5_e,Part 8 > 8.2.5(e),Sewerage,Number of House holds not covered with UGD
+p9_9_2_stot_ex_uni,Part 9 > 9.2 Subtotal,Roads,Subtotal (Roads) - Existing Units
+p9_9_7_3_no_uni,Part 9 > 9.7.3,Sewerage,Treatment Plant (Nos) - Proposed No of Units
+p9_9_8_5_b_no,Part 9 > 9.8.5(c),SWM,Gap Filling Fund required (Rs) if not self-sufficient
+p9_9_7_1_no_uni,Part 9 > 9.7.1,Sewerage,Extension of Sewer Lines (kms) - Proposed No of Units
+p9_9_2_1_ex_uni,Part 9 > 9.2.1,Roads,New Cement Concrete Roads - Existing Units
+p3_3_1_ii_a_3_25,Part 3 > 3.1 > 210 20,Revenue Expenditure,Other Salary Components (2024-25)
+p3_3_1_ii_a_2_25,Part 3 > 3.1 > 210 10 10,Revenue Expenditure,Wages - Others (2024-25)
+p8_8_6_c,Part 8 > 8.6(c),Storm Water,Length of Pucca Closed Drains (in Kms)
+p4_4_1_1_d_asst_25,Part 4 > 4.1.1(d) > Institutions,Property Tax,No. of Assessments (2024-25)
+p4_4_1_1_e_asst_25,Part 4 > 4.1.1(e) > Government,Property Tax,No. of Assessments (2024-25)
+p1_1_4_2_25_tot,Part 1 > 1.4.2 > As on 31.03.2025 (Estimate),Slum Information,Total Slum Population in Un-notified Slums (2025 Estimate)
+p1_1_4_2_25_nos,Part 1 > 1.4.2 > As on 31.03.2025 (Estimate),Slum Information,Number of Households in Un-notified Slums (2025 Estimate)
+p1_1_3_2_st_25_tot,Part 1 > 1.3.2 > As on 31.03.2025 (Estimate),Demography,Total S.T Population (2025 Estimate)
+p2_2_3_2_tot_25,Part 2 > 2.4.2 > Total,Staff Retirement Details,Total Employees expected to retire during 2025-26

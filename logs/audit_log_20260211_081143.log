@@ -1,0 +1,56 @@
+2026-02-11 08:11:43,968 - __main__ - INFO - ================================================================================
+2026-02-11 08:11:43,969 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-11 08:11:43,969 - __main__ - INFO - ================================================================================
+2026-02-11 08:11:43,970 - __main__ - INFO - Start Time: 2026-02-11 08:11:43
+2026-02-11 08:11:43,970 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub
+2026-02-11 08:11:43,970 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\data
+2026-02-11 08:11:43,970 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\reports
+2026-02-11 08:11:43,971 - __main__ - INFO - 
+================================================================================
+2026-02-11 08:11:43,971 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-11 08:11:43,971 - __main__ - INFO - ================================================================================
+2026-02-11 08:11:43,994 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-11 08:11:43,995 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-11 08:11:43,995 - __main__ - INFO - 
+================================================================================
+2026-02-11 08:11:43,996 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-11 08:11:43,997 - __main__ - INFO - ================================================================================
+2026-02-11 08:11:43,997 - data_loader - INFO - Loading data from CSV files...
+2026-02-11 08:11:44,003 - data_loader - INFO -   [OK] Loaded p1_1_1_2 from mp_090226_p1_1_p1_2.csv: 145 rows, 79 columns
+2026-02-11 08:11:44,004 - data_loader - INFO -   [OK] Loaded p1_7 from mp_090226_p1_7.csv: 175 rows, 12 columns
+2026-02-11 08:11:44,006 - data_loader - INFO -   [OK] Loaded p1_8 from mp_090226_p1_8.csv: 151 rows, 12 columns
+2026-02-11 08:11:44,010 - data_loader - INFO -   [OK] Loaded p1_9 from mp_090226_p1_9.csv: 1316 rows, 15 columns
+2026-02-11 08:11:44,022 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5 from mp_090226_p2_2_1_1_2_1_5.csv: 6525 rows, 16 columns
+2026-02-11 08:11:44,029 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4 from mp_090226_p2_2_1_6_p2_2_2_2_4.csv: 145 rows, 172 columns
+2026-02-11 08:11:44,031 - data_loader - INFO -   [OK] Loaded p2_2_5 from mp_090226_p2_2_5.csv: 194 rows, 12 columns
+2026-02-11 08:11:44,050 - data_loader - INFO -   [OK] Loaded p2_2_6 from mp_090226_p2_2_6.csv: 10425 rows, 13 columns
+2026-02-11 08:11:44,068 - data_loader - INFO -   [OK] Loaded p3 from mp_090226_p3.csv: 145 rows, 503 columns
+2026-02-11 08:11:44,101 - data_loader - INFO -   [OK] Loaded p4 from mp_090226_p4.csv: 145 rows, 1202 columns
+2026-02-11 08:11:44,104 - data_loader - INFO -   [OK] Loaded p4_4_2_15_others from mp_090226_p4_4_2_15_others.csv: 162 rows, 34 columns
+2026-02-11 08:11:44,113 - data_loader - INFO -   [OK] Loaded p5_5_1_2_3 from mp_090226_p5_5_1_2_3.csv: 145 rows, 281 columns
+2026-02-11 08:11:44,121 - data_loader - INFO -   [OK] Loaded p5b_5_6 from mp_090226_p5b_5_6.csv: 2625 rows, 24 columns
+2026-02-11 08:11:44,145 - data_loader - INFO -   [OK] Loaded p6_1_6 from mp_090226_p6_6_1.csv: 8555 rows, 32 columns
+2026-02-11 08:11:44,153 - data_loader - INFO -   [OK] Loaded p7_14 from mp_090226_p7_14.csv: 145 rows, 176 columns
+2026-02-11 08:11:44,167 - data_loader - INFO -   [OK] Loaded p7 from mp_090226_p7.csv: 5896 rows, 27 columns
+2026-02-11 08:11:44,184 - data_loader - INFO -   [OK] Loaded p8 from mp_090226_p8.csv: 145 rows, 613 columns
+2026-02-11 08:11:44,195 - data_loader - INFO -   [OK] Loaded p9 from mp_090226_p9.csv: 145 rows, 417 columns
+2026-02-11 08:11:44,197 - data_loader - INFO -   [OK] Loaded p9_9_14_2_a from mp_090226_p9_9_14_2_a.csv: 35 rows, 8 columns
+2026-02-11 08:11:44,198 - data_loader - INFO -   [OK] Loaded p9_9_14_2_b from mp_090226_p9_9_14_2_b.csv: 87 rows, 8 columns
+2026-02-11 08:11:44,199 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-11 08:11:44,201 - data_loader - INFO - [OK] Found 145 ULBs
+2026-02-11 08:11:44,201 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-11 08:11:44,202 - __main__ - INFO - [OK] Found 145 ULBs
+2026-02-11 08:11:44,202 - __main__ - INFO - 
+================================================================================
+2026-02-11 08:11:44,202 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-11 08:11:44,202 - __main__ - INFO - ================================================================================
+2026-02-11 08:11:44,202 - __main__ - ERROR - 
+[ERROR] FATAL ERROR: 'RuleExecutor' object has no attribute 'calc_engine'
+Traceback (most recent call last):
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\run_audit.py", line 117, in main
+    rule_executor = RuleExecutor(df_rules, data_loader)
+  File "D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit- Copy - Copy\Upload to GitHub\scripts\validation\rule_engine.py", line 35, in __init__
+    self.consistency_validator = ConsistencyValidator(self.calc_engine, data_loader)
+                                                      ^^^^^^^^^^^^^^^^
+AttributeError: 'RuleExecutor' object has no attribute 'calc_engine'

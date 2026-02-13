@@ -1,0 +1,139 @@
+2026-02-09 16:50:39,334 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:39,334 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-09 16:50:39,334 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:39,334 - __main__ - INFO - Start Time: 2026-02-09 16:50:39
+2026-02-09 16:50:39,334 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1\Upload to GitHub
+2026-02-09 16:50:39,334 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1\Upload to GitHub\data
+2026-02-09 16:50:39,335 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1\Upload to GitHub\reports
+2026-02-09 16:50:39,335 - __main__ - INFO - 
+================================================================================
+2026-02-09 16:50:39,335 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-09 16:50:39,335 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:39,356 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-09 16:50:39,357 - __main__ - INFO - [OK] 125 rules are enabled
+2026-02-09 16:50:39,357 - __main__ - INFO - 
+================================================================================
+2026-02-09 16:50:39,357 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-09 16:50:39,357 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:39,357 - data_loader - INFO - Loading data from CSV files...
+2026-02-09 16:50:39,360 - data_loader - INFO -   [OK] Loaded p1_1_1_2: 2 rows, 79 columns
+2026-02-09 16:50:39,361 - data_loader - INFO -   [OK] Loaded p1_7: 17 rows, 12 columns
+2026-02-09 16:50:39,362 - data_loader - INFO -   [OK] Loaded p1_8: 29 rows, 12 columns
+2026-02-09 16:50:39,363 - data_loader - INFO -   [OK] Loaded p1_9: 12 rows, 15 columns
+2026-02-09 16:50:39,364 - data_loader - INFO -   [OK] Loaded p2_2_1_1_2_1_5: 8 rows, 16 columns
+2026-02-09 16:50:39,367 - data_loader - INFO -   [OK] Loaded p2_1_6_p2_2_2_4: 2 rows, 172 columns
+2026-02-09 16:50:39,368 - data_loader - INFO -   [OK] Loaded p2_2_5: 8 rows, 12 columns
+2026-02-09 16:50:39,369 - data_loader - INFO -   [OK] Loaded p2_2_6: 8 rows, 13 columns
+2026-02-09 16:50:39,375 - data_loader - INFO -   [OK] Loaded p3: 1 rows, 503 columns
+2026-02-09 16:50:39,388 - data_loader - INFO -   [OK] Loaded p4: 2 rows, 1202 columns
+2026-02-09 16:50:39,391 - data_loader - INFO -   [OK] Loaded p4_15_others: 15 rows, 34 columns
+2026-02-09 16:50:39,395 - data_loader - INFO -   [OK] Loaded p5a: 3 rows, 281 columns
+2026-02-09 16:50:39,396 - data_loader - INFO -   [OK] Loaded p5b: 29 rows, 24 columns
+2026-02-09 16:50:39,398 - data_loader - INFO -   [OK] Loaded p6: 22 rows, 32 columns
+2026-02-09 16:50:39,401 - data_loader - INFO -   [OK] Loaded p7_14: 3 rows, 176 columns
+2026-02-09 16:50:39,403 - data_loader - INFO -   [OK] Loaded p7_assets: 11 rows, 27 columns
+2026-02-09 16:50:39,410 - data_loader - INFO -   [OK] Loaded p8: 2 rows, 613 columns
+2026-02-09 16:50:39,415 - data_loader - INFO -   [OK] Loaded p9: 2 rows, 417 columns
+2026-02-09 16:50:39,416 - data_loader - INFO -   [OK] Loaded p9_14_2_a: 11 rows, 8 columns
+2026-02-09 16:50:39,417 - data_loader - INFO -   [OK] Loaded p9_14_2_b: 11 rows, 8 columns
+2026-02-09 16:50:39,417 - data_loader - INFO - 
+[OK] Successfully loaded 20 out of 20 expected files
+2026-02-09 16:50:39,419 - data_loader - INFO - [OK] Found 2 ULBs
+2026-02-09 16:50:39,419 - __main__ - INFO - [OK] Loaded 20 tables
+2026-02-09 16:50:39,420 - __main__ - INFO - [OK] Found 2 ULBs
+2026-02-09 16:50:39,420 - __main__ - INFO - 
+================================================================================
+2026-02-09 16:50:39,420 - __main__ - INFO - STEP 3: Executing Validation Rules
+2026-02-09 16:50:39,420 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:39,421 - rule_executor - INFO - 
+Executing 125 enabled rules...
+2026-02-09 16:50:39,424 - rule_executor - INFO - 
+[1/2] Executing 113 threshold/cross-table rules...
+2026-02-09 16:50:40,443 - rule_executor - INFO - 
+[2/2] Executing 12 statistical rules...
+2026-02-09 16:50:40,444 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-01 - Commercial Property Ratio Outlier
+2026-02-09 16:50:40,474 - rule_executor - WARNING -   Insufficient data for group 'Chengalpattu' (2 ULBs), skipping
+2026-02-09 16:50:40,474 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,474 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-02 - Industrial Property Ratio Outlier
+2026-02-09 16:50:40,500 - rule_executor - WARNING -   Insufficient data for group 'Chengalpattu' (2 ULBs), skipping
+2026-02-09 16:50:40,500 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,501 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-03 - Property Tax Collection Efficiency (Current)
+2026-02-09 16:50:40,526 - rule_executor - WARNING -   Insufficient data for group 'Ist Grade' (1 ULBs), skipping
+2026-02-09 16:50:40,527 - rule_executor - WARNING -   Insufficient data for group 'IInd Grade' (1 ULBs), skipping
+2026-02-09 16:50:40,528 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,528 - rule_executor - INFO -   Evaluating statistical rule: STAT-P4-04 - Bus Stand Fee Performance
+2026-02-09 16:50:40,553 - rule_executor - WARNING -   Insufficient data for group 'Ist Grade' (1 ULBs), skipping
+2026-02-09 16:50:40,554 - rule_executor - WARNING -   Insufficient data for group 'IInd Grade' (1 ULBs), skipping
+2026-02-09 16:50:40,554 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,555 - rule_executor - INFO -   Evaluating statistical rule: P8-07 - Per Capita Water Supply (LPCD) Outlier
+2026-02-09 16:50:40,569 - rule_executor - WARNING -   Insufficient data for group 'pop_50k-200k' (0 ULBs), skipping
+2026-02-09 16:50:40,569 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,570 - rule_executor - INFO -   Evaluating statistical rule: P8-12 - Sewage Generation vs Water Supply Ratio Outlier
+2026-02-09 16:50:40,583 - rule_executor - WARNING -   Insufficient data for group 'statewide' (2 ULBs), skipping
+2026-02-09 16:50:40,583 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,584 - rule_executor - INFO -   Evaluating statistical rule: P8-14 - Open Defecation Percentage Outlier
+2026-02-09 16:50:40,622 - rule_executor - WARNING -   Insufficient data for group 'Chengalpattu' (2 ULBs), skipping
+2026-02-09 16:50:40,623 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,623 - rule_executor - INFO -   Evaluating statistical rule: P8-16 - SWM Generation Per Capita Outlier
+2026-02-09 16:50:40,646 - rule_executor - WARNING -   Insufficient data for group 'Ist Grade' (1 ULBs), skipping
+2026-02-09 16:50:40,646 - rule_executor - WARNING -   Insufficient data for group 'IInd Grade' (1 ULBs), skipping
+2026-02-09 16:50:40,646 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,647 - rule_executor - INFO -   Evaluating statistical rule: P9-02 - Sanity: Cost per Unit (BT Roads) outlier check
+2026-02-09 16:50:40,657 - rule_executor - WARNING -   Insufficient data for group 'statewide' (1 ULBs), skipping
+2026-02-09 16:50:40,658 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,659 - rule_executor - INFO -   Evaluating statistical rule: P9-09 - Cost Norms: CC Roads (Cost/Unit Outlier)
+2026-02-09 16:50:40,667 - rule_executor - WARNING -   Insufficient data for group 'statewide' (2 ULBs), skipping
+2026-02-09 16:50:40,668 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,668 - rule_executor - INFO -   Evaluating statistical rule: P9-10 - Cost Norms: Storm Water Drains (Cost/Unit Outlier)
+2026-02-09 16:50:40,679 - rule_executor - WARNING -   Insufficient data for group 'statewide' (2 ULBs), skipping
+2026-02-09 16:50:40,679 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,680 - rule_executor - INFO -   Evaluating statistical rule: P9-11 - Cost Norms: STP (Cost/Unit Outlier)
+2026-02-09 16:50:40,689 - rule_executor - WARNING -   Insufficient data for group 'statewide' (0 ULBs), skipping
+2026-02-09 16:50:40,689 - rule_executor - INFO -   [OK] Found 0 statistical outliers
+2026-02-09 16:50:40,690 - rule_executor - INFO - 
+[OK] Total findings across all rules: 43
+2026-02-09 16:50:40,690 - __main__ - INFO - [OK] Audit execution complete
+2026-02-09 16:50:40,690 - __main__ - INFO - [OK] Total findings: 43
+2026-02-09 16:50:40,690 - __main__ - INFO - 
+Findings by Severity:
+2026-02-09 16:50:40,691 - __main__ - INFO -   • Critical: 5
+2026-02-09 16:50:40,691 - __main__ - INFO -   • High: 18
+2026-02-09 16:50:40,691 - __main__ - INFO -   • Medium: 19
+2026-02-09 16:50:40,691 - __main__ - INFO -   • Low: 1
+2026-02-09 16:50:40,691 - __main__ - INFO - 
+================================================================================
+2026-02-09 16:50:40,691 - __main__ - INFO - STEP 4: Generating Individual ULB Reports (PDF)
+2026-02-09 16:50:40,692 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:40,692 - report_generator - INFO - Reports will be saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1\Upload to GitHub\reports\Audit_20260209_165040
+2026-02-09 16:50:40,883 - report_generator - INFO - [OK] Loaded 3360 column mappings from mp-map.xlsx
+2026-02-09 16:50:40,939 - report_generator - INFO - [OK] Generated report: Audit_Report_Chengalpattu_ID1.pdf
+2026-02-09 16:50:40,981 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Chengalpattu_ID1.xlsx
+2026-02-09 16:50:41,009 - report_generator - INFO - [OK] Generated report: Audit_Report_Madhuranthagam_ID3.pdf
+2026-02-09 16:50:41,047 - report_generator - INFO - [OK] Generated Excel report: Audit_Report_Madhuranthagam_ID3.xlsx
+2026-02-09 16:50:41,048 - __main__ - INFO - [OK] Generated 2 ULB reports
+2026-02-09 16:50:41,048 - __main__ - INFO - [OK] Generated 2 ULB Excel reports
+2026-02-09 16:50:41,049 - __main__ - INFO - 
+================================================================================
+2026-02-09 16:50:41,049 - __main__ - INFO - STEP 5: Generating Master Dashboard (Excel)
+2026-02-09 16:50:41,050 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:41,190 - report_generator - INFO - [OK] Generated master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-09 16:50:41,190 - __main__ - INFO - [OK] Master dashboard: Master_Audit_Dashboard.xlsx
+2026-02-09 16:50:41,442 - report_generator - INFO - [OK] Generated detailed report: Master_Detailed_Report.xlsx
+2026-02-09 16:50:41,443 - __main__ - INFO - [OK] Detailed report: Master_Detailed_Report.xlsx
+2026-02-09 16:50:41,444 - __main__ - INFO - 
+================================================================================
+2026-02-09 16:50:41,445 - __main__ - INFO - AUDIT FRAMEWORK EXECUTION COMPLETE
+2026-02-09 16:50:41,445 - __main__ - INFO - ================================================================================
+2026-02-09 16:50:41,445 - __main__ - INFO - End Time: 2026-02-09 16:50:41
+2026-02-09 16:50:41,446 - __main__ - INFO - 
+All reports saved to: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1\Upload to GitHub\reports
+2026-02-09 16:50:41,446 - __main__ - INFO - 
+SUMMARY:
+2026-02-09 16:50:41,447 - __main__ - INFO -   • ULBs Processed: 2
+2026-02-09 16:50:41,447 - __main__ - INFO -   • Total Findings: 43
+2026-02-09 16:50:41,448 - __main__ - INFO -   • Individual Reports: 2
+2026-02-09 16:50:41,448 - __main__ - INFO -   • Individual Excel Reports: 2
+2026-02-09 16:50:41,449 - __main__ - INFO -   • Master Dashboard: 1
+2026-02-09 16:50:41,449 - __main__ - INFO -   • Detailed Report: 1
+2026-02-09 16:50:41,449 - __main__ - INFO - 
+[OK] Audit execution successful!

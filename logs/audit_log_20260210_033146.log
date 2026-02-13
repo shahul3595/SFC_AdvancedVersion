@@ -1,0 +1,41 @@
+2026-02-10 03:31:46,855 - __main__ - INFO - ================================================================================
+2026-02-10 03:31:46,856 - __main__ - INFO - ULB AUDIT FRAMEWORK - Tamil Nadu State Finance Commission
+2026-02-10 03:31:46,856 - __main__ - INFO - ================================================================================
+2026-02-10 03:31:46,856 - __main__ - INFO - Start Time: 2026-02-10 03:31:46
+2026-02-10 03:31:46,856 - __main__ - INFO - Base Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1 - Copy\Upload to GitHub
+2026-02-10 03:31:46,857 - __main__ - INFO - Data Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1 - Copy\Upload to GitHub\data
+2026-02-10 03:31:46,858 - __main__ - INFO - Reports Directory: D:\ULB Questionnaire Python Apps\Brand New Approach\ULB Application\Old Revival\SFCAudit-shahul3595-patch-1\SFCAudit-shahul3595-patch-1 - Copy\Upload to GitHub\reports
+2026-02-10 03:31:46,858 - __main__ - INFO - 
+================================================================================
+2026-02-10 03:31:46,858 - __main__ - INFO - STEP 1: Loading Validation Rules
+2026-02-10 03:31:46,858 - __main__ - INFO - ================================================================================
+2026-02-10 03:31:46,883 - __main__ - INFO - [OK] Loaded 125 total rules
+2026-02-10 03:31:46,884 - __main__ - INFO - [OK] 2 rules are enabled
+2026-02-10 03:31:46,884 - __main__ - INFO - 
+================================================================================
+2026-02-10 03:31:46,884 - __main__ - INFO - STEP 2: Loading ULB Data from CSV Files
+2026-02-10 03:31:46,885 - __main__ - INFO - ================================================================================
+2026-02-10 03:31:46,885 - data_loader - INFO - Loading data from CSV files...
+2026-02-10 03:31:46,885 - data_loader - WARNING -   [WARNING] File not found for p1_1_1_2 (expected: mp_270126_p1_1_1_2.csv)
+2026-02-10 03:31:46,886 - data_loader - WARNING -   [WARNING] File not found for p1_7 (expected: mp_270126_p1_7.csv)
+2026-02-10 03:31:46,886 - data_loader - WARNING -   [WARNING] File not found for p1_8 (expected: mp_270126_p1_8.csv)
+2026-02-10 03:31:46,887 - data_loader - WARNING -   [WARNING] File not found for p1_9 (expected: mp_270126_p1_9.csv)
+2026-02-10 03:31:46,887 - data_loader - WARNING -   [WARNING] File not found for p2_2_1_1_2_1_5 (expected: mp_270126_p2_2_1_1_2_1_5.csv)
+2026-02-10 03:31:46,887 - data_loader - WARNING -   [WARNING] File not found for p2_1_6_p2_2_2_4 (expected: mp_270126_p2_2_1_6_p2_2_2_2_4.csv)
+2026-02-10 03:31:46,888 - data_loader - WARNING -   [WARNING] File not found for p2_2_5 (expected: mp_270126_p2_2_5.csv)
+2026-02-10 03:31:46,888 - data_loader - WARNING -   [WARNING] File not found for p2_2_6 (expected: mp_270126_p2_2_6.csv)
+2026-02-10 03:31:46,889 - data_loader - WARNING -   [WARNING] File not found for p3 (expected: mp_270126_p3.csv)
+2026-02-10 03:31:46,889 - data_loader - WARNING -   [WARNING] File not found for p4 (expected: mp_270126_p4.csv)
+2026-02-10 03:31:46,889 - data_loader - WARNING -   [WARNING] File not found for p4_15_others (expected: mp_270126_p4_15_others.csv)
+2026-02-10 03:31:46,890 - data_loader - WARNING -   [WARNING] File not found for p5a (expected: mp_270126_p5a.csv)
+2026-02-10 03:31:46,890 - data_loader - WARNING -   [WARNING] File not found for p5b (expected: mp_270126_p5b.csv)
+2026-02-10 03:31:46,891 - data_loader - WARNING -   [WARNING] File not found for p6 (expected: mp_270126_p6.csv)
+2026-02-10 03:31:46,891 - data_loader - WARNING -   [WARNING] File not found for p7_14 (expected: mp_270126_p7_14.csv)
+2026-02-10 03:31:46,892 - data_loader - WARNING -   [WARNING] File not found for p7_assets (expected: mp_270126_p7_assets.csv)
+2026-02-10 03:31:46,892 - data_loader - WARNING -   [WARNING] File not found for p8 (expected: mp_270126_p8.csv)
+2026-02-10 03:31:46,893 - data_loader - WARNING -   [WARNING] File not found for p9 (expected: mp_270126_p9.csv)
+2026-02-10 03:31:46,893 - data_loader - WARNING -   [WARNING] File not found for p9_14_2_a (expected: mp_270126_p9_9_14_2_a.csv)
+2026-02-10 03:31:46,893 - data_loader - WARNING -   [WARNING] File not found for p9_14_2_b (expected: mp_270126_p9_9_14_2_b.csv)
+2026-02-10 03:31:46,894 - data_loader - INFO - 
+[OK] Successfully loaded 0 out of 20 expected files
+2026-02-10 03:31:47,013 - __main__ - ERROR - No ULBs found in data. Please check Part 1 CSV file.

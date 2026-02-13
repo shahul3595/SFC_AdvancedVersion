@@ -20,7 +20,8 @@ class ExcelGenerator:
 
     def generate_ulb_excel_report(self, mp_id, ulb_info, findings):
         """Generate individual ULB audit report Excel with remark entry."""
-        filename = f"Audit_Report_{ulb_info['municipality_name'].replace(' ', '_')}_ID{mp_id}.xlsx"
+        ulb_name = str(ulb_info.get('municipality_name') or ulb_info.get('ulb_name') or 'ULB')
+        filename = f"Audit_Report_{ulb_name.replace(' ', '_')}_ID{mp_id}.xlsx"
         filepath = self.output_folder / filename
 
         wb = Workbook()
@@ -46,9 +47,9 @@ class ExcelGenerator:
         ws["A1"].alignment = center_alignment
 
         ws["A3"] = "Municipality"
-        ws["B3"] = ulb_info["municipality_name"]
+        ws["B3"] = ulb_info.get("municipality_name", "N/A")
         ws["A4"] = "District"
-        ws["B4"] = ulb_info["district_name"]
+        ws["B4"] = ulb_info.get("district_name", "N/A")
         ws["A5"] = "ULB ID"
         ws["B5"] = str(mp_id)
         ws["A6"] = "Report Date"
@@ -151,8 +152,8 @@ class ExcelGenerator:
                 
                 summary_data.append({
                     'ULB_ID': mp_id,
-                    'Municipality': ulb['municipality_name'],
-                    'District': ulb['district_name'],
+                    'Municipality': ulb.get('municipality_name', 'N/A'),
+                    'District': ulb.get('district_name', ''),
                     'Total_Findings': len(ulb_findings),
                     'Critical': severity_counts['Critical'],
                     'High': severity_counts['High'],

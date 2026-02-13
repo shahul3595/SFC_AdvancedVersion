@@ -33,7 +33,8 @@ class PDFGenerator:
 
     def generate_ulb_report(self, mp_id, ulb_info, findings, data_loader=None):
         """Generate Standard PDF report - FLATTENED VERSION (No Card Wrapper)"""
-        filename = f"Audit_Report_{ulb_info['municipality_name'].replace(' ', '_')}_ID{mp_id}.pdf"
+        ulb_name = str(ulb_info.get('municipality_name') or ulb_info.get('ulb_name') or 'ULB')
+        filename = f"Audit_Report_{ulb_name.replace(' ', '_')}_ID{mp_id}.pdf"
         filepath = self.output_folder / filename
         
         doc = SimpleDocTemplate(
@@ -275,7 +276,8 @@ class PDFGenerator:
         Generate Field Trace Report showing ONLY the original fields and values entered
         for failed validations, plus a summary of the calculated metrics.
         """
-        filename = f"Field_Trace_Report_{ulb_info['municipality_name'].replace(' ', '_')}_ID{mp_id}.pdf"
+        ulb_name = str(ulb_info.get('municipality_name') or ulb_info.get('ulb_name') or 'ULB')
+        filename = f"Field_Trace_Report_{ulb_name.replace(' ', '_')}_ID{mp_id}.pdf"
         filepath = self.output_folder / filename
         
         doc = SimpleDocTemplate(
